@@ -1,0 +1,3882 @@
+window.DATA_FRR = [
+  { 
+        qId: 1, 
+        text: "Who is primarily responsible for authorizing public expenditure?", 
+        options: { A: "The Accountant-General", B: "The Minister of Finance", C: "The President or Head of Government", D: "The Auditor-General" }, 
+        answer: "C", 
+        topic: "Financial Authority", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 2, 
+        text: "What is the role of a public officer regarding financial responsibilities?", 
+        options: { A: "To approve all contracts", B: "To ensure proper use and accountability of funds", C: "To collect taxes", D: "To draft financial legislation" }, 
+        answer: "B", 
+        topic: "Financial Responsibility", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 3, 
+        text: "Which document defines the limits of financial authority for officers?", 
+        options: { A: "Financial Regulations Gazette", B: "Annual Budget Speech", C: "Public Service Rules", D: "Tax Code" }, 
+        answer: "A", 
+        topic: "Financial Authority", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 4, 
+        text: "Delegation of financial authority must be:", 
+        options: { A: "Written and approved", B: "Oral and informal", C: "Given to anyone on request", D: "Permanent and unchangeable" }, 
+        answer: "A", 
+        topic: "Financial Authority", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 5, 
+        text: "A public officer who misuses funds may be subject to:", 
+        options: { A: "Promotion", B: "Disciplinary action", C: "Award of merit", D: "None of the above" }, 
+        answer: "B", 
+        topic: "Financial Responsibility", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 6, 
+        text: "The principle of financial responsibility requires officers to:", 
+        options: { A: "Keep financial records secret", B: "Be accountable for funds they manage", C: "Avoid audits", D: "Delegate all duties" }, 
+        answer: "B", 
+        topic: "Financial Responsibility", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 7, 
+        text: "Who has the ultimate authority over public funds?", 
+        options: { A: "Minister of Finance", B: "The Legislature", C: "The Executive Head of Government", D: "Auditor-General" }, 
+        answer: "C", 
+        topic: "Financial Authority", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 8, 
+        text: "Financial authorities are usually outlined in:", 
+        options: { A: "The Constitution", B: "Financial Regulations", C: "Local customs", D: "Press releases" }, 
+        answer: "B", 
+        topic: "Financial Authority", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 9, 
+        text: "The delegation of financial authority can be revoked by:", 
+        options: { A: "The officer who delegated it", B: "The recipient of the delegation", C: "The competent authority", D: "The public" }, 
+        answer: "C", 
+        topic: "Financial Authority", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 10, 
+        text: "Public officers must ensure that funds are used for:", 
+        options: { A: "Personal benefit", B: "Authorized purposes only", C: "Political campaigns", D: "Any urgent need" }, 
+        answer: "B", 
+        topic: "Financial Responsibility", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 11, 
+        text: "Which of the following is NOT a financial responsibility of public officers?", 
+        options: { A: "Proper documentation", B: "Transparent reporting", C: "Misappropriation of funds", D: "Compliance with regulations" }, 
+        answer: "C", 
+        topic: "Financial Responsibility", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 12, 
+        text: "Financial authorities include the power to:", 
+        options: { A: "Authorize expenditure", B: "Write laws", C: "Collect taxes", D: "Enforce criminal law" }, 
+        answer: "A", 
+        topic: "Financial Authority", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 13, 
+        text: "Who supervises the application of financial authorities in government departments?", 
+        options: { A: "The Auditor-General", B: "The Public Relations Officer", C: "The Departmental Head", D: "The Civil Service Commission" }, 
+        answer: "C", 
+        topic: "Financial Authority", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 14, 
+        text: "Failure to comply with financial responsibilities may lead to:", 
+        options: { A: "Training opportunities", B: "Disciplinary measures", C: "Higher allowances", D: "Extended leave" }, 
+        answer: "B", 
+        topic: "Financial Responsibility", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 15, 
+        text: "Financial responsibilities must be exercised with:", 
+        options: { A: "Due diligence and care", B: "Leniency", C: "Indifference", D: "Arbitrary decisions" }, 
+        answer: "A", 
+        topic: "Financial Responsibility", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 16, 
+        text: "What is the main responsibility of public officers in revenue collection?", 
+        options: { A: "To maximize revenue through any means", B: "To collect revenue efficiently and account for it accurately", C: "To set tax rates", D: "To spend collected revenue immediately" }, 
+        answer: "B", 
+        topic: "Revenue Collection", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 17, 
+        text: "Which document records all revenue collections?", 
+        options: { A: "Revenue Ledger", B: "Expenditure Voucher", C: "Cash Book", D: "Bank Statement" }, 
+        answer: "A", 
+        topic: "Revenue Collection", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 18, 
+        text: "Public officers must issue which document as proof of revenue received?", 
+        options: { A: "Receipt", B: "Invoice", C: "Purchase Order", D: "Budget Report" }, 
+        answer: "A", 
+        topic: "Revenue Collection", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 19, 
+        text: "Revenue collected should be deposited into:", 
+        options: { A: "Personal accounts", B: "Government revenue accounts", C: "Suspense accounts", D: "Petty cash" }, 
+        answer: "B", 
+        topic: "Revenue Collection", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 20, 
+        text: "Who has the authority to write off irrecoverable revenue?", 
+        options: { A: "Any public officer", B: "Minister of Finance or authorized officer", C: "Accountant-General", D: "Auditor-General" }, 
+        answer: "B", 
+        topic: "Revenue Collection", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 21, 
+        text: "Which of the following is NOT a source of government revenue?", 
+        options: { A: "Taxes", B: "Grants", C: "Donations", D: "Personal loans" }, 
+        answer: "D", 
+        topic: "Revenue Collection", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 22, 
+        text: "Revenue accounting involves:", 
+        options: { A: "Recording, reporting and reconciliation of revenue", B: "Spending government funds", C: "Hiring auditors", D: "None of the above" }, 
+        answer: "A", 
+        topic: "Revenue Collection", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 23, 
+        text: "Failure to account properly for revenue may result in:", 
+        options: { A: "Promotion", B: "Disciplinary action", C: "Bonuses", D: "Transfer" }, 
+        answer: "B", 
+        topic: "Revenue Collection", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 24, 
+        text: "Revenue should be deposited into the government account within:", 
+        options: { A: "24 hours", B: "7 working days", C: "30 days", D: "Immediately after collection" }, 
+        answer: "D", 
+        topic: "Revenue Collection", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 25, 
+        text: "The role of the Accountant-General in revenue is to:", 
+        options: { A: "Authorize tax rates", B: "Collect revenue directly", C: "Ensure revenue is properly recorded and accounted for", D: "Write financial legislation" }, 
+        answer: "C", 
+        topic: "Revenue Collection", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 26, 
+        text: "Which officer is responsible for supervising revenue collection in a department?", 
+        options: { A: "Head of Department", B: "Auditor-General", C: "Minister of Finance", D: "Treasurer" }, 
+        answer: "A", 
+        topic: "Revenue Collection", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 27, 
+        text: "Revenue fraud includes:", 
+        options: { A: "Deliberate under-collection or misappropriation of funds", B: "Proper documentation", C: "Timely deposit of funds", D: "Regular reporting" }, 
+        answer: "A", 
+        topic: "Revenue Collection", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 28, 
+        text: "Which system helps in reconciling revenue collected and banked?", 
+        options: { A: "Bank Reconciliation", B: "Petty Cash System", C: "Payroll System", D: "Budgeting" }, 
+        answer: "A", 
+        topic: "Revenue Collection", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 29, 
+        text: "Revenue collected from licenses should be:", 
+        options: { A: "Kept by the collecting officer", B: "Deposited into government revenue accounts", C: "Used for office supplies", D: "Given as bonuses" }, 
+        answer: "B", 
+        topic: "Revenue Collection", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 30, 
+        text: "All revenue collection points must:", 
+        options: { A: "Have proper security and supervision", B: "Be operated only by junior staff", C: "Allow unlimited cash withdrawals", D: "Operate without documentation" }, 
+        answer: "A", 
+        topic: "Revenue Collection", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 31, 
+        text: "Who grants authority for recurrent expenditure in government departments?", 
+        options: { A: "Minister of Finance", B: "Head of Department", C: "Accountant-General", D: "Auditor-General" }, 
+        answer: "A", 
+        topic: "Expenditure Control", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 32, 
+        text: "Capital expenditure refers to spending on:", 
+        options: { A: "Salaries and wages", B: "Day-to-day office supplies", C: "Long-term assets like buildings and equipment", D: "Utilities and maintenance" }, 
+        answer: "C", 
+        topic: "Expenditure Control", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 33, 
+        text: "Recurrent expenditure covers:", 
+        options: { A: "Routine operating costs", B: "Construction of new infrastructure", C: "Purchase of land", D: "Loan repayments" }, 
+        answer: "A", 
+        topic: "Expenditure Control", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 34, 
+        text: "Who approves capital expenditure proposals?", 
+        options: { A: "Minister of Finance", B: "Head of Department", C: "Parliament or relevant legislature", D: "Accountant-General" }, 
+        answer: "C", 
+        topic: "Expenditure Control", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 35, 
+        text: "Which document authorizes expenditure?", 
+        options: { A: "Appropriation Act", B: "Revenue Ledger", C: "Receipt", D: "Purchase Order" }, 
+        answer: "A", 
+        topic: "Expenditure Control", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 36, 
+        text: "Expenditure without proper authority is:", 
+        options: { A: "Allowed if urgent", B: "Illegal and subject to sanctions", C: "Common practice", D: "Encouraged" }, 
+        answer: "B", 
+        topic: "Expenditure Control", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 37, 
+        text: "Recurrent expenditure is usually funded through:", 
+        options: { A: "Annual budget allocations", B: "Loans", C: "Donations", D: "Revenue surpluses" }, 
+        answer: "A", 
+        topic: "Expenditure Control", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 38, 
+        text: "Which officer is responsible for certifying expenditure?", 
+        options: { A: "Accounting Officer", B: "Head of Department", C: "Minister of Finance", D: "Auditor-General" }, 
+        answer: "A", 
+        topic: "Expenditure Control", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 39, 
+        text: "Capital projects require:", 
+        options: { A: "Detailed planning and approval", B: "Immediate spending without approval", C: "Only verbal authorization", D: "No documentation" }, 
+        answer: "A", 
+        topic: "Expenditure Control", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 40, 
+        text: "Proper control of expenditure ensures:", 
+        options: { A: "Efficient use of public funds", B: "Unlimited spending", C: "Personal gain", D: "Ignoring budget limits" }, 
+        answer: "A", 
+        topic: "Expenditure Control", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 41, 
+        text: "Who is accountable for unauthorized expenditure?", 
+        options: { A: "The Accounting Officer", B: "The Minister of Finance", C: "The Auditor-General", D: "The Clerk" }, 
+        answer: "A", 
+        topic: "Expenditure Control", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 42, 
+        text: "Expenditure classification helps in:", 
+        options: { A: "Budgeting and financial reporting", B: "Tax collection", C: "Revenue generation", D: "Payroll processing" }, 
+        answer: "A", 
+        topic: "Expenditure Control", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 43, 
+        text: "Recurrent expenditure includes all EXCEPT:", 
+        options: { A: "Salaries", B: "Maintenance costs", C: "Equipment purchase", D: "Utility bills" }, 
+        answer: "C", 
+        topic: "Expenditure Control", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 44, 
+        text: "Capital expenditure usually results in:", 
+        options: { A: "Creation of fixed assets", B: "Increased operating costs", C: "Reduction of staff", D: "Short-term liabilities" }, 
+        answer: "A", 
+        topic: "Expenditure Control", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 45, 
+        text: "Authority for expenditure is usually given by:", 
+        options: { A: "Budget approval", B: "Revenue collection", C: "Procurement process", D: "Audit report" }, 
+        answer: "A", 
+        topic: "Expenditure Control", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 46, 
+        text: "What is the primary purpose of expenditure classification?", 
+        options: { A: "To ensure proper budgeting and control", B: "To increase government revenue", C: "To eliminate expenditures", D: "To avoid audits" }, 
+        answer: "A", 
+        topic: "Expenditure Control", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 47, 
+        text: "Which of the following is NOT a common expenditure classification?", 
+        options: { A: "Recurrent", B: "Capital", C: "Revenue", D: "Personal" }, 
+        answer: "D", 
+        topic: "Expenditure Control", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 48, 
+        text: "Control of expenditure helps in:", 
+        options: { A: "Preventing unauthorized spending", B: "Increasing expenditure limits", C: "Reducing salaries", D: "Avoiding procurement" }, 
+        answer: "A", 
+        topic: "Expenditure Control", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 49, 
+        text: "What document usually provides guidelines for expenditure classification?", 
+        options: { A: "Financial Regulations", B: "Invoice", C: "Receipt", D: "Audit Report" }, 
+        answer: "A", 
+        topic: "Expenditure Control", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 50, 
+        text: "Expenditure control ensures compliance with:", 
+        options: { A: "Budgetary provisions", B: "Personal preferences", C: "Political orders", D: "Public opinion" }, 
+        answer: "A", 
+        topic: "Expenditure Control", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 51, 
+        text: "Which officer is responsible for expenditure control in a department?", 
+        options: { A: "Accounting Officer", B: "Clerk", C: "Minister", D: "Auditor-General" }, 
+        answer: "A", 
+        topic: "Expenditure Control", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 52, 
+        text: "Classification of expenditure aids in:", 
+        options: { A: "Financial reporting and accountability", B: "Increasing taxes", C: "Payroll processing", D: "Asset disposal" }, 
+        answer: "A", 
+        topic: "Expenditure Control", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 53, 
+        text: "What happens if expenditure exceeds authorized limits?", 
+        options: { A: "It is considered unauthorized and illegal", B: "It is accepted without question", C: "It leads to bonuses", D: "It is ignored" }, 
+        answer: "A", 
+        topic: "Expenditure Control", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 54, 
+        text: "Expenditure control includes all EXCEPT:", 
+        options: { A: "Verification of claims", B: "Payment approvals", C: "Unauthorized spending", D: "Budget monitoring" }, 
+        answer: "C", 
+        topic: "Expenditure Control", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 55, 
+        text: "Which of the following is a tool for expenditure control?", 
+        options: { A: "Budgetary allocation", B: "Staff recruitment", C: "Public relations", D: "Revenue collection" }, 
+        answer: "A", 
+        topic: "Expenditure Control", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 56, 
+        text: "Proper classification of expenditure assists in:", 
+        options: { A: "Transparency and efficiency", B: "Salary increments", C: "Political campaigns", D: "Tax evasion" }, 
+        answer: "A", 
+        topic: "Expenditure Control", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 57, 
+        text: "Expenditure classified under capital is typically:", 
+        options: { A: "Long-term investment", B: "Daily operational cost", C: "Salary payment", D: "Utility bills" }, 
+        answer: "A", 
+        topic: "Expenditure Control", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 58, 
+        text: "Who reviews expenditure reports for compliance?", 
+        options: { A: "Internal auditors", B: "Tax officers", C: "Politicians", D: "Public" }, 
+        answer: "A", 
+        topic: "Expenditure Control", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 59, 
+        text: "Which of the following is a consequence of poor expenditure control?", 
+        options: { A: "Misappropriation of funds", B: "Increased revenue", C: "Reduced spending", D: "Improved services" }, 
+        answer: "A", 
+        topic: "Expenditure Control", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 60, 
+        text: "Expenditure control policies are usually set by:", 
+        options: { A: "Finance Ministry", B: "Human Resources", C: "Marketing Department", D: "Legal Department" }, 
+        answer: "A", 
+        topic: "Expenditure Control", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 76, 
+        text: "What is the primary objective of payment procedures?", 
+        options: { A: "To ensure authorized and timely payments", B: "To delay payments indefinitely", C: "To avoid paying suppliers", D: "To increase expenditures" }, 
+        answer: "A", 
+        topic: "Payment Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 77, 
+        text: "Which document must accompany a payment voucher?", 
+        options: { A: "Invoice or supporting documents", B: "Personal letters", C: "Political endorsements", D: "Budget proposals" }, 
+        answer: "A", 
+        topic: "Payment Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 78, 
+        text: "Who authorizes payments in government departments?", 
+        options: { A: "Accounting Officer", B: "Minister", C: "Clerk", D: "Public" }, 
+        answer: "A", 
+        topic: "Payment Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 79, 
+        text: "Payments should only be made against:", 
+        options: { A: "Approved and certified claims", B: "Personal requests", C: "Political favors", D: "Oral agreements" }, 
+        answer: "A", 
+        topic: "Payment Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 80, 
+        text: "What is a payment voucher?", 
+        options: { A: "A document authorizing payment", B: "A receipt for goods", C: "A budget proposal", D: "A salary slip" }, 
+        answer: "A", 
+        topic: "Payment Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 81, 
+        text: "Which of the following is NOT part of payment procedures?", 
+        options: { A: "Unauthorized payments", B: "Verification of claims", C: "Certification by authorized officers", D: "Proper record keeping" }, 
+        answer: "A", 
+        topic: "Payment Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 82, 
+        text: "What ensures payments are made within budgetary limits?", 
+        options: { A: "Expenditure control", B: "Personal discretion", C: "Political influence", D: "Public opinion" }, 
+        answer: "A", 
+        topic: "Payment Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 83, 
+        text: "Payment procedures promote:", 
+        options: { A: "Transparency and accountability", B: "Corruption and fraud", C: "Delays and inefficiency", D: "Unregulated spending" }, 
+        answer: "A", 
+        topic: "Payment Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 84, 
+        text: "Who is responsible for checking the accuracy of payment details?", 
+        options: { A: "Finance Officer", B: "Clerk", C: "Minister", D: "Supplier" }, 
+        answer: "A", 
+        topic: "Payment Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 85, 
+        text: "Payments should be supported by:", 
+        options: { A: "Proper documentation", B: "Verbal agreements", C: "Political directives", D: "Public demands" }, 
+        answer: "A", 
+        topic: "Payment Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 86, 
+        text: "Which payment method is commonly used in government?", 
+        options: { A: "Cheque or electronic transfer", B: "Cash without records", C: "Personal bank drafts", D: "Political donations" }, 
+        answer: "A", 
+        topic: "Payment Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 87, 
+        text: "What is the consequence of unauthorized payments?", 
+        options: { A: "Disciplinary action and penalties", B: "Increased funding", C: "Recognition and awards", D: "No consequences" }, 
+        answer: "A", 
+        topic: "Payment Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 88, 
+        text: "Payment procedures require:", 
+        options: { A: "Compliance with Financial Regulations", B: "Ignoring invoices", C: "Delaying approvals", D: "Unilateral decisions" }, 
+        answer: "A", 
+        topic: "Payment Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 89, 
+        text: "Proper payment procedures help in:", 
+        options: { A: "Preventing fraud and errors", B: "Increasing errors", C: "Reducing budgets", D: "Avoiding audits" }, 
+        answer: "A", 
+        topic: "Payment Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 90, 
+        text: "The final payment authorization lies with the:", 
+        options: { A: "Accounting Officer", B: "Supplier", C: "Minister", D: "Auditor-General" }, 
+        answer: "A", 
+        topic: "Payment Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 91, 
+        text: "Who is responsible for opening and operating government bank accounts?", 
+        options: { A: "Accounting Officer", B: "Minister", C: "Clerk", D: "Supplier" }, 
+        answer: "A", 
+        topic: "Banking Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 92, 
+        text: "Government bank accounts should be operated based on:", 
+        options: { A: "Financial Regulations and proper authorization", B: "Personal discretion", C: "Political influence", D: "Public opinion" }, 
+        answer: "A", 
+        topic: "Banking Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 93, 
+        text: "What is the purpose of a cheque in government payments?", 
+        options: { A: "To authorize payment from the bank account", B: "To request funds from the public", C: "To record cash transactions", D: "To delay payments" }, 
+        answer: "A", 
+        topic: "Banking Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 94, 
+        text: "Who is authorized to sign cheques on behalf of government?", 
+        options: { A: "Designated signatories", B: "Any employee", C: "Minister’s family", D: "Suppliers" }, 
+        answer: "A", 
+        topic: "Banking Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 95, 
+        text: "Cheques must be issued only for:", 
+        options: { A: "Approved and certified payments", B: "Personal expenses", C: "Political donations", D: "Unapproved claims" }, 
+        answer: "A", 
+        topic: "Banking Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 96, 
+        text: "What should be done with unused cheque books?", 
+        options: { A: "Kept securely and accounted for", B: "Given away to staff", C: "Discarded carelessly", D: "Used for personal purposes" }, 
+        answer: "A", 
+        topic: "Banking Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 97, 
+        text: "Which document supports the issuance of a cheque?", 
+        options: { A: "Payment voucher", B: "Personal letter", C: "Budget proposal", D: "Political directive" }, 
+        answer: "A", 
+        topic: "Banking Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 98, 
+        text: "Bank reconciliations should be carried out:", 
+        options: { A: "Monthly", B: "Annually", C: "Only on request", D: "Never" }, 
+        answer: "A", 
+        topic: "Banking Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 99, 
+        text: "Who is responsible for preparing bank reconciliations?", 
+        options: { A: "Finance Officer", B: "Minister", C: "Clerk", D: "Supplier" }, 
+        answer: "A", 
+        topic: "Banking Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 100, 
+        text: "Bank accounts should be maintained for:", 
+        options: { A: "All government funds and transactions", B: "Personal use", C: "Political activities", D: "Non-government entities" }, 
+        answer: "A", 
+        topic: "Banking Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 101, 
+        text: "What is the consequence of unauthorized cheque issuance?", 
+        options: { A: "Disciplinary action and recovery of funds", B: "Recognition", C: "Promotion", D: "No consequences" }, 
+        answer: "A", 
+        topic: "Banking Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 102, 
+        text: "A cheque must bear:", 
+        options: { A: "Correct date and authorized signatures", B: "Personal notes", C: "Political slogans", D: "Unrelated endorsements" }, 
+        answer: "A", 
+        topic: "Banking Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 103, 
+        text: "Crossing a cheque indicates:", 
+        options: { A: "It must be paid into a bank account", B: "It can be cashed anywhere", C: "It is a personal cheque", D: "It is void" }, 
+        answer: "A", 
+        topic: "Banking Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 104, 
+        text: "A stale cheque is one that:", 
+        options: { A: "Is presented after six months from date of issue", B: "Is endorsed by the recipient", C: "Is issued without authorization", D: "Is lost" }, 
+        answer: "A", 
+        topic: "Banking Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 105, 
+        text: "The best practice for cheque storage is:", 
+        options: { A: "Secure and controlled access", B: "Public display", C: "Discarding after use", D: "Lending to others" }, 
+        answer: "A", 
+        topic: "Banking Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 106, 
+        text: "Who is responsible for opening and operating government bank accounts?", 
+        options: { A: "Accounting Officer", B: "Minister", C: "Clerk", D: "Supplier" }, 
+        answer: "A", 
+        topic: "Banking Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 107, 
+        text: "Government bank accounts should be operated based on:", 
+        options: { A: "Financial Regulations and proper authorization", B: "Personal discretion", C: "Political influence", D: "Public opinion" }, 
+        answer: "A", 
+        topic: "Banking Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 108, 
+        text: "What is the purpose of a cheque in government payments?", 
+        options: { A: "To authorize payment from the bank account", B: "To request funds from the public", C: "To record cash transactions", D: "To delay payments" }, 
+        answer: "A", 
+        topic: "Banking Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 109, 
+        text: "Who is authorized to sign cheques on behalf of government?", 
+        options: { A: "Designated signatories", B: "Any employee", C: "Minister’s family", D: "Suppliers" }, 
+        answer: "A", 
+        topic: "Banking Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 110, 
+        text: "Cheques must be issued only for:", 
+        options: { A: "Approved and certified payments", B: "Personal expenses", C: "Political donations", D: "Unapproved claims" }, 
+        answer: "A", 
+        topic: "Banking Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 111, 
+        text: "What should be done with unused cheque books?", 
+        options: { A: "Kept securely and accounted for", B: "Given away to staff", C: "Discarded carelessly", D: "Used for personal purposes" }, 
+        answer: "A", 
+        topic: "Banking Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 112, 
+        text: "Which document supports the issuance of a cheque?", 
+        options: { A: "Payment voucher", B: "Personal letter", C: "Budget proposal", D: "Political directive" }, 
+        answer: "A", 
+        topic: "Banking Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 113, 
+        text: "Bank reconciliations should be carried out:", 
+        options: { A: "Monthly", B: "Annually", C: "Only on request", D: "Never" }, 
+        answer: "A", 
+        topic: "Banking Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 114, 
+        text: "Who is responsible for preparing bank reconciliations?", 
+        options: { A: "Finance Officer", B: "Minister", C: "Clerk", D: "Supplier" }, 
+        answer: "A", 
+        topic: "Banking Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 115, 
+        text: "Bank accounts should be maintained for:", 
+        options: { A: "All government funds and transactions", B: "Personal use", C: "Political activities", D: "Non-government entities" }, 
+        answer: "A", 
+        topic: "Banking Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 116, 
+        text: "What is the consequence of unauthorized cheque issuance?", 
+        options: { A: "Disciplinary action and recovery of funds", B: "Recognition", C: "Promotion", D: "No consequences" }, 
+        answer: "A", 
+        topic: "Banking Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 117, 
+        text: "A cheque must bear:", 
+        options: { A: "Correct date and authorized signatures", B: "Personal notes", C: "Political slogans", D: "Unrelated endorsements" }, 
+        answer: "A", 
+        topic: "Banking Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 118, 
+        text: "Crossing a cheque indicates:", 
+        options: { A: "It must be paid into a bank account", B: "It can be cashed anywhere", C: "It is a personal cheque", D: "It is void" }, 
+        answer: "A", 
+        topic: "Banking Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 119, 
+        text: "A stale cheque is one that:", 
+        options: { A: "Is presented after six months from date of issue", B: "Is endorsed by the recipient", C: "Is issued without authorization", D: "Is lost" }, 
+        answer: "A", 
+        topic: "Banking Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 120, 
+        text: "The best practice for cheque storage is:", 
+        options: { A: "Secure and controlled access", B: "Public display", C: "Discarding after use", D: "Lending to others" }, 
+        answer: "A", 
+        topic: "Banking Procedures", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 121, 
+        text: "What is the primary purpose of the cash book in government accounting?", 
+        options: { A: "To record all cash receipts and payments", B: "To track bank loans", C: "To monitor political donations", D: "To prepare payroll" }, 
+        answer: "A", 
+        topic: "Cash Book", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 122, 
+        text: "How often should the cash book be balanced?", 
+        options: { A: "Daily", B: "Monthly", C: "Quarterly", D: "Annually" }, 
+        answer: "B", 
+        topic: "Cash Book", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 123, 
+        text: "Who is responsible for maintaining the cash book?", 
+        options: { A: "Accounting Officer", B: "Minister", C: "Cashier", D: "Clerk" }, 
+        answer: "C", 
+        topic: "Cash Book", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 124, 
+        text: "Which document should support entries in the cash book?", 
+        options: { A: "Receipts and payment vouchers", B: "Budget reports", C: "Staff attendance registers", D: "Political statements" }, 
+        answer: "A", 
+        topic: "Cash Book", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 125, 
+        text: "What is the effect of not balancing the cash book timely?", 
+        options: { A: "Inaccurate financial records", B: "Improved transparency", C: "Faster payment processing", D: "No effect" }, 
+        answer: "A", 
+        topic: "Cash Book", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 126, 
+        text: "The monthly accounts should include:", 
+        options: { A: "Summary of all transactions within the month", B: "Personal expenses", C: "Election campaign costs", D: "Political contributions" }, 
+        answer: "A", 
+        topic: "Cash Book", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 127, 
+        text: "What action should be taken if discrepancies are found in the cash book?", 
+        options: { A: "Investigate and correct errors immediately", B: "Ignore them", C: "Hide them", D: "Delay the balancing" }, 
+        answer: "C", 
+        topic: "Cash Book", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 128, 
+        text: "Cash book entries must be supported by:", 
+        options: { A: "Original receipts and payment vouchers", B: "Personal notes", C: "Political directives", D: "Oral instructions" }, 
+        answer: "A", 
+        topic: "Cash Book", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 129, 
+        text: "Which of the following is a key control measure for cash book maintenance?", 
+        options: { A: "Regular reconciliation with bank statements", B: "No supervision", C: "Irregular audits", D: "Allowing anyone to record transactions" }, 
+        answer: "A", 
+        topic: "Cash Book", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 130, 
+        text: "Who should review the monthly accounts prepared from the cash book?", 
+        options: { A: "Finance Officer or Accounting Officer", B: "Political leader", C: "Security personnel", D: "Suppliers" }, 
+        answer: "B", 
+        topic: "Cash Book", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 131, 
+        text: "The cash book is used to monitor:", 
+        options: { A: "Cash flow and liquidity", B: "Loan agreements", C: "Staff recruitment", D: "Political donations" }, 
+        answer: "A", 
+        topic: "Cash Book", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 132, 
+        text: "What type of cash book records both receipts and payments?", 
+        options: { A: "Double column cash book", B: "Single column cash book", C: "Petty cash book", D: "Payroll cash book" }, 
+        answer: "B", 
+        topic: "Cash Book", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 133, 
+        text: "The cash book should be kept:", 
+        options: { A: "In a safe and accessible place", B: "In a public notice board", C: "At the Minister’s office", D: "With the security guard" }, 
+        answer: "A", 
+        topic: "Cash Book", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 134, 
+        text: "Monthly accounts should be submitted to:", 
+        options: { A: "Higher authorities for review and approval", B: "Political parties", C: "Media houses", D: "General public" }, 
+        answer: "A", 
+        topic: "Cash Book", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 135, 
+        text: "Timely updating of the cash book helps in:", 
+        options: { A: "Preventing fraud and errors", B: "Increasing political influence", C: "Reducing workload", D: "Delaying payments" }, 
+        answer: "A", 
+        topic: "Cash Book", 
+        subject: "FRRs" 
+    },
+{ 
+        qId: 136, 
+        text: "What is the main purpose of adjustments in financial records?", 
+        options: { A: "To correct errors and update balances", B: "To increase the budget", C: "To reduce staff salaries", D: "To change accounting policies" }, 
+        answer: "A", 
+        topic: "Adjustments", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 137, 
+        text: "Which document usually supports adjustment entries?", 
+        options: { A: "Adjustment vouchers", B: "Cash receipts", C: "Purchase orders", D: "Meeting minutes" }, 
+        answer: "C", 
+        topic: "Adjustments", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 138, 
+        text: "When should adjustments be made in the accounts?", 
+        options: { A: "Before the preparation of final accounts", B: "After the audit", C: "At the end of the financial year only", D: "Only when errors are detected" }, 
+        answer: "A", 
+        topic: "Adjustments", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 139, 
+        text: "What is a common reason for making adjustments?", 
+        options: { A: "To reflect accrued expenses and incomes", B: "To avoid taxes", C: "To hide losses", D: "To increase political funding" }, 
+        answer: "B", 
+        topic: "Adjustments", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 140, 
+        text: "Which of the following is NOT an adjustment?", 
+        options: { A: "Budget allocation", B: "Accrued expenses", C: "Prepaid expenses", D: "Depreciation" }, 
+        answer: "A", 
+        topic: "Adjustments", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 141, 
+        text: "Adjustments ensure that financial statements are:", 
+        options: { A: "Accurate and fair", B: "Delayed", C: "Inconsistent", D: "Politically influenced" }, 
+        answer: "A", 
+        topic: "Adjustments", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 142, 
+        text: "Who approves the adjustment entries?", 
+        options: { A: "Accounting officer", B: "Security personnel", C: "Political leader", D: "Public" }, 
+        answer: "A", 
+        topic: "Adjustments", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 143, 
+        text: "Adjustments can be made for:", 
+        options: { A: "Unrecorded liabilities", B: "Staff promotions", C: "Election campaigns", D: "Purchase of vehicles" }, 
+        answer: "A", 
+        topic: "Adjustments", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 144, 
+        text: "The adjustment process should be:", 
+        options: { A: "Documented and authorized", B: "Hidden from auditors", C: "Done without evidence", D: "Performed by any staff" }, 
+        answer: "A", 
+        topic: "Adjustments", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 145, 
+        text: "Which of the following adjustments relates to fixed assets?", 
+        options: { A: "Depreciation", B: "Cash advance", C: "Salary arrears", D: "Loan repayments" }, 
+        answer: "A", 
+        topic: "Adjustments", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 146, 
+        text: "Failure to make necessary adjustments results in:", 
+        options: { A: "Misleading financial statements", B: "Higher revenues", C: "Lower expenses", D: "Increased staff morale" }, 
+        answer: "A", 
+        topic: "Adjustments", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 147, 
+        text: "What is accrued income?", 
+        options: { A: "Income earned but not yet received", B: "Income received in advance", C: "Donations from staff", D: "Political contributions" }, 
+        answer: "A", 
+        topic: "Adjustments", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 148, 
+        text: "Prepaid expenses are recorded as:", 
+        options: { A: "Assets", B: "Liabilities", C: "Revenue", D: "Expenses" }, 
+        answer: "A", 
+        topic: "Adjustments", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 149, 
+        text: "Adjustment entries are usually made in:", 
+        options: { A: "The ledger accounts", B: "Personal diaries", C: "Meeting notes", D: "Staff files" }, 
+        answer: "A", 
+        topic: "Adjustments", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 150, 
+        text: "The main benefit of adjustments is to:", 
+        options: { A: "Ensure matching of income and expenses", B: "Increase budget allocations", C: "Reduce workload", D: "Avoid audits" }, 
+        answer: "A", 
+        topic: "Adjustments", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 151, 
+        text: "What is an imprest?", 
+        options: { A: "A fixed sum of money given to an officer for petty expenses", B: "A bonus allowance for senior officers", C: "A loan given to contractors", D: "A savings account for ministries" }, 
+        answer: "A", 
+        topic: "Imprest", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 152, 
+        text: "Who is responsible for retiring an imprest?", 
+        options: { A: "The imprest holder", B: "The accounting officer", C: "The auditor", D: "The treasury clerk" }, 
+        answer: "A", 
+        topic: "Imprest", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 153, 
+        text: "Which of the following is NOT a valid use of imprest?", 
+        options: { A: "Personal entertainment", B: "Minor office repairs", C: "Transport fares", D: "Stationery purchases" }, 
+        answer: "A", 
+        topic: "Imprest", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 154, 
+        text: "When should imprest be retired?", 
+        options: { A: "Immediately after the purpose is completed", B: "At the end of the year", C: "When the officer is promoted", D: "When budget is approved" }, 
+        answer: "A", 
+        topic: "Imprest", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 155, 
+        text: "What document is used to account for how imprest was spent?", 
+        options: { A: "Retirement voucher", B: "Salary slip", C: "Contract agreement", D: "Asset register" }, 
+        answer: "A", 
+        topic: "Imprest", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 156, 
+        text: "What happens if an imprest is not retired timely?", 
+        options: { A: "It is considered a personal liability", B: "It is written off", C: "It becomes a loan", D: "It is ignored" }, 
+        answer: "A", 
+        topic: "Imprest", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 157, 
+        text: "A petty cash book is used to record:", 
+        options: { A: "Daily transactions using imprest", B: "Bank loans", C: "Contract approvals", D: "Staff postings" }, 
+        answer: "A", 
+        topic: "Imprest", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 158, 
+        text: "Imprest is usually granted to:", 
+        options: { A: "Officers needing to make frequent minor expenses", B: "Political candidates", C: "Contractors", D: "Auditors" }, 
+        answer: "A", 
+        topic: "Imprest", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 159, 
+        text: "Which of these must accompany the retirement of imprest?", 
+        options: { A: "Receipts and expenditure details", B: "Staff leave form", C: "Nominal roll", D: "Store ledger" }, 
+        answer: "A", 
+        topic: "Imprest", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 160, 
+        text: "A permanent imprest differs from a special imprest in that it is:", 
+        options: { A: "Continuous and renewable", B: "Only used for contracts", C: "Stored in a safe", D: "Issued by the president" }, 
+        answer: "A", 
+        topic: "Imprest", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 161, 
+        text: "Before granting an imprest, what must be authorized?", 
+        options: { A: "The amount and purpose", B: "Staff ID", C: "Leave approval", D: "Vehicle logbook" }, 
+        answer: "A", 
+        topic: "Imprest", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 162, 
+        text: "Imprest can be replenished when:", 
+        options: { A: "It is retired and accounted for properly", B: "A new budget is approved", C: "Staff travels", D: "Auditors visit" }, 
+        answer: "A", 
+        topic: "Imprest", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 163, 
+        text: "Imprest should be kept:", 
+        options: { A: "Securely and used only for official purposes", B: "In a personal account", C: "With a relative", D: "In a savings box" }, 
+        answer: "A", 
+        topic: "Imprest", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 164, 
+        text: "The amount of imprest is determined based on:", 
+        options: { A: "Estimated frequency and amount of minor expenses", B: "Salary grade level", C: "Length of service", D: "Political affiliation" }, 
+        answer: "A", 
+        topic: "Imprest", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 165, 
+        text: "Special imprest is issued for:", 
+        options: { A: "A specific assignment or event", B: "Daily feeding", C: "Paying salaries", D: "Vehicle purchase" }, 
+        answer: "A", 
+        topic: "Imprest", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 166, 
+        text: "Who is responsible for the custody of public funds in a ministry or department?", 
+        options: { A: "Cashier", B: "Store Officer", C: "Internal Auditor", D: "Accounting Officer" }, 
+        answer: "D", 
+        topic: "Custody", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 167, 
+        text: "Public money must be kept in:", 
+        options: { A: "Designated bank accounts", B: "Personal lockers", C: "Staff wallets", D: "Petty cash drawers" }, 
+        answer: "A", 
+        topic: "Custody", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 168, 
+        text: "Security books include all of the following EXCEPT:", 
+        options: { A: "Cheque books", B: "Receipts", C: "Duty rosters", D: "Licences" }, 
+        answer: "C", 
+        topic: "Custody", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 169, 
+        text: "Loss of public money must be reported immediately to:", 
+        options: { A: "Head of Department", B: "Federal Inland Revenue Service", C: "Permanent Secretary", D: "Auditor-General" }, 
+        answer: "A", 
+        topic: "Custody", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 170, 
+        text: "What is the required action when public stamps are stolen?", 
+        options: { A: "Report and replace them", B: "Use alternatives", C: "Ignore the loss", D: "Delay report for verification" }, 
+        answer: "A", 
+        topic: "Custody", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 171, 
+        text: "Custody of revenue books must be strictly controlled to prevent:", 
+        options: { A: "Misuse and fraud", B: "High printing costs", C: "Multiple accounts", D: "Excess expenditure" }, 
+        answer: "A", 
+        topic: "Custody", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 172, 
+        text: "Which officer keeps the keys to the cash safe?", 
+        options: { A: "Cashier", B: "Cleaner", C: "Messenger", D: "Security Guard" }, 
+        answer: "A", 
+        topic: "Custody", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 173, 
+        text: "Duplicate copies of valuable documents should be kept in:", 
+        options: { A: "Fire-proof cabinets", B: "Library", C: "Store room", D: "Supervisor’s desk" }, 
+        answer: "A", 
+        topic: "Custody", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 174, 
+        text: "Before taking over custody of cash or stamps, an officer must:", 
+        options: { A: "Sign a hand-over note", B: "Pay a fee", C: "Take a photograph", D: "Submit a resume" }, 
+        answer: "A", 
+        topic: "Custody", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 175, 
+        text: "Access to public funds should be limited to:", 
+        options: { A: "Authorized officers only", B: "Senior staff", C: "Political appointees", D: "Anyone on request" }, 
+        answer: "A", 
+        topic: "Custody", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 176, 
+        text: "Official stamps must be used for:", 
+        options: { A: "Authenticating government documents", B: "Decorations", C: "Revenue generation", D: "Office branding" }, 
+        answer: "A", 
+        topic: "Custody", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 177, 
+        text: "Revenue stamps must be stored in:", 
+        options: { A: "Locked safes", B: "Desk drawers", C: "Bookshelves", D: "Personal lockers" }, 
+        answer: "A", 
+        topic: "Custody", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 178, 
+        text: "Which of the following is a risk if custody of documents is not secured?", 
+        options: { A: "Fraud and unauthorized use", B: "Overdraft charges", C: "Weather damage", D: "Increased payroll" }, 
+        answer: "A", 
+        topic: "Custody", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 179, 
+        text: "Who must authorize the destruction of old security documents?", 
+        options: { A: "Accounting Officer", B: "Cleaner", C: "Driver", D: "Office assistant" }, 
+        answer: "A", 
+        topic: "Custody", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 180, 
+        text: "In the absence of the main custodian, access to public money requires:", 
+        options: { A: "Formal authorization and witness", B: "Verbal permission", C: "No protocol", D: "Group decision" }, 
+        answer: "A", 
+        topic: "Custody", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 181, 
+        text: "What is the primary purpose of an audit inspection?", 
+        options: { A: "To verify financial records and ensure compliance", B: "To promote staff welfare", C: "To punish defaulters", D: "To manage inventory levels" }, 
+        answer: "A", 
+        topic: "Audits", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 182, 
+        text: "Audit queries must be answered within how many days?", 
+        options: { A: "21 days", B: "7 days", C: "30 days", D: "14 days" }, 
+        answer: "D", 
+        topic: "Audits", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 183, 
+        text: "The office responsible for conducting audit inspections is the:", 
+        options: { A: "Office of the Auditor-General", B: "Civil Service Commission", C: "Ministry of Finance", B: "Bureau of Public Enterprises" }, 
+        answer: "A", 
+        topic: "Audits", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 184, 
+        text: "An audit inspection may cover all of the following EXCEPT:", 
+        options: { A: "Personal affairs of staff", B: "Accounting records", C: "Expenditure returns", D: "Payment vouchers" }, 
+        answer: "A", 
+        topic: "Audits", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 185, 
+        text: "A serious audit issue that remains unresolved may lead to:", 
+        options: { A: "Disciplinary action", B: "Staff retreat", C: "Bonus payment", D: "Promotion" }, 
+        answer: "A", 
+        topic: "Audits", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 186, 
+        text: "Which document is commonly reviewed during audit inspections?", 
+        options: { A: "Cash books", B: "Training manual", C: "Transport logbook", D: "Duty schedule" }, 
+        answer: "A", 
+        topic: "Auditing", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 187, 
+        text: "What is issued to a department at the end of an audit inspection?", 
+        options: { A: "Audit report", B: "Tax clearance", C: "Voucher", D: "Budget estimate" }, 
+        answer: "A", 
+        topic: "Audits", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 188, 
+        text: "The audit inspection process helps in:", 
+        options: { A: "Ensuring proper financial management", B: "Reducing staff workload", C: "Organizing office space", D: "Speeding up procurement" }, 
+        answer: "A", 
+        topic: "Audits", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 189, 
+        text: "Who is expected to respond to audit queries?", 
+        options: { A: "The officer concerned", B: "Security officer", C: "Storekeeper", D: "Driver" }, 
+        answer: "A", 
+        topic: "Audits", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 190, 
+        text: "Failure to answer audit queries can result in:", 
+        options: { A: "Surcharge", B: "Pay raise", C: "Overtime allowance", D: "Holiday bonus" }, 
+        answer: "A", 
+        topic: "Audits", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 191, 
+        text: "Which of the following best describes a 'surcharge' in audit?", 
+        options: { A: "An amount recoverable due to financial irregularity", B: "An allowance for auditors", C: "A fee for inspection", D: "A financial bonus" }, 
+        answer: "A", 
+        topic: "Audits", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 192, 
+        text: "Audit inspections are usually carried out:", 
+        options: { A: "Periodically or when required", B: "Weekly", C: "Once in five years", D: "By request from the union" }, 
+        answer: "A", 
+        topic: "Audits", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 193, 
+        text: "Who may accompany audit teams during inspection?", 
+        options: { A: "Internal auditors", B: "Teachers", C: "Drivers", D: "Nurses" }, 
+        answer: "A", 
+        topic: "Audits", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 194, 
+        text: "Which of the following may not be a finding in an audit report?", 
+        options: { A: "Birthday celebrations", B: "Overpayment", C: "Unretired imprests", D: "Unauthorized expenditures" }, 
+        answer: "A", 
+        topic: "Audits", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 195, 
+        text: "The key benefit of audit inspection is to:", 
+        options: { A: "Promote accountability and transparency", B: "Support staff transfers", C: "Upgrade IT systems", D: "Hire new staff" }, 
+        answer: "A", 
+        topic: "Audits", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 196, 
+        text: "Which of the following best defines a deposit in government financial regulations?", 
+        options: { A: "An expenditure awaiting approval", B: "Revenue retained for capital projects", C: "Money received and held temporarily", D: "Funds for payment of salaries" }, 
+        answer: "C", 
+        topic: "Deposits", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 197, 
+        text: "Deposits that remain unclaimed after a specified period are classified as?", 
+        options: { A: "Revenue", B: "Unserviceable funds", C: "Forfeitures", D: "Miscellaneous expenses" }, 
+        answer: "A", 
+        topic: "Deposits", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 198, 
+        text: "Which register is used to record all deposit transactions?", 
+        options: { A: "Vote Book", B: "Cash Book", C: "Deposit Ledger", D: "Expenditure Register" }, 
+        answer: "C", 
+        topic: "Deposits", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 199, 
+        text: "Refund of deposit can be made only when?", 
+        options: { A: "Approved by the accountant", B: "Authorized by the Auditor-General", C: "Properly claimed and supported", D: "A vote is created" }, 
+        answer: "C", 
+        topic: "Deposits", 
+        subject: "FRRs" 
+    },
+    { 
+        qId: 200, 
+        text: "Which officer is primarily responsible for the safe custody of deposit records?", 
+        options: { A: "Head of Procurement", B: "Accountant", C: "Auditor", D: "Cashier" }, 
+        answer: "B", 
+        topic: "Deposits", 
+        subject: "FRRs" 
+    },
+    {
+    qId: 201,
+    text: "When a deposit is refunded, what accounting entry is made?",
+    options: { A: "Debit revenue, credit expenditure", B: "Credit deposit ledger, debit cash book", C: "Credit cash book, debit deposit ledger", D: "Credit vote book, debit cash book" },
+    answer: "C",
+    topic: "Deposits",
+    subject: "FRRs"
+  },
+  {
+    qId: 202,
+    text: "Under what condition can deposits be transferred to revenue?",
+    options: { A: "When the depositor consents", B: "After 10 years", C: "If not claimed within the statutory period", D: "When the ministry is dissolved" },
+    answer: "C",
+    topic: "Deposits",
+    subject: "FRRs"
+  },
+  {
+    qId: 203,
+    text: "All deposit records must be retained for a minimum of how many years?",
+    options: { A: "3 years", B: "5 years", C: "7 years", D: "10 years" },
+    answer: "D",
+    topic: "Deposits",
+    subject: "FRRs"
+  },
+  {
+    qId: 204,
+    text: "Which of the following is NOT a valid reason to hold a deposit?",
+    options: { A: "Security for contract", B: "Performance bond", C: "Pending contract payment", D: "To pay personal debt" },
+    answer: "D",
+    topic: "Deposits",
+    subject: "FRRs"
+  },
+  {
+    qId: 205,
+    text: "Deposits relating to unexecuted contracts should be?",
+    options: { A: "Forfeited", B: "Transferred to reserves", C: "Held in suspense", D: "Returned to the depositor" },
+    answer: "D",
+    topic: "Deposits",
+    subject: "FRRs"
+  },
+  {
+    qId: 206,
+    text: "Who determines the period after which unclaimed deposits are considered revenue?",
+    options: { A: "President", B: "Auditor-General", C: "Accountant-General", D: "National Assembly" },
+    answer: "C",
+    topic: "Deposits",
+    subject: "FRRs"
+  },
+  {
+    qId: 207,
+    text: "The classification of deposits as liabilities is due to their?",
+    options: { A: "Recurring nature", B: "Temporary custody", C: "Expenditure status", D: "Budgetary importance" },
+    answer: "B",
+    topic: "Deposits",
+    subject: "FRRs"
+  },
+  {
+    qId: 208,
+    text: "A deposit account must be supported by which of the following?",
+    options: { A: "Bank statement", B: "Receipted voucher", C: "Letter from the depositor", D: "Deposit slip and relevant documentation" },
+    answer: "D",
+    topic: "Deposits",
+    subject: "FRRs"
+  },
+  {
+    qId: 209,
+    text: "When deposits are repaid, it should be noted in the?",
+    options: { A: "Expenditure Ledger", B: "Deposit Ledger and Cash Book", C: "Store Register", D: "Nominal Roll" },
+    answer: "B",
+    topic: "Deposits",
+    subject: "FRRs"
+  },
+  {
+    qId: 210,
+    text: "At the end of each fiscal year, outstanding deposits should be?",
+    options: { A: "Written off", B: "Revalidated", C: "Reviewed and reported", D: "Returned to the Treasury" },
+    answer: "C",
+    topic: "Deposits",
+    subject: "FRRs"
+  },
+  {
+    qId: 211,
+    text: "Which of the following best defines a government advance?",
+    options: { A: "A payment made for completed projects", B: "A loan granted to public servants for specific purposes", C: "A donation from the treasury", D: "A grant from international partners" },
+    answer: "B",
+    topic: "Advances",
+    subject: "FRRs"
+  },
+  {
+    qId: 212,
+    text: "Personal advances are typically granted to public officers for what purpose?",
+    options: { A: "To pay salaries", B: "To support private businesses", C: "To meet specific service-related needs", D: "To fund overseas vacations" },
+    answer: "C",
+    topic: "Advances",
+    subject: "FRRs"
+  },
+  {
+    qId: 213,
+    text: "What must be done before any advance is granted?",
+    options: { A: "Approval from the National Assembly", B: "Proper application and approval by competent authority", C: "Notification of the Auditor-General", D: "Consent of the Head of State" },
+    answer: "B",
+    topic: "Advances",
+    subject: "FRRs"
+  },
+  {
+    qId: 214,
+    text: "Advances that are not recovered within the stipulated period are classified as?",
+    options: { A: "Bad debts", B: "Liabilities", C: "Loss of funds", D: "Outstanding advances" },
+    answer: "D",
+    topic: "Advances",
+    subject: "FRRs"
+  },
+  {
+    qId: 215,
+    text: "Which ledger is used to track all advances issued and repayments made?",
+    options: { A: "Vote Ledger", B: "Imprest Ledger", C: "Advance Ledger", D: "Asset Register" },
+    answer: "C",
+    topic: "Advances",
+    subject: "FRRs"
+  },
+  {
+    qId: 216,
+    text: "Advances to contractors are categorized as?",
+    options: { A: "Overheads", B: "Special imprests", C: "Other charges", D: "Contract advances" },
+    answer: "D",
+    topic: "Advances",
+    subject: "FRRs"
+  },
+  {
+    qId: 217,
+    text: "Who is responsible for the control and recovery of advances?",
+    options: { A: "Internal Auditor", B: "Head of Department", C: "Store Officer", D: "Accountant-General" },
+    answer: "B",
+    topic: "Advances",
+    subject: "FRRs"
+  },
+  {
+    qId: 218,
+    text: "Which of the following is NOT a type of advance?",
+    options: { A: "Travel advance", B: "Salary advance", C: "Capital advance", D: "Vehicle advance" },
+    answer: "C",
+    topic: "Advances",
+    subject: "FRRs"
+  },
+  {
+    qId: 219,
+    text: "All recoveries of advances must be recorded in the?",
+    options: { A: "Vote Book", B: "Advance Ledger", C: "Expenditure Register", D: "Cash Book" },
+    answer: "B",
+    topic: "Advances",
+    subject: "FRRs"
+  },
+  {
+    qId: 220,
+    text: "Repayment of personal advances is typically made through?",
+    options: { A: "Reimbursement", B: "Cheque payment", C: "Direct cash deposit", D: "Monthly salary deductions" },
+    answer: "D",
+    topic: "Advances",
+    subject: "FRRs"
+  },
+  {
+    qId: 221,
+    text: "What document is required to support the granting of an advance?",
+    options: { A: "Budget proposal", B: "Formal application and approval", C: "Stores receipt", D: "Nominal roll" },
+    answer: "B",
+    topic: "Advances",
+    subject: "FRRs"
+  },
+  {
+    qId: 222,
+    text: "Advances that have not been fully recovered are shown in the accounts as?",
+    options: { A: "Expenses", B: "Liabilities", C: "Assets", D: "Revenue" },
+    answer: "C",
+    topic: "Advances",
+    subject: "FRRs"
+  },
+  {
+    qId: 223,
+    text: "Refund of an unutilized portion of advance should be made?",
+    options: { A: "After 6 months", B: "Immediately upon completion of the activity", C: "Only after audit inspection", D: "When a replacement is available" },
+    answer: "B",
+    topic: "Advances",
+    subject: "FRRs"
+  },
+  {
+    qId: 224,
+    text: "Failure to retire an advance within the specified time may lead to?",
+    options: { A: "Promotion", B: "Suspension", C: "Disciplinary action", D: "Bonus payment" },
+    answer: "C",
+    topic: "Advances",
+    subject: "FRRs"
+  },
+  {
+    qId: 225,
+    text: "Who has the authority to approve the granting of advances in MDAs?",
+    options: { A: "President", B: "Auditor-General", C: "Head of Accounts", D: "Accounting Officer or Head of MDA" },
+    answer: "D",
+    topic: "Advances",
+    subject: "FRRs"
+  },
+  {
+    qId: 226,
+    text: "What is the main objective of payroll preparation in the public service?",
+    options: { A: "To overpay allowances", B: "To ensure salaries are paid to political appointees only", C: "To ensure accuracy and control of salary payments", D: "To inflate staff strength" },
+    answer: "C",
+    topic: "Payroll",
+    subject: "FRRs"
+  },
+  {
+    qId: 227,
+    text: "Which document is used as the basis for preparing the salary payroll?",
+    options: { A: "Nominal roll", B: "Store ledger", C: "Cash book", D: "Retirement list" },
+    answer: "A",
+    topic: "Payroll",
+    subject: "FRRs"
+  },
+  {
+    qId: 228,
+    text: "Who is responsible for preparing the payroll in MDAs?",
+    options: { A: "Store officer", B: "Internal auditor", C: "Account department", D: "Driver in charge" },
+    answer: "C",
+    topic: "Payroll",
+    subject: "FRRs"
+  },
+  {
+    qId: 229,
+    text: "The payroll must be certified by the Head of Accounts and the?",
+    options: { A: "Minister", B: "Budget officer", C: "Internal auditor", D: "Director of Administration" },
+    answer: "D",
+    topic: "Payroll",
+    subject: "FRRs"
+  },
+  {
+    qId: 230,
+    text: "What is the purpose of salary control registers?",
+    options: { A: "To promote junior staff", B: "To track capital projects", C: "To control salary payments and monitor variations", D: "To distribute office supplies" },
+    answer: "C",
+    topic: "Payroll",
+    subject: "FRRs"
+  },
+  {
+    qId: 231,
+    text: "A new staff must be included in the payroll only after?",
+    options: { A: "They receive their ID card", B: "Proper documentation and authorization", C: "Attending training", D: "Receiving their first promotion" },
+    answer: "B",
+    topic: "Payroll",
+    subject: "FRRs"
+  },
+  {
+    qId: 232,
+    text: "Ghost workers can best be prevented by?",
+    options: { A: "Using manual records only", B: "Avoiding salary audits", C: "Conducting regular staff verification", D: "Eliminating the payroll system" },
+    answer: "C",
+    topic: "Payroll",
+    subject: "FRRs"
+  },
+  {
+    qId: 233,
+    text: "Salary overpayments are to be treated as?",
+    options: { A: "Gifts", B: "Revenue", C: "Advances", D: "Loss of funds" },
+    answer: "D",
+    topic: "Payroll",
+    subject: "FRRs"
+  },
+  {
+    qId: 234,
+    text: "When should deductions from salaries (e.g. tax, NHF) be remitted?",
+    options: { A: "Once a year", B: "Every five years", C: "Immediately after payment", D: "Within the next quarter" },
+    answer: "C",
+    topic: "Payroll",
+    subject: "FRRs"
+  },
+  {
+    qId: 235,
+    text: "Which of the following should not be included in the payroll?",
+    options: { A: "Staff on interdiction", B: "Staff on annual leave", C: "Deceased officers", D: "Pensioners" },
+    answer: "C",
+    topic: "Payroll",
+    subject: "FRRs"
+  },
+  {
+    qId: 236,
+    text: "Which regulation governs the periodic audit of salary payments?",
+    options: { A: "Revenue Code", B: "Procurement Act", C: "Financial Regulations", D: "Penal Code" },
+    answer: "C",
+    topic: "Payroll",
+    subject: "FRRs"
+  },
+  {
+    qId: 237,
+    text: "What happens when a public servant resigns?",
+    options: { A: "Their name remains on payroll", B: "Their salary is increased", C: "They are issued a letter of commendation", D: "Their name is removed from the payroll immediately" },
+    answer: "D",
+    topic: "Payroll",
+    subject: "FRRs"
+  },
+  {
+    qId: 238,
+    text: "The internal audit unit ensures that salary payments are?",
+    options: { A: "Delayed", B: "Inflated", C: "Accurate and justified", D: "Avoided" },
+    answer: "C",
+    topic: "Payroll",
+    subject: "FRRs"
+  },
+  {
+    qId: 239,
+    text: "Which officer is responsible for verifying variations in salary payments?",
+    options: { A: "Cleaning officer", B: "Cashier", C: "Internal auditor", D: "Driver" },
+    answer: "C",
+    topic: "Payroll",
+    subject: "FRRs"
+  },
+  {
+    qId: 240,
+    text: "Unauthorized inclusion of names in the payroll constitutes?",
+    options: { A: "A mere error", B: "A civil service reform", C: "A financial irregularity", D: "A constitutional amendment" },
+    answer: "C",
+    topic: "Payroll",
+    subject: "FRRs"
+  },
+  {
+    qId: 241,
+    text: "What does 'Self-Accounting Status' imply for a government agency?",
+    options: { A: "It operates without oversight", B: "It prepares and manages its own budget and accounts", C: "It collects taxes independently", D: "It no longer reports to the National Assembly" },
+    answer: "B",
+    topic: "Self-Accounting",
+    subject: "FRRs"
+  },
+  {
+    qId: 242,
+    text: "Which body approves the grant of self-accounting status to MDAs?",
+    options: { A: "Public Complaints Commission", B: "National Orientation Agency", C: "Minister of Finance", D: "Federal Executive Council" },
+    answer: "D",
+    topic: "Self-Accounting",
+    subject: "FRRs"
+  },
+  {
+    qId: 243,
+    text: "Self-accounting agencies are responsible for which of the following?",
+    options: { A: "Issuing currency", B: "Carrying out their own internal and external audit", C: "Creating laws", D: "Conducting political campaigns" },
+    answer: "B",
+    topic: "Self-Accounting",
+    subject: "FRRs"
+  },
+  {
+    qId: 244,
+    text: "Which officer in a self-accounting agency is responsible for budget implementation?",
+    options: { A: "Cleaner", B: "Head of Accounts", C: "Permanent Secretary", D: "Chief Driver" },
+    answer: "B",
+    topic: "Self-Accounting",
+    subject: "FRRs"
+  },
+  {
+    qId: 245,
+    text: "What is one major advantage of self-accounting status?",
+    options: { A: "Exemption from financial regulations", B: "Freedom to print money", C: "Autonomy in financial administration", D: "Control over judiciary matters" },
+    answer: "C",
+    topic: "Self-Accounting",
+    subject: "FRRs"
+  },
+  {
+    qId: 246,
+    text: "A self-accounting agency must comply with which of the following?",
+    options: { A: "Only political directives", B: "Customary laws", C: "Financial Regulations and Treasury Circulars", D: "Press releases" },
+    answer: "C",
+    topic: "Self-Accounting",
+    subject: "FRRs"
+  },
+  {
+    qId: 247,
+    text: "How does a self-accounting agency receive its funds?",
+    options: { A: "Direct from Internally Generated Revenue", B: "From international donors", C: "Through an annual lump sum grant from the Treasury", D: "Via state government accounts" },
+    answer: "C",
+    topic: "Self-Accounting",
+    subject: "FRRs"
+  },
+  {
+    qId: 248,
+    text: "Which document serves as a guideline for self-accounting MDAs?",
+    options: { A: "Company policy manual", B: "Financial Guidelines for Parastatals", C: "National population census", D: "Electoral Act" },
+    answer: "B",
+    topic: "Self-Accounting",
+    subject: "FRRs"
+  },
+  {
+    qId: 249,
+    text: "Self-accounting agencies are expected to maintain which type of accounting books?",
+    options: { A: "Religious records", B: "Personal diaries", C: "Standard government accounting books", D: "SMS logs" },
+    answer: "C",
+    topic: "Self-Accounting",
+    subject: "FRRs"
+  },
+  {
+    qId: 250,
+    text: "Failure of a self-accounting agency to comply with financial regulations can lead to?",
+    options: { A: "More funding", B: "National awards", C: "Sanctions and withdrawal of the status", D: "Automatic privatization" },
+    answer: "C",
+    topic: "Self-Accounting",
+    subject: "FRRs"
+  },
+  {
+    qId: 251,
+    text: "Who provides financial oversight for self-accounting agencies?",
+    options: { A: "The general public", B: "Private banks", C: "Office of the Accountant-General of the Federation", D: "Local traditional rulers" },
+    answer: "C",
+    topic: "Self-Accounting",
+    subject: "FRRs"
+  },
+  {
+    qId: 252,
+    text: "Which of the following is a duty of the internal audit unit in self-accounting MDAs?",
+    options: { A: "Organizing social events", B: "Approving political appointments", C: "Monitoring financial compliance", D: "Issuing driving permits" },
+    answer: "C",
+    topic: "Internal Audit",
+    subject: "FRRs"
+  },
+  {
+    qId: 253,
+    text: "One of the primary financial controls in a self-accounting agency is?",
+    options: { A: "Weekly church attendance", B: "Salary increment for all staff", C: "Budgetary control", D: "Daily newspaper briefing" },
+    answer: "C",
+    topic: "Self-Accounting",
+    subject: "FRRs"
+  },
+  {
+    qId: 254,
+    text: "Can a self-accounting agency be audited by external auditors?",
+    options: { A: "Only when requested", B: "Yes, periodically as required", C: "No, they are exempt", D: "Only during political transitions" },
+    answer: "B",
+    topic: "Internal Audit",
+    subject: "FRRs"
+  },
+  {
+    qId: 255,
+    text: "Which of the following qualifies an MDA for self-accounting status?",
+    options: { A: "Ability to generate viral social media posts", B: "Demonstrated financial discipline and capacity to manage its finances", C: "Having more than 1,000 staff", D: "Geographical size of the agency" },
+    answer: "B",
+    topic: "Self-Accounting",
+    subject: "FRRs"
+  },
+  {
+    qId: 256,
+    text: "What is the primary role of the Internal Audit Unit in an MDA?",
+    options: { A: "To prepare payrolls", B: "To ensure financial compliance and detect irregularities", C: "To conduct recruitment exercises", D: "To manage press releases" },
+    answer: "B",
+    topic: "Internal Audit",
+    subject: "FRRs"
+  },
+  {
+    qId: 257,
+    text: "To whom does the Internal Auditor report directly?",
+    options: { A: "Clerk of the National Assembly", B: "Minister of Information", C: "Head of Internal Security", D: "Accounting Officer of the MDA" },
+    answer: "D",
+    topic: "Internal Audit",
+    subject: "FRRs"
+  },
+  {
+    qId: 258,
+    text: "Which of the following is a key duty of the Internal Auditor?",
+    options: { A: "Issuing loans to staff", B: "Verifying the accuracy of financial records", C: "Hiring external consultants", D: "Preparing statutory budgets" },
+    answer: "B",
+    topic: "Internal Audit",
+    subject: "FRRs"
+  },
+  {
+    qId: 259,
+    text: "What document must Internal Auditors submit regularly?",
+    options: { A: "Birth certificates", B: "Monthly audit report", C: "Driving license", D: "Personal savings record" },
+    answer: "B",
+    topic: "Internal Audit",
+    subject: "FRRs"
+  },
+  {
+    qId: 260,
+    text: "Internal Audit Units are expected to work with which of the following standards?",
+    options: { A: "Religious principles", B: "Personal preferences", C: "Government accounting standards and financial regulations", D: "Social media trends" },
+    answer: "C",
+    topic: "Internal Audit",
+    subject: "FRRs"
+  },
+  {
+    qId: 261,
+    text: "Which financial control system is strengthened by effective internal auditing?",
+    options: { A: "Advertising budget", B: "Revenue forecasting", C: "Internal checks and balances", D: "Population control" },
+    answer: "C",
+    topic: "Internal Audit",
+    subject: "FRRs"
+  },
+  {
+    qId: 262,
+    text: "The Internal Audit Unit is expected to conduct audits on which of the following?",
+    options: { A: "Foreign embassies", B: "Political rallies", C: "All financial transactions within the MDA", D: "Only ministerial speeches" },
+    answer: "C",
+    topic: "Internal Audit",
+    subject: "FRRs"
+  },
+  {
+    qId: 263,
+    text: "Which tool is commonly used by Internal Auditors?",
+    options: { A: "Microscope", B: "Audit query", C: "Security badge", D: "Architectural drawing" },
+    answer: "B",
+    topic: "Internal Audit",
+    subject: "FRRs"
+  },
+  {
+    qId: 264,
+    text: "What is the effect of an audit query not properly addressed?",
+    options: { A: "Promotion of the staff", B: "Improved morale", C: "Administrative or disciplinary action", D: "Approval for more grants" },
+    answer: "C",
+    topic: "Internal Audit",
+    subject: "FRRs"
+  },
+  {
+    qId: 265,
+    text: "Who is responsible for responding to audit queries?",
+    options: { A: "Internal Auditor", B: "Permanent Secretary of Finance", C: "Accounting Officer concerned", D: "Minister of Sports" },
+    answer: "C",
+    topic: "Internal Audit",
+    subject: "FRRs"
+  },
+  {
+    qId: 266,
+    text: "Which of the following may be an outcome of internal audit findings?",
+    options: { A: "Financial reform recommendations", B: "Political manifesto update", C: "Public protest", D: "Cultural festival approval" },
+    answer: "A",
+    topic: "Internal Audit",
+    subject: "FRRs"
+  },
+  {
+    qId: 267,
+    text: "Which department often collaborates with Internal Audit for financial accountability?",
+    options: { A: "Fire service", B: "Library department", C: "Accounts department", D: "Media unit" },
+    answer: "C",
+    topic: "Internal Audit",
+    subject: "FRRs"
+  },
+  {
+    qId: 268,
+    text: "When an irregularity is found, what should the Internal Audit Unit do?",
+    options: { A: "Destroy the evidence", B: "Ignore and move on", C: "Report to the Accounting Officer", D: "Publish on social media" },
+    answer: "C",
+    topic: "Internal Audit",
+    subject: "FRRs"
+  },
+  {
+    qId: 269,
+    text: "What is the major difference between Internal and External Audit?",
+    options: { A: "External audit is less formal", B: "Internal audit is more fun", C: "Internal audit is continuous and within the MDA", D: "External audit is conducted by drivers" },
+    answer: "C",
+    topic: "Internal Audit",
+    subject: "FRRs"
+  },
+  {
+    qId: 270,
+    text: "Which of the following can lead to inefficiency in the Internal Audit Unit?",
+    options: { A: "Strict adherence to rules", B: "Regular reporting", C: "Poor funding and lack of independence", D: "Regular training" },
+    answer: "C",
+    topic: "Internal Audit",
+    subject: "FRRs"
+  },
+  {
+    qId: 271,
+    text: "What is the main purpose of a Board of Survey on cash and stamps?",
+    options: { A: "To approve promotions", B: "To verify and certify balances of cash and stamps", C: "To train new officers", D: "To conduct public interviews" },
+    answer: "B",
+    topic: "Board of Survey",
+    subject: "FRRs"
+  },
+  {
+    qId: 272,
+    text: "Who is responsible for appointing the Board of Survey?",
+    options: { A: "President of the union", B: "Head of Civil Service", C: "Accounting Officer", D: "Head of Internal Audit" },
+    answer: "C",
+    topic: "Board of Survey",
+    subject: "FRRs"
+  },
+  {
+    qId: 273,
+    text: "How frequently should a Board of Survey on cash and stamps be convened?",
+    options: { A: "Once in five years", B: "Every month", C: "Annually or as directed", D: "Only during a public holiday" },
+    answer: "C",
+    topic: "Board of Survey",
+    subject: "FRRs"
+  },
+  {
+    qId: 274,
+    text: "Which of the following should be included in the Board of Survey report?",
+    options: { A: "Audit policy review", B: "Verification of physical cash and stamp balances", C: "New policy recommendations", D: "List of political appointees" },
+    answer: "B",
+    topic: "Board of Survey",
+    subject: "FRRs"
+  },
+  {
+    qId: 275,
+    text: "What should happen if discrepancies are found during a Board of Survey?",
+    options: { A: "They should be ignored", B: "They must be documented and reported immediately", C: "The officer should be given a gift", D: "The matter should be sent to the media" },
+    answer: "B",
+    topic: "Board of Survey",
+    subject: "FRRs"
+  },
+  {
+    qId: 276,
+    text: "Which of the following is NOT typically examined by the Board of Survey?",
+    options: { A: "Cash on hand", B: "Stamps in use", C: "Bank loans", D: "Unused revenue stamps" },
+    answer: "C",
+    topic: "Board of Survey",
+    subject: "FRRs"
+  },
+  {
+    qId: 277,
+    text: "The Board of Survey is required to submit its report to whom?",
+    options: { A: "The public", B: "The press secretary", C: "The Accounting Officer", D: "The staff union" },
+    answer: "C",
+    topic: "Board of Survey",
+    subject: "FRRs"
+  },
+  {
+    qId: 278,
+    text: "What is the role of the chairman in the Board of Survey?",
+    options: { A: "To write cheques", B: "To lead the verification process and ensure accurate documentation", C: "To supervise cleaning staff", D: "To recruit clerks" },
+    answer: "B",
+    topic: "Board of Survey",
+    subject: "FRRs"
+  },
+  {
+    qId: 279,
+    text: "A major function of the Board of Survey includes?",
+    options: { A: "Awarding contracts", B: "Ensuring revenue stamps are authentic and properly accounted for", C: "Launching new websites", D: "Conducting entrance exams" },
+    answer: "B",
+    topic: "Board of Survey",
+    subject: "FRRs"
+  },
+  {
+    qId: 280,
+    text: "What document guides the conduct of the Board of Survey?",
+    options: { A: "Banking Act", B: "Electoral Guidelines", C: "Financial Regulations", D: "Labour Code" },
+    answer: "C",
+    topic: "Board of Survey",
+    subject: "FRRs"
+  },
+  {
+    qId: 281,
+    text: "In case of a loss of cash discovered by the Board, what must be done?",
+    options: { A: "Sell government assets", B: "Write off the loss immediately", C: "Initiate appropriate disciplinary action and recover the funds", D: "Call for a protest" },
+    answer: "C",
+    topic: "Board of Survey",
+    subject: "FRRs"
+  },
+  {
+    qId: 282,
+    text: "How many officers should ideally be part of the Board of Survey?",
+    options: { A: "One", B: "Three or more", C: "Ten", D: "None" },
+    answer: "B",
+    topic: "Board of Survey",
+    subject: "FRRs"
+  },
+  {
+    qId: 283,
+    text: "Which of the following items would the Board of Survey NOT likely inspect?",
+    options: { A: "Petty cash vouchers", B: "Revenue stamps", C: "Computer passwords", D: "Cashbook balances" },
+    answer: "C",
+    topic: "Board of Survey",
+    subject: "FRRs"
+  },
+  {
+    qId: 284,
+    text: "If the Board finds the cash balance short, what must the officer responsible do?",
+    options: { A: "Leave the country", B: "Replace the shortfall immediately or explain in writing", C: "Demand a bonus", D: "Blame the supervisor" },
+    answer: "B",
+    topic: "Board of Survey",
+    subject: "FRRs"
+  },
+  {
+    qId: 285,
+    text: "What is the benefit of the Board of Survey exercise?",
+    options: { A: "Reduces office meetings", B: "Ensures transparency and accountability in cash/stamp handling", C: "Avoids tax payments", D: "Encourages staff vacations" },
+    answer: "B",
+    topic: "Board of Survey",
+    subject: "FRRs"
+  },
+  {
+    qId: 286,
+    text: "Which body is primarily responsible for pension administration in the Federal Public Service?",
+    options: { A: "The Federal Inland Revenue Service", B: "The Nigeria Customs Service", C: "The Pension Transitional Arrangement Directorate (PTAD)", D: "The Ministry of Sports" },
+    answer: "C",
+    topic: "Pensions",
+    subject: "FRRs"
+  },
+  {
+    qId: 287,
+    text: "What is the main objective of the pension scheme in the public service?",
+    options: { A: "To provide free housing", B: "To offer political appointments", C: "To ensure retired officers receive regular income", D: "To fund state elections" },
+    answer: "C",
+    topic: "Pensions",
+    subject: "FRRs"
+  },
+  {
+    qId: 288,
+    text: "What is the role of the Accounting Officer in pension administration?",
+    options: { A: "Issue passports to retirees", B: "Keep pension records and ensure accurate processing", C: "Lead political campaigns", D: "Conduct interviews for private jobs" },
+    answer: "B",
+    topic: "Pensions",
+    subject: "FRRs"
+  },
+  {
+    qId: 289,
+    text: "When does a public officer typically become eligible for pension?",
+    options: { A: "After 1 year of service", B: "Upon resignation", C: "After qualifying service and reaching the age of retirement", D: "After getting married" },
+    answer: "C",
+    topic: "Pensions",
+    subject: "FRRs"
+  },
+  {
+    qId: 290,
+    text: "Which document is essential when processing pension claims?",
+    options: { A: "Marriage certificate", B: "Driving license", C: "Record of Service", D: "Voter's card" },
+    answer: "C",
+    topic: "Pensions",
+    subject: "FRRs"
+  },
+  {
+    qId: 291,
+    text: "What type of pension is payable to an officer who retires due to ill health?",
+    options: { A: "Deferred pension", B: "Political pension", C: "Compassionate pension", D: "Invalid pension" },
+    answer: "D",
+    topic: "Pensions",
+    subject: "FRRs"
+  },
+  {
+    qId: 292,
+    text: "Who approves the final pension payment to a retiring officer?",
+    options: { A: "Minister of Education", B: "Head of Internal Audit", C: "Auditor-General for the Federation", D: "Clerk of the Assembly" },
+    answer: "C",
+    topic: "Pensions",
+    subject: "FRRs"
+  },
+  {
+    qId: 293,
+    text: "A pensionable officer is one who .....?",
+    options: { A: "Owns a business", B: "Is employed on permanent and pensionable terms", C: "Drives a government vehicle", D: "Travels abroad often" },
+    answer: "B",
+    topic: "Pensions",
+    subject: "FRRs"
+  },
+  {
+    qId: 294,
+    text: "What happens if there is overpayment of pension?",
+    options: { A: "The officer keeps it", B: "The officer must refund the excess", C: "The officer gets a promotion", D: "The officer receives a gift" },
+    answer: "B",
+    topic: "Pensions",
+    subject: "FRRs"
+  },
+  {
+    qId: 295,
+    text: "Which of the following is a key principle of public pension management?",
+    options: { A: "Discretionary payments", B: "Confidentiality of employment terms", C: "Transparency and accountability", D: "Rewarding political loyalty" },
+    answer: "C",
+    topic: "Pensions",
+    subject: "FRRs"
+  },
+  {
+    qId: 296,
+    text: "What action should be taken if a pensioner dies?",
+    options: { A: "Appoint a new staff", B: "Ignore it", C: "Report and stop pension payment immediately", D: "Replace with a sibling" },
+    answer: "C",
+    topic: "Pensions",
+    subject: "FRRs"
+  },
+  {
+    qId: 297,
+    text: "Which department processes gratuity and pension payment?",
+    options: { A: "Press unit", B: "Sports council", C: "Personnel and Accounts Department", D: "Traffic control" },
+    answer: "C",
+    topic: "Pensions",
+    subject: "FRRs"
+  },
+  {
+    qId: 298,
+    text: "A retiree's gratuity is a .....?",
+    options: { A: "Monthly allowance", B: "One-time lump sum payment", C: "Transport subsidy", D: "Loan repayment" },
+    answer: "B",
+    topic: "Pensions",
+    subject: "FRRs"
+  },
+  {
+    qId: 299,
+    text: "What is the duty of the pension desk officer?",
+    options: { A: "Conduct elections", B: "Supervise drivers", C: "Assist retirees with documentation and ensure timely payment", D: "Monitor market prices" },
+    answer: "C",
+    topic: "Pensions",
+    subject: "FRRs"
+  },
+  {
+    qId: 300,
+    text: "Which regulation governs pension payments in the public service?",
+    options: { A: "Public Service Rules", B: "Electoral Act", C: "Financial Regulations", D: "Labour Union Agreement" },
+    answer: "C",
+    topic: "Pensions",
+    subject: "FRRs"
+  },
+  {
+    qId: 301,
+    text: "Who is responsible for authorizing the use of government vehicles for official duties?",
+    options: { A: "The driver", B: "The Transport Officer", C: "The Head of Department", D: "The Security Guard" },
+    answer: "C",
+    topic: "Transport Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 302,
+    text: "Government vehicles should be used strictly for?",
+    options: { A: "Political campaigns", B: "Family outings", C: "Official purposes", D: "Private errands" },
+    answer: "C",
+    topic: "Transport Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 303,
+    text: "What document must be maintained for every government vehicle?",
+    options: { A: "Travel map", B: "Fuel subsidy receipt", C: "Log book", D: "Driving test record" },
+    answer: "C",
+    topic: "Transport Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 304,
+    text: "The Transport Officer is required to keep records of?",
+    options: { A: "Staff birthdays", B: "Personal income", C: "Vehicle usage, maintenance and fuel consumption", D: "Building plans" },
+    answer: "C",
+    topic: "Transport Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 305,
+    text: "What is the primary purpose of a vehicle log book?",
+    options: { A: "To record distances traveled and fuel used", B: "To keep music playlists", C: "To calculate staff salaries", D: "To record meetings" },
+    answer: "A",
+    topic: "Transport Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 306,
+    text: "Government drivers must be properly?",
+    options: { A: "Equipped with tools", B: "Uniformed at all times", C: "Licensed and appointed", D: "Monitored by police" },
+    answer: "C",
+    topic: "Transport Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 307,
+    text: "Repairs and maintenance of government vehicles must be carried out?",
+    options: { A: "After every journey", B: "Quarterly regardless of condition", C: "When needed and properly recorded", D: "Only during staff meetings" },
+    answer: "C",
+    topic: "Transport Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 308,
+    text: "Use of government vehicles outside official hours requires?",
+    options: { A: "No permission", B: "A signed log book", C: "Permission from the Accounting Officer", D: "Social media post" },
+    answer: "C",
+    topic: "Transport Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 309,
+    text: "Fuel consumption for official vehicles should be?",
+    options: { A: "Left to the driver", B: "Charged to personal accounts", C: "Regulated and monitored", D: "Unlimited for senior officers" },
+    answer: "C",
+    topic: "Transport Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 310,
+    text: "In case of an accident involving a government vehicle, the officer in charge must?",
+    options: { A: "Repair it privately", B: "Report immediately and complete the accident form", C: "Sell the vehicle", D: "Blame another department" },
+    answer: "B",
+    topic: "Transport Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 311,
+    text: "A vehicle maintenance file must include?",
+    options: { A: "Name of the driver only", B: "Receipts of birthday parties", C: "Details of services and parts changed", D: "List of passengers" },
+    answer: "C",
+    topic: "Transport Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 312,
+    text: "The disposal of unserviceable vehicles must be authorized by?",
+    options: { A: "The vehicle mechanic", B: "The Accountant-General", C: "A Board of Survey", D: "The Transport Union" },
+    answer: "C",
+    topic: "Transport Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 313,
+    text: "To control misuse, what should be done regularly?",
+    options: { A: "Inspect vehicle log books", B: "Give bonuses to drivers", C: "Allow free use on weekends", D: "Encouraging staff outings" },
+    answer: "A",
+    topic: "Transport Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 314,
+    text: "Who certifies the fitness of a government vehicle for road use?",
+    options: { A: "Head of Accounts", B: "Chief Driver", C: "Vehicle Inspection Officer", D: "The cleaner" },
+    answer: "C",
+    topic: "Transport Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 315,
+    text: "The loss or theft of a government vehicle must be?",
+    options: { A: "Reported immediately to appropriate authority", B: "Kept secret", C: "Handled internally by staff", D: "Resolved during end-of-year party" },
+    answer: "A",
+    topic: "Transport Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 316,
+    text: "Which of the following documents is used to record all receipts and issues of stores?",
+    options: { A: "Ledger Book", B: "Vote Book", C: "Stores Ledger", D: "Cash Book" },
+    answer: "C",
+    topic: "Store Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 317,
+    text: "The officer in charge of store custody is known as the?",
+    options: { A: "Head Accountant", B: "Internal Auditor", C: "Storekeeper", D: "Stock Verifier" },
+    answer: "C",
+    topic: "Store Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 318,
+    text: "Items in store must be inspected periodically to ensure?",
+    options: { A: "Cleanliness", B: "Accuracy of prices", C: "Proper accounting", D: "Freshness" },
+    answer: "C",
+    topic: "Store Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 319,
+    text: "Store items must be issued only on the authority of a properly authorized?",
+    options: { A: "Purchase Order", B: "Stores Requisition", C: "Memo", D: "Payment Voucher" },
+    answer: "B",
+    topic: "Store Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 320,
+    text: "Which of these is a method of store classification?",
+    options: { A: "Alphabetical order", B: "Geographic location", C: "Bin Card System", D: "Numerical Order" },
+    answer: "C",
+    topic: "Store Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 321,
+    text: "Physical stock-taking must be conducted at least?",
+    options: { A: "Every month", B: "Every five years", C: "Every year", D: "Every quarter" },
+    answer: "C",
+    topic: "Store Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 322,
+    text: "Bin cards are usually attached to?",
+    options: { A: "Office furniture", B: "Store shelves", C: "Stock items", D: "Cash books" },
+    answer: "C",
+    topic: "Store Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 323,
+    text: "Loss or damage to store items must be reported to?",
+    options: { A: "The press", B: "The police", C: "The Accounting Officer", D: "The logistics unit" },
+    answer: "C",
+    topic: "Store Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 324,
+    text: "Store records should be maintained in?",
+    options: { A: "French", B: "Code", C: "Ink", D: "Pencil" },
+    answer: "C",
+    topic: "Store Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 325,
+    text: "The form used to acknowledge the receipt of items into store is?",
+    options: { A: "Goods Received Voucher", B: "Payment Advice", C: "Stock Card", D: "Issue Note" },
+    answer: "A",
+    topic: "Store Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 326,
+    text: "Stock control helps in preventing?",
+    options: { A: "Overpopulation", B: "Underutilization of staff", C: "Theft and wastage", D: "Delays in meetings" },
+    answer: "C",
+    topic: "Store Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 327,
+    text: "A store ledger is updated when?",
+    options: { A: "There is a board meeting", B: "There is a public holiday", C: "Stores are received or issued", D: "Salaries are paid" },
+    answer: "C",
+    topic: "Store Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 328,
+    text: "Unauthorized persons must not have access to?",
+    options: { A: "Cash offices", B: "The canteen", C: "Stores", D: "Administrative offices" },
+    answer: "C",
+    topic: "Store Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 329,
+    text: "Stock verification is primarily the responsibility of the?",
+    options: { A: "Head of Service", B: "Director of Procurement", C: "Stock Verifier", D: "Auditor-General" },
+    answer: "C",
+    topic: "Store Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 330,
+    text: "Proper storage ensures?",
+    options: { A: "Employee retention", B: "Longer shelf life and safety of items", C: "Increased staff motivation", D: "Higher sales" },
+    answer: "B",
+    topic: "Store Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 331,
+    text: "What distinguishes allocated stores from unallocated stores?",
+    options: { A: "Their color coding", B: "Their monetary value", C: "Their usage assignment", D: "Their location in the warehouse" },
+    answer: "C",
+    topic: "Store Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 332,
+    text: "Allocated stores are those that have been?",
+    options: { A: "Received from a contractor", B: "Designated for specific jobs or departments", C: "Locked away permanently", D: "Exported for resale" },
+    answer: "B",
+    topic: "Store Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 333,
+    text: "Unallocated stores refer to items that?",
+    options: { A: "Are scheduled for disposal", B: "Are on loan to another department", C: "Have not yet been assigned a specific use", D: "Have been used up" },
+    answer: "C",
+    topic: "Store Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 334,
+    text: "The movement of stores from unallocated to allocated status should be recorded in?",
+    options: { A: "Cash Book", B: "Stock Adjustment Register", C: "Issue Voucher", D: "Store Ledger" },
+    answer: "D",
+    topic: "Store Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 335,
+    text: "Allocation of store items must be authorized by?",
+    options: { A: "Any store staff", B: "Director of Budget", C: "Accounting Officer or delegated official", D: "Chairman of the union" },
+    answer: "C",
+    topic: "Store Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 336,
+    text: "An allocated store item becomes chargeable to?",
+    options: { A: "The supplier", B: "A specific vote or subhead", C: "The procurement committee", D: "The audit team" },
+    answer: "B",
+    topic: "Store Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 337,
+    text: "A store item not yet issued for use is categorized as?",
+    options: { A: "Lost", B: "Allocated", C: "Unallocated", D: "Consumed" },
+    answer: "C",
+    topic: "Store Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 338,
+    text: "Which of the following is a key principle in store allocation?",
+    options: { A: "Random selection", B: "First-come, first-served", C: "Accountability and proper documentation", D: "Equal distribution among staff" },
+    answer: "C",
+    topic: "Store Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 339,
+    text: "Unallocated stores are typically kept in?",
+    options: { A: "The director’s office", B: "Field locations", C: "General stores", D: "Personal lockers" },
+    answer: "C",
+    topic: "Store Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 340,
+    text: "Which document supports the allocation of a store item?",
+    options: { A: "Local Purchase Order", B: "Payment Voucher", C: "Requisition Form", D: "Budget Circular" },
+    answer: "C",
+    topic: "Store Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 341,
+    text: "The transition from unallocated to allocated status must be accompanied by?",
+    options: { A: "An executive approval", B: "A press release", C: "Proper entries in the stores ledger", D: "Verbal confirmation" },
+    answer: "C",
+    topic: "Store Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 342,
+    text: "Items in allocated stores should be regularly?",
+    options: { A: "Buried", B: "Audited and reconciled", C: "Painted", D: "Given away" },
+    answer: "B",
+    topic: "Store Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 343,
+    text: "Allocation of stores without authorization is considered?",
+    options: { A: "A technical error", B: "A minor issue", C: "A financial irregularity", D: "A clerical oversight" },
+    answer: "C",
+    topic: "Store Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 344,
+    text: "What is the primary risk of poor allocation of stores?",
+    options: { A: "Overproduction", B: "Color mismatch", C: "Theft and inefficiency", D: "Unattractive packaging" },
+    answer: "C",
+    topic: "Store Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 345,
+    text: "Who maintains the records of allocated and unallocated stores?",
+    options: { A: "Security personnel", B: "Cleaning staff", C: "Store officer", D: "IT officer" },
+    answer: "C",
+    topic: "Store Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 346,
+    text: "What is the primary document used to initiate the local purchase of stores?",
+    options: { A: "Store Ledger", B: "Payment Voucher", C: "Local Purchase Order (LPO)", D: "Stock Card" },
+    answer: "C",
+    topic: "Procurement",
+    subject: "FRRs"
+  },
+  {
+    qId: 347,
+    text: "Indents are used mainly for the acquisition of stores through?",
+    options: { A: "Casual request", B: "Internal transfer", C: "Central procurement", D: "Direct purchase from local vendors" },
+    answer: "C",
+    topic: "Procurement",
+    subject: "FRRs"
+  },
+  {
+    qId: 348,
+    text: "A Local Purchase Order becomes binding when it is?",
+    options: { A: "Delivered verbally", B: "Signed by the supplier", C: "Approved and signed by the authorized officer", D: "Issued by the security unit" },
+    answer: "C",
+    topic: "Procurement",
+    subject: "FRRs"
+  },
+  {
+    qId: 349,
+    text: "Which of the following is required before raising an LPO?",
+    options: { A: "Request for invoice", B: "Store receipt voucher", C: "Approved requisition", D: "Stock issue note" },
+    answer: "C",
+    topic: "Procurement",
+    subject: "FRRs"
+  },
+  {
+    qId: 350,
+    text: "What document confirms that goods acquired locally have been received in stores?",
+    options: { A: "Issue Note", B: "Delivery Note", C: "Store Receipt Voucher (SRV)", D: "Payment Advice" },
+    answer: "C",
+    topic: "Procurement",
+    subject: "FRRs"
+  },
+  {
+    qId: 351,
+    text: "Which officer is responsible for checking the quality and quantity of delivered stores?",
+    options: { A: "Accountant", B: "Storekeeper", C: "Clerk", D: "Procurement auditor" },
+    answer: "B",
+    topic: "Procurement",
+    subject: "FRRs"
+  },
+  {
+    qId: 352,
+    text: "Before payment is made for locally purchased items, which must be confirmed?",
+    options: { A: "Amount of tax on goods", B: "Market prices only", C: "Actual delivery and entry into store records", D: "Identity of the supplier’s staff" },
+    answer: "C",
+    topic: "Procurement",
+    subject: "FRRs"
+  },
+  {
+    qId: 353,
+    text: "An LPO must reflect all of the following EXCEPT?",
+    options: { A: "Unit cost", B: "Total value", C: "Store balance", D: "Description of items" },
+    answer: "C",
+    topic: "Procurement",
+    subject: "FRRs"
+  },
+  {
+    qId: 354,
+    text: "The indent form is typically used for stores purchased through?",
+    options: { A: "Open market", B: "Local vendors", C: "Central stores or headquarters", D: "Departmental cash office" },
+    answer: "C",
+    topic: "Procurement",
+    subject: "FRRs"
+  },
+  {
+    qId: 355,
+    text: "Which unit ensures that purchases are within budget provision?",
+    options: { A: "Stores unit", B: "Budget unit", C: "Audit unit", D: "Procurement planning unit" },
+    answer: "B",
+    topic: "Procurement",
+    subject: "FRRs"
+  },
+  {
+    qId: 356,
+    text: "In a local purchase transaction, who authorizes the final payment?",
+    options: { A: "Internal auditor", B: "Cashier", C: "Accounting officer", D: "Requisition clerk" },
+    answer: "C",
+    topic: "Procurement",
+    subject: "FRRs"
+  },
+  {
+    qId: 357,
+    text: "Which of the following best ensures transparency in store acquisition?",
+    options: { A: "Single sourcing", B: "Verbal agreement", C: "Documented procurement procedures", D: "Use of private bank accounts" },
+    answer: "C",
+    topic: "Procurement",
+    subject: "FRRs"
+  },
+  {
+    qId: 358,
+    text: "An incomplete LPO can lead to?",
+    options: { A: "Early delivery", B: "Improved efficiency", C: "Procurement irregularities", D: "Quick auditing" },
+    answer: "C",
+    topic: "Procurement",
+    subject: "FRRs"
+  },
+  {
+    qId: 359,
+    text: "All indented purchases must be supported by?",
+    options: { A: "Verbal agreement", B: "LPO summary sheet", C: "Official indent form", D: "Cash memo" },
+    answer: "C",
+    topic: "Procurement",
+    subject: "FRRs"
+  },
+  {
+    qId: 360,
+    text: "Which officer verifies that goods received match the LPO?",
+    options: { A: "Procurement officer", B: "Receiving officer", C: "Driver", D: "Cleaner" },
+    answer: "B",
+    topic: "Procurement",
+    subject: "FRRs"
+  },
+  {
+    qId: 361,
+    text: "Which officer is primarily responsible for the safe custody of all stores?",
+    options: { A: "Procurement Officer", B: "Storekeeper", C: "Internal Auditor", D: "Accountant" },
+    answer: "B",
+    topic: "Store Custody",
+    subject: "FRRs"
+  },
+  {
+    qId: 362,
+    text: "The movement of items from one store location to another must be recorded using a?",
+    options: { A: "Transfer Note", B: "Gate Pass", C: "Store Receipt Voucher", D: "Requisition Form" },
+    answer: "A",
+    topic: "Store Custody",
+    subject: "FRRs"
+  },
+  {
+    qId: 363,
+    text: "What document is raised when items are issued out of stores?",
+    options: { A: "Store Receipt Voucher", B: "Issue Note", C: "Indent", D: "Local Purchase Order" },
+    answer: "B",
+    topic: "Store Custody",
+    subject: "FRRs"
+  },
+  {
+    qId: 364,
+    text: "Stocktaking should be carried out how frequently?",
+    options: { A: "Monthly", B: "Quarterly", C: "Bi-annually", D: "At least once a year" },
+    answer: "D",
+    topic: "Store Custody",
+    subject: "FRRs"
+  },
+  {
+    qId: 365,
+    text: "What is the main purpose of stock verification?",
+    options: { A: "To assess worker performance", B: "To determine supplier credibility", C: "To ensure accuracy of store records", D: "To review procurement procedures" },
+    answer: "C",
+    topic: "Store Custody",
+    subject: "FRRs"
+  },
+  {
+    qId: 366,
+    text: "A store ledger helps in?",
+    options: { A: "Listing staff names", B: "Controlling expenditure", C: "Tracking movement of funds", D: "Recording store transactions" },
+    answer: "D",
+    topic: "Store Custody",
+    subject: "FRRs"
+  },
+  {
+    qId: 367,
+    text: "Which of the following is NOT a good practice in handling government stores?",
+    options: { A: "Proper documentation", B: "Regular stocktaking", C: "Use of private warehouse", D: "Storage according to item type" },
+    answer: "C",
+    topic: "Store Custody",
+    subject: "FRRs"
+  },
+  {
+    qId: 368,
+    text: "Stock cards must be updated?",
+    options: { A: "Once a week", B: "Immediately after any transaction", C: "At month-end", D: "Only after stocktaking" },
+    answer: "B",
+    topic: "Store Custody",
+    subject: "FRRs"
+  },
+  {
+    qId: 369,
+    text: "Store items are issued based on which principle?",
+    options: { A: "Highest value first", B: "First-in, first-out (FIFO)", C: "Last-in, last-out", D: "Random selection" },
+    answer: "B",
+    topic: "Store Custody",
+    subject: "FRRs"
+  },
+  {
+    qId: 370,
+    text: "Excess stock beyond needs may lead to?",
+    options: { A: "Improved delivery", B: "Reduced prices", C: "Storage issues and wastage", D: "Procurement savings" },
+    answer: "C",
+    topic: "Store Custody",
+    subject: "FRRs"
+  },
+  {
+    qId: 371,
+    text: "Store items found to be obsolete or damaged should be?",
+    options: { A: "Given to staff", B: "Returned to vendor", C: "Disposed of following due process", D: "Locked away permanently" },
+    answer: "C",
+    topic: "Store Custody",
+    subject: "FRRs"
+  },
+  {
+    qId: 372,
+    text: "Which of the following records is used to monitor balances of individual items in store?",
+    options: { A: "Inventory file", B: "Account ledger", C: "Stock card", D: "Requisition register" },
+    answer: "C",
+    topic: "Store Custody",
+    subject: "FRRs"
+  },
+  {
+    qId: 373,
+    text: "Store officers must ensure that stores are?",
+    options: { A: "Inspected weekly", B: "Over-ordered for emergencies", C: "Stored under secure and appropriate conditions", D: "Only available to senior officers" },
+    answer: "C",
+    topic: "Store Custody",
+    subject: "FRRs"
+  },
+  {
+    qId: 374,
+    text: "Which officer is authorized to approve the issue of stores?",
+    options: { A: "Storekeeper", B: "Director of Finance", C: "Officer in charge of requisitioning department", D: "Cleaner" },
+    answer: "C",
+    topic: "Store Custody",
+    subject: "FRRs"
+  },
+  {
+    qId: 375,
+    text: "Unauthorized removal of stores can be classified as?",
+    options: { A: "Waste", B: "Misuse", C: "Theft or misappropriation", D: "Negligence" },
+    answer: "C",
+    topic: "Store Custody",
+    subject: "FRRs"
+  },
+  {
+    qId: 376,
+    text: "What is the first step to take when a loss of government funds is discovered?",
+    options: { A: "Write to the media", B: "Report immediately to the police", C: "Report promptly to the accounting officer", D: "Replace the funds secretly" },
+    answer: "C",
+    topic: "Loss of Funds",
+    subject: "FRRs"
+  },
+  {
+    qId: 377,
+    text: "Losses of public funds must be reported to the Accountant-General and?",
+    options: { A: "President", B: "Auditor-General", C: "Budget Office", D: "National Assembly" },
+    answer: "B",
+    topic: "Loss of Funds",
+    subject: "FRRs"
+  },
+  {
+    qId: 378,
+    text: "Who is responsible for investigating reported losses in a ministry or department?",
+    options: { A: "Director of Stores", B: "Procurement Officer", C: "Internal Auditor", D: "Permanent Secretary" },
+    answer: "C",
+    topic: "Loss of Funds",
+    subject: "FRRs"
+  },
+  {
+    qId: 379,
+    text: "Which document is raised to initiate recovery from an officer found liable for a loss?",
+    options: { A: "Recovery Notice", B: "Indemnity Form", C: "Treasury Receipt", D: "Form Treasury 47" },
+    answer: "D",
+    topic: "Loss of Funds",
+    subject: "FRRs"
+  },
+  {
+    qId: 380,
+    text: "If a loss is caused by negligence, the officer responsible shall?",
+    options: { A: "Be suspended indefinitely", B: "Be transferred", C: "Refund the amount", D: "Receive a verbal warning" },
+    answer: "C",
+    topic: "Loss of Funds",
+    subject: "FRRs"
+  },
+  {
+    qId: 381,
+    text: "Losses that result from fraud are referred to which agency for further investigation?",
+    options: { A: "Public Complaints Commission", B: "EFCC or Police", C: "National Assembly", D: "Court of Appeal" },
+    answer: "B",
+    topic: "Loss of Funds",
+    subject: "FRRs"
+  },
+  {
+    qId: 382,
+    text: "A loss is considered material if it exceeds what limit?",
+    options: { A: "₦5,000", B: "₦50,000", C: "₦100,000", D: "₦200,000" },
+    answer: "D",
+    topic: "Loss of Funds",
+    subject: "FRRs"
+  },
+  {
+    qId: 383,
+    text: "An officer who conceals a loss of funds may be guilty of?",
+    options: { A: "Ignorance", B: "Administrative error", C: "Misconduct", D: "Fraudulent activity" },
+    answer: "D",
+    topic: "Loss of Funds",
+    subject: "FRRs"
+  },
+  {
+    qId: 384,
+    text: "The write-off of government funds must be approved by?",
+    options: { A: "Minister", B: "Accountant-General", C: "Auditor-General", D: "President-in-Council or Head of Government" },
+    answer: "D",
+    topic: "Loss of Funds",
+    subject: "FRRs"
+  },
+  {
+    qId: 385,
+    text: "If an officer absconds after causing a loss, what action should be taken?",
+    options: { A: "Send warning to others", B: "File a missing person report", C: "Institute legal recovery action", D: "Call the next-of-kin" },
+    answer: "C",
+    topic: "Loss of Funds",
+    subject: "FRRs"
+  },
+  {
+    qId: 386,
+    text: "Losses from fire, theft, or natural disaster must be?",
+    options: { A: "Recorded in daily log", B: "Neglected", C: "Reported and properly documented", D: "Replaced immediately" },
+    answer: "C",
+    topic: "Loss of Funds",
+    subject: "FRRs"
+  },
+  {
+    qId: 387,
+    text: "Losses may be classified as all EXCEPT?",
+    options: { A: "Cash loss", B: "Loss by theft", C: "Loss from fraudulent misappropriation", D: "Incremental gain" },
+    answer: "D",
+    topic: "Loss of Funds",
+    subject: "FRRs"
+  },
+  {
+    qId: 388,
+    text: "In the case of unclear liability for a loss, what should be done?",
+    options: { A: "Ignore the loss", B: "Wait for confession", C: "Conduct an official inquiry", D: "Close the account" },
+    answer: "C",
+    topic: "Loss of Funds",
+    subject: "FRRs"
+  },
+  {
+    qId: 389,
+    text: "The purpose of loss reporting is to?",
+    options: { A: "Punish staff", B: "Increase allocation", C: "Ensure accountability and deter recurrence", D: "Avoid EFCC scrutiny" },
+    answer: "C",
+    topic: "Loss of Funds",
+    subject: "FRRs"
+  },
+  {
+    qId: 390,
+    text: "What role does the Internal Audit play in loss management?",
+    options: { A: "Recruitment", B: "Salary review", C: "Verification and reporting of losses", D: "Disciplinary action" },
+    answer: "C",
+    topic: "Loss of Funds",
+    subject: "FRRs"
+  },
+  {
+    qId: 391,
+    text: "Loss of stores due to fire, theft, or damage must be?",
+    options: { A: "Kept confidential", B: "Recorded verbally", C: "Promptly reported and investigated", D: "Replaced with new ones" },
+    answer: "C",
+    topic: "Unserviceable Stores",
+    subject: "FRRs"
+  },
+  {
+    qId: 392,
+    text: "Which of the following best describes 'unserviceable stores'?",
+    options: { A: "Stores that have been lost", B: "Items that are brand new", C: "Items no longer usable due to wear or damage", D: "Goods waiting to be delivered" },
+    answer: "C",
+    topic: "Unserviceable Stores",
+    subject: "FRRs"
+  },
+  {
+    qId: 393,
+    text: "Which document is used for reporting the loss of stores?",
+    options: { A: "Form Store 23", B: "Loss Report Form", C: "Form Store 30", D: "Store Receipt Voucher" },
+    answer: "B",
+    topic: "Unserviceable Stores",
+    subject: "FRRs"
+  },
+  {
+    qId: 394,
+    text: "Who is responsible for determining if a store item is unserviceable?",
+    options: { A: "Cleaner", B: "Storekeeper", C: "Head of Department", D: "Board of Survey" },
+    answer: "D",
+    topic: "Unserviceable Stores",
+    subject: "FRRs"
+  },
+  {
+    qId: 395,
+    text: "Before unserviceable stores are disposed of, they must be?",
+    options: { A: "Hidden from auditors", B: "Returned to supplier", C: "Properly documented and inspected", D: "Burnt without records" },
+    answer: "C",
+    topic: "Unserviceable Stores",
+    subject: "FRRs"
+  },
+  {
+    qId: 396,
+    text: "What action is taken if an officer is found liable for the loss of stores?",
+    options: { A: "Issued commendation", B: "No action taken", C: "Sanctioned and required to refund", D: "Transferred to another unit" },
+    answer: "C",
+    topic: "Unserviceable Stores",
+    subject: "FRRs"
+  },
+  {
+    qId: 397,
+    text: "Stores found to be obsolete or damaged beyond repair must be?",
+    options: { A: "Sent to ministry of finance", B: "Disregarded", C: "Written-off after approval", D: "Repainted and reused" },
+    answer: "C",
+    topic: "Unserviceable Stores",
+    subject: "FRRs"
+  },
+  {
+    qId: 398,
+    text: "Losses of stores due to negligence are classified as?",
+    options: { A: "Capital expenditure", B: "Routine maintenance", C: "Avoidable loss", D: "Expected damage" },
+    answer: "C",
+    topic: "Unserviceable Stores",
+    subject: "FRRs"
+  },
+  {
+    qId: 399,
+    text: "Unserviceable stores should only be disposed of with the approval of?",
+    options: { A: "The Store Clerk", B: "Accountant-General", C: "Head of Procurement", D: "A properly constituted Board of Survey" },
+    answer: "D",
+    topic: "Unserviceable Stores",
+    subject: "FRRs"
+  },
+  {
+    qId: 400,
+    text: "Disposal of unserviceable stores without approval may result in?",
+    options: { A: "Promotion", B: "Commendation", C: "Disciplinary action", D: "Refund of salaries" },
+    answer: "C",
+    topic: "Unserviceable Stores",
+    subject: "FRRs"
+  },
+  {
+    qId: 401,
+    text: "Which of these is NOT a reason for declaring stores unserviceable?",
+    options: { A: "Natural deterioration", B: "Misuse by staff", C: "Normal wear and tear", D: "Political instability" },
+    answer: "D",
+    topic: "Store Management",
+    subject: "FRRs"
+  },
+  {
+    qId: 402,
+    text: "Store losses due to theft should be reported to?",
+    options: { A: "National Assembly", B: "President", C: "Police and internal authorities", D: "Contractor" },
+    answer: "C",
+    topic: "Losses",
+    subject: "FRRs"
+  },
+  {
+    qId: 403,
+    text: "Items declared unserviceable may be disposed of by?",
+    options: { A: "Open auction, destruction, or conversion to scrap", B: "Direct transfer to private companies", C: "Gift to staff", D: "Burning by store officer" },
+    answer: "A",
+    topic: "Disposal",
+    subject: "FRRs"
+  },
+  {
+    qId: 404,
+    text: "The ultimate goal of tracking store losses is to?",
+    options: { A: "Reduce procurement costs", B: "Punish officers", C: "Maintain control and accountability", D: "Train storekeepers" },
+    answer: "C",
+    topic: "Losses",
+    subject: "FRRs"
+  },
+  {
+    qId: 405,
+    text: "Board of Survey recommendations on store losses must be?",
+    options: { A: "Verbal", B: "Discarded", C: "Submitted in writing for appropriate action", D: "Filed and ignored" },
+    answer: "C",
+    topic: "Losses",
+    subject: "FRRs"
+  },
+  {
+    qId: 406,
+    text: "The Stock Verification Unit is primarily responsible for?",
+    options: { A: "Payroll computation", B: "Ensuring accuracy of stock records", C: "Managing procurement contracts", D: "Approving staff transfers" },
+    answer: "B",
+    topic: "Verification",
+    subject: "FRRs"
+  },
+  {
+    qId: 407,
+    text: "Stock verification is carried out to detect?",
+    options: { A: "Promotion delays", B: "Political interference", C: "Theft, fraud, and mismanagement", D: "Inflation of salaries" },
+    answer: "C",
+    topic: "Verification",
+    subject: "FRRs"
+  },
+  {
+    qId: 408,
+    text: "One major function of the Stock Verification Unit is to?",
+    options: { A: "Produce new office supplies", B: "Verify and report stock discrepancies", C: "Write office memos", D: "Pay contractors" },
+    answer: "B",
+    topic: "Verification",
+    subject: "FRRs"
+  },
+  {
+    qId: 409,
+    text: "Which officer is expected to cooperate fully with the Stock Verification Unit?",
+    options: { A: "Director of Finance", B: "Store officer", C: "Procurement officer", D: "Receptionist" },
+    answer: "B",
+    topic: "Verification",
+    subject: "FRRs"
+  },
+  {
+    qId: 410,
+    text: "A major tool used by the verification unit is the?",
+    options: { A: "Invoice", B: "Cashbook", C: "Store ledger", D: "Audit memo" },
+    answer: "C",
+    topic: "Verification",
+    subject: "FRRs"
+  },
+  {
+    qId: 411,
+    text: "Verification activities must be conducted?",
+    options: { A: "Weekly", B: "Secretly", C: "Regularly and without prior notice", D: "Only during audits" },
+    answer: "C",
+    topic: "Verification",
+    subject: "FRRs"
+  },
+  {
+    qId: 412,
+    text: "When discrepancies are found, the unit must?",
+    options: { A: "Ignore them", B: "Report and recommend necessary action", C: "Hide the records", D: "Suspend all activities" },
+    answer: "B",
+    topic: "Verification",
+    subject: "FRRs"
+  },
+  {
+    qId: 413,
+    text: "Stock verification promotes?",
+    options: { A: "Budget inflation", B: "Transparency and accountability", C: "Outsourcing", D: "Private warehousing" },
+    answer: "B",
+    topic: "Verification",
+    subject: "FRRs"
+  },
+  {
+    qId: 414,
+    text: "Which of the following is NOT a role of the Stock Verification Unit?",
+    options: { A: "Recommending disposal of unserviceable stores", B: "Maintaining payroll records", C: "Detecting fraudulent practices", D: "Ensuring records tally with physical stock" },
+    answer: "B",
+    topic: "Verification",
+    subject: "FRRs"
+  },
+  {
+    qId: 415,
+    text: "The reports from the verification unit are submitted to?",
+    options: { A: "Contractors", B: "Auditor-General", C: "Store clerks", D: "Finance officer" },
+    answer: "B",
+    topic: "Verification",
+    subject: "FRRs"
+  },
+  {
+    qId: 416,
+    text: "Verification exercises help to reduce?",
+    options: { A: "Service delivery", B: "Cases of missing or duplicated items", C: "Training allowances", D: "Staff workload" },
+    answer: "B",
+    topic: "Verification",
+    subject: "FRRs"
+  },
+  {
+    qId: 417,
+    text: "What should be the attitude of store officers during verification?",
+    options: { A: "Non-cooperative", B: "Fully supportive", C: "Defensive", D: "Secretive" },
+    answer: "B",
+    topic: "Verification",
+    subject: "FRRs"
+  },
+  {
+    qId: 418,
+    text: "Stock verification results must be?",
+    options: { A: "Classified", B: "Destroyed after review", C: "Properly documented", D: "Kept in personal safes" },
+    answer: "C",
+    topic: "Verification",
+    subject: "FRRs"
+  },
+  {
+    qId: 419,
+    text: "The effectiveness of the Stock Verification Unit depends largely on?",
+    options: { A: "Contractor loyalty", B: "Staff allowances", C: "Adequate training and support", D: "Political backing" },
+    answer: "C",
+    topic: "Verification",
+    subject: "FRRs"
+  },
+  {
+    qId: 420,
+    text: "Which type of stock should be covered in verification?",
+    options: { A: "Only consumables", B: "All government-owned stores", C: "Only office furniture", D: "Food items only" },
+    answer: "B",
+    topic: "Verification",
+    subject: "FRRs"
+  },
+  {
+    qId: 421,
+    text: "Which of the following regulates public procurement in Nigeria?",
+    options: { A: "Central Bank Act", B: "Procurement Act 2007", C: "Revenue Act", D: "Stock Verification Code" },
+    answer: "B",
+    topic: "Procurement",
+    subject: "FRRs"
+  },
+  {
+    qId: 422,
+    text: "One of the key principles of public procurement is?",
+    options: { A: "Favoritism", B: "Transparency", C: "Secrecy", D: "Exclusivity" },
+    answer: "B",
+    topic: "Procurement",
+    subject: "FRRs"
+  },
+  {
+    qId: 423,
+    text: "What is the purpose of the Due Process mechanism in procurement?",
+    options: { A: "To slow down approvals", B: "To encourage corruption", C: "To ensure compliance with rules", D: "To favor contractors" },
+    answer: "C",
+    topic: "Procurement",
+    subject: "FRRs"
+  },
+  {
+    qId: 424,
+    text: "Before awarding a contract, a procuring entity must ensure?",
+    options: { A: "The contractor is a political party member", B: "Availability of funds", C: "Only foreign firms apply", D: "There is no bidding" },
+    answer: "B",
+    topic: "Procurement",
+    subject: "FRRs"
+  },
+  {
+    qId: 425,
+    text: "Which office ensures that procurement processes comply with regulations?",
+    options: { A: "The Legal Unit", B: "The Procurement Planning Committee", C: "The Internal Audit", D: "The Anti-Corruption Unit" },
+    answer: "B",
+    topic: "Procurement",
+    subject: "FRRs"
+  },
+  {
+    qId: 426,
+    text: "Open competitive bidding must be?",
+    options: { A: "Done by secret ballot", B: "Advertised publicly", C: "Limited to internal staff", D: "Invited by phone" },
+    answer: "B",
+    topic: "Procurement",
+    subject: "FRRs"
+  },
+  {
+    qId: 427,
+    text: "All public procurement activities must be backed by?",
+    options: { A: "Executive order", B: "Approval from a senator", C: "Budgetary provision", D: "Verbal agreement" },
+    answer: "C",
+    topic: "Procurement",
+    subject: "FRRs"
+  },
+  {
+    qId: 428,
+    text: "Procurement plans should be prepared?",
+    options: { A: "Every month", B: "Annually", C: "Only during emergencies", D: "After project execution" },
+    answer: "B",
+    topic: "Procurement",
+    subject: "FRRs"
+  },
+  {
+    qId: 429,
+    text: "Bid evaluation criteria must be?",
+    options: { A: "Secret and flexible", B: "Clearly stated in advance", C: "Developed after award", D: "Discussed verbally" },
+    answer: "B",
+    topic: "Procurement",
+    subject: "FRRs"
+  },
+  {
+    qId: 430,
+    text: "Which of the following is NOT a procurement method?",
+    options: { A: "Direct procurement", B: "Selective tendering", C: "Lottery bidding", D: "Open competitive bidding" },
+    answer: "C",
+    topic: "Procurement",
+    subject: "FRRs"
+  },
+  {
+    qId: 431,
+    text: "Contracts are awarded to suppliers who?",
+    options: { A: "Have government contacts", B: "Offer the lowest price regardless of quality", C: "Meet all technical and financial requirements", D: "Belong to the same region as the agency head" },
+    answer: "C",
+    topic: "Procurement",
+    subject: "FRRs"
+  },
+  {
+    qId: 432,
+    text: "The role of the Tenders Board is to?",
+    options: { A: "Monitor staff discipline", B: "Award contracts above a certain threshold", C: "Verify payment vouchers", D: "Hire security personnel" },
+    answer: "B",
+    topic: "Procurement",
+    subject: "FRRs"
+  },
+  {
+    qId: 433,
+    text: "A contractor who fails to deliver may be subjected to?",
+    options: { A: "Award of another contract", B: "Legal sanctions and penalties", C: "Public commendation", D: "Automatic promotion" },
+    answer: "B",
+    topic: "Procurement",
+    subject: "FRRs"
+  },
+  {
+    qId: 434,
+    text: "Procurement records must be kept for how long?",
+    options: { A: "1 year", B: "5 years", C: "10 years", D: "Until the officer retires" },
+    answer: "B",
+    topic: "Procurement",
+    subject: "FRRs"
+  },
+  {
+    qId: 435,
+    text: "Which of the following is a red flag in public procurement?",
+    options: { A: "Clear documentation", B: "Multiple bidding options", C: "Lack of competition", D: "Transparent award process" },
+    answer: "C",
+    topic: "Procurement",
+    subject: "FRRs"
+  },
+  {
+    qId: 436,
+    text: "Which of the following is considered a miscellaneous receipt?",
+    options: { A: "Contract payment", B: "Payment for license renewal", C: "Pension allowance", D: "Salary advance" },
+    answer: "B",
+    topic: "Revenue",
+    subject: "FRRs"
+  },
+  {
+    qId: 437,
+    text: "Donations made to government establishments should be?",
+    options: { A: "Shared among staff", B: "Returned to donor", C: "Properly receipted and accounted for", D: "Transferred to the donor's account" },
+    answer: "C",
+    topic: "Revenue",
+    subject: "FRRs"
+  },
+  {
+    qId: 438,
+    text: "Any officer who receives a gift related to their official duties must?",
+    options: { A: "Keep it privately", B: "Declare it in writing", C: "Sell it and report profit", D: "Refuse it silently" },
+    answer: "B",
+    topic: "Ethics",
+    subject: "FRRs"
+  },
+  {
+    qId: 439,
+    text: "Proceeds from the sale of government assets must be?",
+    options: { A: "Shared with senior officers", B: "Used for personal welfare", C: "Paid into government account", D: "Deposited with the auctioneer" },
+    answer: "C",
+    topic: "Revenue",
+    subject: "FRRs"
+  },
+  {
+    qId: 440,
+    text: "Government property found to be obsolete should be?",
+    options: { A: "Donated immediately", B: "Disposed of through approved procedures", C: "Abandoned in store", D: "Given to a politician" },
+    answer: "B",
+    topic: "Disposal",
+    subject: "FRRs"
+  },
+  {
+    qId: 441,
+    text: "Which body may grant approval for disposal of government vehicles?",
+    options: { A: "Office of the Auditor-General", B: "Procurement Unit", C: "Ministerial Tenders Board", D: "National Assembly" },
+    answer: "C",
+    topic: "Disposal",
+    subject: "FRRs"
+  },
+  {
+    qId: 442,
+    text: "An unclaimed security document found in a government office must be?",
+    options: { A: "Kept by the finder", B: "Burned", C: "Submitted to the appropriate authority", D: "Shared among staff" },
+    answer: "C",
+    topic: "Custody",
+    subject: "FRRs"
+  },
+  {
+    qId: 443,
+    text: "Which of these items is not classified under miscellaneous government revenue?",
+    options: { A: "Court fines", B: "License fees", C: "Staff salaries", D: "Sale of forms" },
+    answer: "C",
+    topic: "Revenue",
+    subject: "FRRs"
+  },
+  {
+    qId: 444,
+    text: "Losses of public funds not reported can lead to?",
+    options: { A: "Promotion of officer", B: "Disciplinary action", C: "Praise by supervisors", D: "Automatic replacement of funds" },
+    answer: "B",
+    topic: "Losses",
+    subject: "FRRs"
+  },
+  {
+    qId: 445,
+    text: "All government publications for sale must be?",
+    options: { A: "Free for staff", B: "Distributed without record", C: "Properly priced and recorded", D: "Shared with friends" },
+    answer: "C",
+    topic: "Revenue",
+    subject: "FRRs"
+  },
+  {
+    qId: 446,
+    text: "Public officers are discouraged from?",
+    options: { A: "Observing financial rules", B: "Engaging in unauthorized business", C: "Following due process", D: "Writing reports" },
+    answer: "B",
+    topic: "Ethics",
+    subject: "FRRs"
+  },
+  {
+    qId: 447,
+    text: "Funds realized from public functions must be?",
+    options: { A: "Privately shared", B: "Remitted to government account", C: "Kept in petty cash", D: "Used for gifts to staff" },
+    answer: "B",
+    topic: "Revenue",
+    subject: "FRRs"
+  },
+  {
+    qId: 448,
+    text: "Government logos and emblems must be used?",
+    options: { A: "For personal branding", B: "Without restriction", C: "Only for official purposes", D: "For business advertising" },
+    answer: "C",
+    topic: "Administration",
+    subject: "FRRs"
+  },
+  {
+    qId: 449,
+    text: "Loss of official documents must be reported to?",
+    options: { A: "A family member", B: "A trusted friend", C: "The appropriate authority", D: "The media" },
+    answer: "C",
+    topic: "Administration",
+    subject: "FRRs"
+  },
+  {
+    qId: 450,
+    text: "Where a regulation is silent on an issue, the responsible officer should?",
+    options: { A: "Guess the best action", B: "Act based on seniority", C: "Seek written directive from superiors", D: "Ignore the matter" },
+    answer: "C",
+    topic: "Administration",
+    subject: "FRRs"
+  },
+  {
+    qId: 451,
+    text: "What is the primary purpose of codifying financial offences?",
+    options: { A: "To increase revenue", B: "To justify financial errors", C: "To ensure clarity and enforceability of sanctions", D: "To create employment" },
+    answer: "C",
+    topic: "Offences",
+    subject: "FRRs"
+  },
+  {
+    qId: 452,
+    text: "An officer who fails to account for collected revenue may face which of the following?",
+    options: { A: "Commendation", B: "Promotion", C: "Disciplinary action", D: "Pension increase" },
+    answer: "C",
+    topic: "Offences",
+    subject: "FRRs"
+  },
+  {
+    qId: 453,
+    text: "Unauthorized spending of government funds is classified as?",
+    options: { A: "An innovation", B: "A financial offence", C: "A minor error", D: "A routine action" },
+    answer: "B",
+    topic: "Offences",
+    subject: "FRRs"
+  },
+  {
+    qId: 454,
+    text: "Negligence in keeping accounting records can lead to?",
+    options: { A: "Job rotation", B: "Transfer to another office", C: "Sanctions", D: "Cash reward" },
+    answer: "C",
+    topic: "Offences",
+    subject: "FRRs"
+  },
+  {
+    qId: 455,
+    text: "Which of the following is NOT an offence under the codified financial regulations?",
+    options: { A: "Misappropriation", B: "Forgery", C: "Regular auditing", D: "Embezzlement" },
+    answer: "C",
+    topic: "Offences",
+    subject: "FRRs"
+  },
+  {
+    qId: 456,
+    text: "Sanctions for financial offences are meant to?",
+    options: { A: "Punish the public", B: "Encourage laziness", C: "Serve as deterrence", D: "Support embezzlement" },
+    answer: "C",
+    topic: "Offences",
+    subject: "FRRs"
+  },
+  {
+    qId: 457,
+    text: "What is the appropriate action when a financial offence is discovered?",
+    options: { A: "Report to a newspaper", B: "Notify the nearest police post", C: "Report to the appropriate authority promptly", D: "Ignore it" },
+    answer: "C",
+    topic: "Offences",
+    subject: "FRRs"
+  },
+  {
+    qId: 458,
+    text: "Fabrication of accounting records is an offence punishable by?",
+    options: { A: "Suspension or dismissal", B: "Leave bonus", C: "Training approval", D: "Apology letter" },
+    answer: "A",
+    topic: "Offences",
+    subject: "FRRs"
+  },
+  {
+    qId: 459,
+    text: "One of the reasons for codifying sanctions is to?",
+    options: { A: "Favor senior staff", B: "Confuse offenders", C: "Ensure uniformity in penalties", D: "Delay investigations" },
+    answer: "C",
+    topic: "Offences",
+    subject: "FRRs"
+  },
+  {
+    qId: 460,
+    text: "Tampering with government records is classified as?",
+    options: { A: "A mistake", B: "Gross misconduct", C: "A service error", D: "Good initiative" },
+    answer: "B",
+    topic: "Offences",
+    subject: "FRRs"
+  },
+  {
+    qId: 461,
+    text: "What is the implication of non-disclosure of financial irregularities?",
+    options: { A: "Better performance", B: "Increased salary", C: "Complicity in the offence", D: "Commendation" },
+    answer: "C",
+    topic: "Offences",
+    subject: "FRRs"
+  },
+  {
+    qId: 462,
+    text: "Repeated violations of financial rules attract?",
+    options: { A: "Leniency", B: "Award nomination", C: "Harsher sanctions", D: "Ignore by authority" },
+    answer: "C",
+    topic: "Offences",
+    subject: "FRRs"
+  },
+  {
+    qId: 463,
+    text: "Diversion of public funds is a breach of?",
+    options: { A: "Normal routine", B: "Public service conduct", C: "Disciplinary code", D: "Account audit process" },
+    answer: "B",
+    topic: "Offences",
+    subject: "FRRs"
+  },
+  {
+    qId: 464,
+    text: "Forgery in government accounts is punishable under?",
+    options: { A: "Tax laws", B: "Public procurement law", C: "Financial Regulations", D: "Customary law" },
+    answer: "C",
+    topic: "Offences",
+    subject: "FRRs"
+  },
+  {
+    qId: 465,
+    text: "Which of the following supports enforcement of sanctions?",
+    options: { A: "Supervisory negligence", B: "Timely investigation and reporting", C: "Delays in detection", D: "Exempting senior officers" },
+    answer: "B",
+    topic: "Offences",
+    subject: "FRRs"
+  },
+  {
+    qId: 466,
+    text: "Which of the following is a key requirement for the financial operations of parastatals?",
+    options: { A: "Political affiliation", B: "Strict adherence to approved budgets", C: "Public popularity", D: "International partnerships" },
+    answer: "B",
+    topic: "Parastatals",
+    subject: "FRRs"
+  },
+  {
+    qId: 467,
+    text: "Parastatals are expected to prepare their annual budgets based on?",
+    options: { A: "Previous year’s revenue alone", B: "National development plans and priorities", C: "Staff preferences", D: "Foreign donor expectations" },
+    answer: "B",
+    topic: "Parastatals",
+    subject: "FRRs"
+  },
+  {
+    qId: 468,
+    text: "The governing board of a parastatal is primarily responsible for?",
+    options: { A: "Awarding contracts to relatives", B: "Overseeing administrative functions only", C: "Ensuring compliance with financial guidelines", D: "Organizing social events" },
+    answer: "C",
+    topic: "Parastatals",
+    subject: "FRRs"
+  },
+  {
+    qId: 469,
+    text: "Internal audit units in parastatals help in?",
+    options: { A: "Approving personal loans", B: "Suppressing financial records", C: "Ensuring financial accountability", D: "Reducing employee salaries" },
+    answer: "C",
+    topic: "Internal Audit",
+    subject: "FRRs"
+  },
+  {
+    qId: 470,
+    text: "Which of these should parastatals maintain for proper record-keeping?",
+    options: { A: "Secret accounts", B: "Manual payroll lists", C: "Up-to-date books of accounts", D: "Gift registers" },
+    answer: "C",
+    topic: "Parastatals",
+    subject: "FRRs"
+  },
+  {
+    qId: 471,
+    text: "External audits of parastatals are usually conducted by?",
+    options: { A: "The media", B: "The EFCC", C: "Auditor-General for the Federation", D: "Private contractors" },
+    answer: "C",
+    topic: "Parastatals",
+    subject: "FRRs"
+  },
+  {
+    qId: 472,
+    text: "The financial year for government parastatals ends on?",
+    options: { A: "January 1st", B: "June 30th", C: "September 30th", D: "December 31st" },
+    answer: "D",
+    topic: "Parastatals",
+    subject: "FRRs"
+  },
+  {
+    qId: 473,
+    text: "One of the major financial responsibilities of parastatals is to?",
+    options: { A: "Invest in cryptocurrencies", B: "Finance foreign campaigns", C: "Ensure value for money in expenditure", D: "Maintain secrecy in transactions" },
+    answer: "C",
+    topic: "Parastatals",
+    subject: "FRRs"
+  },
+  {
+    qId: 474,
+    text: "Parastatals should submit their annual financial statements not later than?",
+    options: { A: "30th September", B: "31st March", C: "1st December", D: "15th August" },
+    answer: "B",
+    topic: "Parastatals",
+    subject: "FRRs"
+  },
+  {
+    qId: 475,
+    text: "All parastatals must maintain a ... account for government funds.",
+    options: { A: "Private", B: "Fixed deposit", C: "Special project", D: "Treasury Single Account (TSA)" },
+    answer: "D",
+    topic: "Parastatals",
+    subject: "FRRs"
+  },
+  {
+    qId: 476,
+    text: "Who approves the financial regulations for parastatals?",
+    options: { A: "The General Manager", B: "The Board Chairman", C: "The Federal Executive Council", D: "The Permanent Secretary" },
+    answer: "C",
+    topic: "Parastatals",
+    subject: "FRRs"
+  },
+  {
+    qId: 477,
+    text: "A violation of financial guidelines in a parastatal can result in?",
+    options: { A: "Warning only", B: "Promotion suspension", C: "Sanctions and disciplinary action", D: "Exemption from service" },
+    answer: "C",
+    topic: "Parastatals",
+    subject: "FRRs"
+  },
+  {
+    qId: 478,
+    text: "Monthly financial reports in parastatals must be submitted to?",
+    options: { A: "The Board of Directors only", B: "Ministry of Finance", C: "The Central Bank", D: "The Internal Revenue Service" },
+    answer: "B",
+    topic: "Parastatals",
+    subject: "FRRs"
+  },
+  {
+    qId: 479,
+    text: "Proper procurement in parastatals must follow which regulations?",
+    options: { A: "Staff preference policy", B: "Presidential directives", C: "Public Procurement Act", D: "Company's handbook" },
+    answer: "C",
+    topic: "Procurement",
+    subject: "FRRs"
+  },
+  {
+    qId: 480,
+    text: "All financial transactions by parastatals must be supported by?",
+    options: { A: "Verbal approvals", B: "Receipts and vouchers", C: "Text messages", D: "Political endorsements" },
+    answer: "B",
+    topic: "Parastatals",
+    subject: "FRRs"
+  },
+  {
+    qId: 481,
+    text: "What is the primary objective of financial regulations in the FCT Civil Service?",
+    options: { A: "To eliminate financial audits", B: "To enhance public sector accountability", C: "To reduce government spending", D: "To promote private sector investment" },
+    answer: "B",
+    topic: "FCT Civil Service",
+    subject: "FRRs"
+  },
+  {
+    qId: 482,
+    text: "Which body is responsible for overseeing financial regulations in the FCT Civil Service?",
+    options: { A: "Public Procurement Bureau", B: "Federal Ministry of Finance", C: "Civil Service Commission", D: "Office of the Auditor General" },
+    answer: "D",
+    topic: "FCT Civil Service",
+    subject: "FRRs"
+  },
+  {
+    qId: 483,
+    text: "What is the purpose of the Public Finance Management Act?",
+    options: { A: "To manage public sector wages", B: "To regulate budgetary processes", C: "To oversee procurement activities", D: "To eliminate financial records" },
+    answer: "B",
+    topic: "FCT Civil Service",
+    subject: "FRRs"
+  },
+  {
+    qId: 484,
+    text: "How often must financial audits be conducted in the FCT Civil Service?",
+    options: { A: "Monthly", B: "Quarterly", C: "Biannually", D: "Annually" },
+    answer: "D",
+    topic: "FCT Civil Service",
+    subject: "FRRs"
+  },
+  {
+    qId: 485,
+    text: "What is required for financial transactions in the FCT Civil Service?",
+    options: { A: "Informal agreements", B: "Verbal approvals", C: "Personal guarantees", D: "Written contracts" },
+    answer: "D",
+    topic: "FCT Civil Service",
+    subject: "FRRs"
+  },
+  {
+    qId: 486,
+    text: "Which regulation governs the procurement process within the FCT Civil Service?",
+    options: { A: "Civil Service Act", B: "Financial Regulations Manual", C: "Public Procurement Act", D: "Budget Management Act" },
+    answer: "C",
+    topic: "FCT Civil Service",
+    subject: "FRRs"
+  },
+  {
+    qId: 487,
+    text: "What is the role of the Internal Audit Unit in the FCT Civil Service?",
+    options: { A: "To manage external audits", B: "To handle public complaints", C: "To conduct financial reviews and ensure compliance", D: "To oversee payroll processing" },
+    answer: "C",
+    topic: "Internal Audit",
+    subject: "FRRs"
+  },
+  {
+    qId: 488,
+    text: "What should be included in a budget proposal for the FCT Civil Service?",
+    options: { A: "Projected revenues and expenditures", B: "Personal expenses", C: "General estimates", D: "Informal funding requests" },
+    answer: "A",
+    topic: "FCT Civil Service",
+    subject: "FRRs"
+  },
+  {
+    qId: 489,
+    text: "What is the significance of timely financial reporting in the FCT Civil Service?",
+    options: { A: "To avoid penalties", B: "To ensure transparency and accountability", C: "To reduce staff workloads", D: "To increase government spending" },
+    answer: "B",
+    topic: "FCT Civil Service",
+    subject: "FRRs"
+  },
+  {
+    qId: 490,
+    text: "What action should be taken if a financial irregularity is detected in the FCT Civil Service?",
+    options: { A: "Conceal it", B: "Report to the relevant authorities", C: "Discuss it informally", D: "Ignore it" },
+    answer: "B",
+    topic: "FCT Civil Service",
+    subject: "FRRs"
+  },
+  {
+    qId: 491,
+    text: "Who is responsible for approving financial expenditures in the FCT Civil Service?",
+    options: { A: "The Governor", B: "Department heads", C: "The Accountant General", D: "All civil servants" },
+    answer: "C",
+    topic: "FCT Civil Service",
+    subject: "FRRs"
+  },
+  {
+    qId: 492,
+    text: "What does the term 'budgetary control' refer to in the FCT Civil Service?",
+    options: { A: "Monitoring and regulating expenditures against the budget", B: "Increasing budget allocations", C: "Ignoring financial plans", D: "Eliminating budget deficits" },
+    answer: "A",
+    topic: "FCT Civil Service",
+    subject: "FRRs"
+  },
+  {
+    qId: 493,
+    text: "Which document is essential for ensuring compliance with financial regulations?",
+    options: { A: "Service Charter", B: "Employee Handbook", C: "Financial Regulations Manual", D: "Procurement Guidelines" },
+    answer: "C",
+    topic: "FCT Civil Service",
+    subject: "FRRs"
+  },
+  {
+    qId: 494,
+    text: "What is the primary focus of financial management training for civil servants?",
+    options: { A: "To enhance marketing skills", B: "To promote investment strategies", C: "To improve personal finance skills", D: "To understand and implement financial regulations" },
+    answer: "D",
+    topic: "FCT Civil Service",
+    subject: "FRRs"
+  },
+  {
+    qId: 495,
+    text: "What is the consequence of non-compliance with financial regulations in the FCT Civil Service?",
+    options: { A: "Enhanced reputation", B: "Increased funding", C: "Disciplinary actions and penalties", D: "Promotion opportunities" },
+    answer: "C",
+    topic: "FCT Civil Service",
+    subject: "FRRs"
+  },
+  {
+    qId: 496,
+    text: "How should financial records be maintained in the FCT Civil Service?",
+    options: { A: "In a secure and accessible manner", B: "In a casual and informal way", C: "Only when required", D: "Only for audits" },
+    answer: "A",
+    topic: "FCT Civil Service",
+    subject: "FRRs"
+  },
+  {
+    qId: 497,
+    text: "What is a key principle of financial regulations in the FCT Civil Service?",
+    options: { A: "Transparency", B: "Secrecy", C: "Inefficiency", D: "Disregard for rules" },
+    answer: "A",
+    topic: "FCT Civil Service",
+    subject: "FRRs"
+  },
+  {
+    qId: 498,
+    text: "Which of the following is a component of financial accountability?",
+    options: { A: "Maximizing personal gains", B: "Avoiding audits", C: "Responsibility for financial outcomes", D: "Ignoring budgetary constraints" },
+    answer: "C",
+    topic: "FCT Civil Service",
+    subject: "FRRs"
+  },
+  {
+    qId: 499,
+    text: "What is the purpose of the procurement process in financial regulations?",
+    options: { A: "To ensure fair and transparent acquisition of goods and services", B: "To increase personal profits", C: "To limit competition", D: "To reduce the quality of goods" },
+    answer: "A",
+    topic: "Procurement",
+    subject: "FRRs"
+  },
+  {
+    qId: 500,
+    text: "What should be done with unused budget allocations at the end of the fiscal year?",
+    options: { A: "Return to the general fund", B: "Reallocate to personal accounts", C: "Ignore them", D: "Carry over to the next fiscal year with approval" },
+    answer: "D",
+    topic: "FCT Civil Service",
+    subject: "FRRs"
+  }
+];
