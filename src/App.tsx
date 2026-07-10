@@ -1,17 +1,17 @@
-import { useState } from 'react';
-import { ExamProvider, useExam } from './context/ExamContext';
-import Dashboard from './views/Dashboard';
-import QuestionView from './views/QuestionView';
-import ResultsPage from './views/ResultsPage';
+// src/App.tsx
+import { ExamProvider, useExam } from "./context/ExamContext";
+import Dashboard from "./views/Dashboard";
+import QuestionView from "./views/QuestionView";
+import ResultsPage from "./views/ResultsPage";
 
 function AppContent() {
-  const { currentMode } = useExam();
-  const [view] = useState<'dashboard' | 'exam' | 'results'>('dashboard');
+  const { currentMode, examFinished } = useExam();
 
-  // Simple routing logic based on mode and state
-  if (view === 'results') return <ResultsPage />;
-  if (currentMode && view === 'dashboard') {
-    // If a mode is selected, we move to the exam view
+  if (examFinished) {
+    return <ResultsPage />;
+  }
+
+  if (currentMode) {
     return <QuestionView />;
   }
 
