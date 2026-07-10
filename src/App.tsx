@@ -6,7 +6,7 @@ import ResultsPage from './views/ResultsPage';
 
 function AppContent() {
   const { currentMode } = useExam();
-  const [view, setView] = useState<'dashboard' | 'exam' | 'results'>('dashboard');
+  const [view] = useState<'dashboard' | 'exam' | 'results'>('dashboard');
 
   // Simple routing logic based on mode and state
   if (view === 'results') return <ResultsPage />;
