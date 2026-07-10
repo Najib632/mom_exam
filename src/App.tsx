@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { ExamProvider, useExam } from './context/ExamContext';
 import Dashboard from './views/Dashboard';
 import QuestionView from './views/QuestionView';

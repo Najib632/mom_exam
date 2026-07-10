@@ -1,0 +1,4060 @@
+{
+"questions" : [
+    {
+        "qId": 1,
+        "text": "A newly recruited civil servant discovers their agency follows different HR rules than neighboring states. Which principle does this violate?",
+        "options": { "A": "Federal character principle", "B": "Standardization objective of PSR", "C": "Doctrine of necessity", "D": "Zoning arrangement policy" },
+        "answer": "B",
+        "topic": "General Provisions",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 2,
+        "text": "When a dispute arises about whether contract staff should follow PSR guidelines, what determines applicability?",
+        "options": { "A": "The staff's academic qualifications", "B": "PSR's scope of application", "C": "Directive from National Assembly", "D": "Agency's internal revenue" },
+        "answer": "B",
+        "topic": "Scope of Application",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 3,
+        "text": "A director attempts to bypass PSR procedures citing 'emergency powers.' Which constitutional principle counters this?",
+        "options": { "A": "Derivative immunity", "B": "Doctrine of covering the field", "C": "Rule of law", "D": "Subsidiarity principle" },
+        "answer": "C",
+        "topic": "Administrative Law",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 4,
+        "text": "Which entity holds ultimate authority for interpreting ambiguous PSR provisions?",
+        "options": { "A": "Federal Civil Service Commission", "B": "Head of the Civil Service of the Federation", "C": "National Judicial Council", "D": "Code of Conduct Bureau" },
+        "answer": "B",
+        "topic": "Interpretation",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 5,
+        "text": "A state government wants to adopt PSR but with modifications for local traditions. Which PSR provision allows this?",
+        "options": { "A": "Mandatory compliance clause", "B": "Non-derogation clause", "C": "Adaptation provisions", "D": "Conformity requirements" },
+        "answer": "C",
+        "topic": "Adaptation",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 6,
+        "text": "When PSR conflicts with an agency's internal regulations, which takes precedence?",
+        "options": { "A": "The more recently issued document", "B": "PSR as the superior framework", "C": "Agency regulations for operational efficiency", "D": "Directive from supervising Minister" },
+        "answer": "B",
+        "topic": "Precedence",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 7,
+        "text": "A public servant faces disciplinary action under both PSR and anti-corruption laws. How should this be resolved?",
+        "options": { "A": "PSR takes precedence as specialized law", "B": "Most severe penalty applies", "C": "Parallel proceedings permitted", "D": "Anti-corruption laws supersede" },
+        "answer": "C",
+        "topic": "Disciplinary Relations",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 8,
+        "text": "Which scenario demonstrates the meritocracy principle in PSR Chapter 1?",
+        "options": { "A": "Promotion based on years of service", "B": "Appointment from presidential constituency", "C": "Selection through competitive exams", "D": "Recruitment of minister's relative" },
+        "answer": "C",
+        "topic": "Meritocracy",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 9,
+        "text": "A public servant objects to a transfer citing unpublished circulars. Which PSR principle supports their position?",
+        "options": { "A": "Transparency requirement", "B": "Security of tenure", "C": "Geographical consideration", "D": "Hierarchy of command" },
+        "answer": "A",
+        "topic": "Transparency",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 10,
+        "text": "What is the legal status of PSR in Nigeria's administrative framework?",
+        "options": { "A": "Advisory guidelines", "B": "Subsidiary legislation", "C": "Executive orders", "D": "Constitutional provisions" },
+        "answer": "B",
+        "topic": "Legal Status",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 11,
+        "text": "Which body is responsible for fundamental PSR reforms?",
+        "options": { "A": "National Salaries and Wages Commission", "B": "Federal Civil Service Commission", "C": "Revenue Mobilization Allocation Committee", "D": "Public Service Institute of Nigeria" },
+        "answer": "B",
+        "topic": "Institutional Oversight",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 12,
+        "text": "A contract staff demands pension benefits citing PSR. Which provision resolves this?",
+        "options": { "A": "PSR's definition of public servants", "B": "Contract law terms", "C": "National Pension Commission Act", "D": "Collective bargaining agreements" },
+        "answer": "A",
+        "topic": "Definitions",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 13,
+        "text": "When does PSR permit deviation from standard procedures?",
+        "options": { "A": "During budget shortfalls", "B": "For political appointees", "C": "In national security emergencies", "D": "Never under any circumstances" },
+        "answer": "C",
+        "topic": "Deviation",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 14,
+        "text": "Which principle justifies uniform PSR application across MDAs?",
+        "options": { "A": "Equity and fairness", "B": "Financial prudence", "C": "Administrative convenience", "D": "Political expediency" },
+        "answer": "A",
+        "topic": "Equity",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 15,
+        "text": "A new MDA claims exemption from PSR. What determines applicability?",
+        "options": { "A": "Presidential proclamation", "B": "Statutory establishment provisions", "C": "National Assembly resolution", "D": "Judicial precedent" },
+        "answer": "B",
+        "topic": "Applicability",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 16,
+        "text": "How does PSR ensure accountability in public service?",
+        "options": { "A": "Mandating asset declaration", "B": "Requiring quarterly press briefings", "C": "Establishing whistleblower rewards", "D": "Defining clear responsibility lines" },
+        "answer": "D",
+        "topic": "Accountability",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 17,
+        "text": "Which document takes precedence when PSR conflicts with collective agreements?",
+        "options": { "A": "The more employee-friendly document", "B": "PSR as statutory framework", "C": "The most recently issued", "D": "Collective agreements as negotiated terms" },
+        "answer": "B",
+        "topic": "Precedence",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 18,
+        "text": "What is the primary purpose of PSR's definitions chapter?",
+        "options": { "A": "Limit judicial interpretation", "B": "Standardize administrative terminology", "C": "Simplify language for new recruits", "D": "Provide translation glossary" },
+        "answer": "B",
+        "topic": "Definitions",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 19,
+        "text": "A public servant faces dual punishment under PSR and criminal law for same offense. This violates:",
+        "options": { "A": "Double jeopardy prohibition", "B": "PSR supremacy clause", "C": "Administrative due process", "D": "Labor rights conventions" },
+        "answer": "A",
+        "topic": "Legal Rights",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 20,
+        "text": "Which principle prevents arbitrary application of PSR?",
+        "options": { "A": "Federal character", "B": "Seniority preference", "C": "Procedural regularity", "D": "Zonal rotation" },
+        "answer": "C",
+        "topic": "Procedural Fairness",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 21,
+        "text": "When were the current PSR provisions formally adopted?",
+        "options": { "A": "Upon Nigeria's independence", "B": "After 1999 constitution", "C": "Through ongoing administrative updates", "D": "By military decree in 1988" },
+        "answer": "C",
+        "topic": "Updates",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 22,
+        "text": "A dispute arises about PSR interpretation. Where should resolution begin?",
+        "options": { "A": "Industrial Arbitration Panel", "B": "Head of Civil Service", "C": "Federal High Court", "D": "Administrative tribunal" },
+        "answer": "B",
+        "topic": "Dispute Resolution",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 23,
+        "text": "Which entity oversees PSR implementation in ministries?",
+        "options": { "A": "Independent Corrupt Practices Commission", "B": "Permanent Secretaries", "C": "Public Complaints Commission", "D": "National Assembly committees" },
+        "answer": "B",
+        "topic": "Oversight",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 24,
+        "text": "How does PSR promote efficiency in public service?",
+        "options": { "A": "Mandating technology adoption", "B": "Standardizing procedures", "C": "Reducing oversight layers", "D": "Eliminating annual leave" },
+        "answer": "B",
+        "topic": "Efficiency",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 25,
+        "text": "A constitutional provision contradicts PSR. Which prevails?",
+        "options": { "A": "PSR as specialized document", "B": "Constitution as supreme law", "C": "The more recent provision", "D": "Determined by Attorney-General" },
+        "answer": "B",
+        "topic": "Legal Hierarchy",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 26,
+        "text": "Which PSR objective addresses ghost workers?",
+        "options": { "A": "Standardization", "B": "Accountability", "C": "Efficiency", "D": "Transparency" },
+        "answer": "B",
+        "topic": "Accountability",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 27,
+        "text": "What triggers mandatory PSR review?",
+        "options": { "A": "Change of government", "B": "Judicial pronouncements", "C": "Emerging administrative needs", "D": "Annual budget cycle" },
+        "answer": "C",
+        "topic": "Reforms",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 28,
+        "text": "Which principle prevents bias in PSR application?",
+        "options": { "A": "Federal character", "B": "Impartiality", "C": "Seniority", "D": "Zoning" },
+        "answer": "B",
+        "topic": "Ethics",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 29,
+        "text": "A public servant challenges PSR provision as discriminatory. Where should they seek redress?",
+        "options": { "A": "Civil Service Commission", "B": "National Industrial Court", "C": "Federal High Court", "D": "Public Petitions Committee" },
+        "answer": "C",
+        "topic": "Redress",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 30,
+        "text": "How does PSR define 'public service' for application?",
+        "options": { "A": "All tax-funded entities", "B": "Federal MDAs only", "C": "Executive branch institutions", "D": "Entities specified in Chapter 1" },
+        "answer": "D",
+        "topic": "Definitions",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 31,
+        "text": "Mr. Ade applied for a permanent position but was offered temporary appointment. After 3 years, he demands conversion. What does PSR stipulate?",
+        "options": { "A": "Automatic conversion after 24 months", "B": "Conversion only if position becomes substantively vacant", "C": "Temporary staff cannot be converted", "D": "Conversion after proficiency test" },
+        "answer": "B",
+        "topic": "Conversion",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 32,
+        "text": "A civil servant submitted resignation via email without hard copy. Three weeks later, they try to withdraw it. What's the status?",
+        "options": { "A": "Requires written acceptance to be valid", "B": "Resignation valid without acknowledgment", "C": "Withdrawal permitted within 30 days", "D": "Electronic submission is invalid" },
+        "answer": "A",
+        "topic": "Resignation",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 33,
+        "text": "An officer retired at 60 but was recalled. At 65, they claim entitlement to continue. What applies?",
+        "options": { "A": "Permitted until 70 if productive", "B": "Mandatory final retirement at 65", "C": "Allowed with ministerial approval", "D": "Prohibited after initial retirement" },
+        "answer": "B",
+        "topic": "Retirement",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 34,
+        "text": "A director's contract appointment expires during investigation. Can they be disciplined?",
+        "options": { "A": "No, contract termination ends jurisdiction", "B": "Only with presidential approval", "C": "Yes, if misconduct occurred during service", "D": "Only for financial misconduct" },
+        "answer": "C",
+        "topic": "Discipline",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 35,
+        "text": "What's required for valid secondment?",
+        "options": { "A": "Consent of receiving organization only", "B": "Written agreement between both organizations", "C": "Approval from Head of Service only", "D": "Consent of officer without documentation" },
+        "answer": "B",
+        "topic": "Secondment",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 36,
+        "text": "An officer resigned after fraud allegations surfaced. Can pension be withheld?",
+        "options": { "A": "Never, resignation clears liabilities", "B": "Only if convicted in court", "C": "If administrative investigation establishes guilt", "D": "Only for serving officers" },
+        "answer": "C",
+        "topic": "Pension Liability",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 37,
+        "text": "A deceased officer's next-of-kin disputes with siblings. Who receives death benefits?",
+        "options": { "A": "Equally divided among all children", "B": "Eldest son exclusively", "C": "As per officer's unsigned will", "D": "Officially registered next-of-kin" },
+        "answer": "D",
+        "topic": "Benefits",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 38,
+        "text": "An officer on probation fails assessment. What procedure applies?",
+        "options": { "A": "Automatic termination without process", "B": "Extension of probation period", "C": "Right to formal hearing before termination", "D": "Demotion instead of termination" },
+        "answer": "C",
+        "topic": "Probation",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 39,
+        "text": "What distinguishes dismissal from termination?",
+        "options": { "A": "Termination is for misconduct, dismissal for poor performance", "B": "Dismissal forfeits pension, termination doesn't", "C": "Termination requires notice, dismissal doesn't", "D": "Dismissal is for senior staff only" },
+        "answer": "B",
+        "topic": "Discipline Types",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 40,
+        "text": "Can a retired officer take contract appointment?",
+        "options": { "A": "Never, conflict of interest", "B": "Only after 5-year cooling period", "C": "Immediately if needed skills", "D": "Only in different MDAs" },
+        "answer": "C",
+        "topic": "Contract Appointment",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 41,
+        "text": "An officer absconded for 90 days. What's proper action?",
+        "options": { "A": "Termination after newspaper publication", "B": "Immediate dismissal", "C": "Suspension without pay", "D": "Report to police as missing person" },
+        "answer": "A",
+        "topic": "Absence",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 42,
+        "text": "What voids an appointment?",
+        "options": { "A": "Lack of university degree", "B": "Failure to undergo medical examination", "C": "Age discrepancy discovered later", "D": "All of the above" },
+        "answer": "D",
+        "topic": "Validity",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 43,
+        "text": "A director retires voluntarily at 55. Pension benefits will be:",
+        "options": { "A": "Full benefits immediately", "B": "Reduced benefits until 60", "C": "No benefits until mandatory age", "D": "Benefits after 10-year wait" },
+        "answer": "B",
+        "topic": "Retirement Benefits",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 44,
+        "text": "When does resignation become effective?",
+        "options": { "A": "Date of submission", "B": "Date of acknowledgment", "C": "Date specified in letter", "D": "After 30 days automatically" },
+        "answer": "C",
+        "topic": "Resignation",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 45,
+        "text": "An officer transferred interstate refuses relocation. What applies?",
+        "options": { "A": "Deemed resignation", "B": "Disciplinary action for insubordination", "C": "Right to decline without penalty", "D": "Demotion to local position" },
+        "answer": "B",
+        "topic": "Insubordination",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 46,
+        "text": "Temporary staff completed 5 years. Entitled to:",
+        "options": { "A": "Automatic permanent appointment", "B": "Pension contributions", "C": "Priority in next recruitment", "D": "No special entitlements" },
+        "answer": "D",
+        "topic": "Temporary Staff",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 47,
+        "text": "Medical grounds retirement requires:",
+        "options": { "A": "Medical board certificate", "B": "Officer's application only", "C": "Two doctors' recommendations", "D": "Ministerial approval" },
+        "answer": "A",
+        "topic": "Medical Retirement",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 48,
+        "text": "Contract staff terminated before expiry. Entitled to:",
+        "options": { "A": "Full contract remuneration", "B": "Three months salary compensation", "C": "Only earned salary", "D": "Notice period or payment in lieu" },
+        "answer": "D",
+        "topic": "Termination",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 49,
+        "text": "An officer dismissed can appeal within:",
+        "options": { "A": "7 working days", "B": "30 calendar days", "C": "90 calendar days", "D": "1 year" },
+        "answer": "B",
+        "topic": "Appeals",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 50,
+        "text": "Mandatory retirement age can be extended for:",
+        "options": { "A": "All directors", "B": "University professors in service", "C": "Specialist medical consultants", "D": "All above level 14" },
+        "answer": "C",
+        "topic": "Retirement",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 51,
+        "text": "Death benefits must be processed within:",
+        "options": { "A": "14 days of application", "B": "30 days of receiving documents", "C": "90 days of death", "D": "6 months of application" },
+        "answer": "B",
+        "topic": "Benefits",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 52,
+        "text": "Appointment letters must contain:",
+        "options": { "A": "Salary scale only", "B": "Rank and remuneration details", "C": "Office location and supervisor", "D": "All of the above" },
+        "answer": "B",
+        "topic": "Documentation",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 53,
+        "text": "A level 12 officer resigns. Notice period required:",
+        "options": { "A": "1 week", "B": "1 month", "C": "3 months", "D": "No notice required" },
+        "answer": "B",
+        "topic": "Resignation",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 54,
+        "text": "Secondment period maximum duration:",
+        "options": { "A": "1 year renewable once", "B": "2 years non-renewable", "C": "4 years maximum", "D": "No fixed limit" },
+        "answer": "C",
+        "topic": "Secondment",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 55,
+        "text": "Probation period for administrative officers:",
+        "options": { "A": "3 months", "B": "6 months", "C": "12 months", "D": "24 months" },
+        "answer": "D",
+        "topic": "Probation",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 56,
+        "text": "Gratuity calculation includes:",
+        "options": { "A": "Basic salary only", "B": "Basic + housing allowance", "C": "Basic + transport allowance", "D": "Total consolidated salary" },
+        "answer": "A",
+        "topic": "Calculation",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 57,
+        "text": "Retirement notice must be submitted:",
+        "options": { "A": "1 month before", "B": "3 months before", "C": "6 months before", "D": "1 year before" },
+        "answer": "B",
+        "topic": "Notice",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 58,
+        "text": "An officer on interdiction resigns. Status?",
+        "options": { "A": "Must face disciplinary proceedings first", "B": "Resignation accepted immediately", "C": "Forfeits all entitlements", "D": "Entitled to half pension" },
+        "answer": "A",
+        "topic": "Interdiction",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 59,
+        "text": "Contract staff eligibility for leave:",
+        "options": { "A": "Same as permanent staff", "B": "Pro-rated based on duration", "C": "No leave entitlement", "D": "Only sick leave permitted" },
+        "answer": "B",
+        "topic": "Leave",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 60,
+        "text": "Recalled retiree's service period counts for:",
+        "options": { "A": "Additional pension benefits", "B": "Seniority in new position", "C": "Neither pension nor seniority", "D": "Both pension and seniority" },
+        "answer": "C",
+        "topic": "Recalled Staff",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 61,
+        "text": "An officer received queries for lateness but ignored them. After 6 months, management initiated dismissal. What defense might succeed?",
+        "options": { "A": "First offense requires warning", "B": "Sanction prescribed for lateness is suspension", "C": "Statute of limitations expired", "D": "Lateness isn't misconduct" },
+        "answer": "C",
+        "topic": "Discipline",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 62,
+        "text": "During investigation, an officer refused to answer questions without lawyer. Is this insubordination?",
+        "options": { "A": "Yes, administrative proceedings don't require lawyers", "B": "No, constitutional right applies", "C": "Only if under criminal investigation", "D": "Depends on officer's rank" },
+        "answer": "A",
+        "topic": "Rights",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 63,
+        "text": "An officer leaked classified documents to media. What's maximum penalty?",
+        "options": { "A": "Suspension without pay", "B": "Demotion by two steps", "C": "Compulsory retirement", "D": "Dismissal" },
+        "answer": "D",
+        "topic": "Misconduct",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 64,
+        "text": "A director suspended a junior officer without approval. What's the issue?",
+        "options": { "A": "Only Permanent Secretary can suspend", "B": "Suspension requires investigation first", "C": "Suspension must be approved by Civil Service Commission", "D": "Junior officers can't be suspended" },
+        "answer": "C",
+        "topic": "Oversight",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 65,
+        "text": "An officer accused of sexual harassment claims misunderstanding. What should investigation prioritize?",
+        "options": { "A": "Officer's past performance", "B": "Complainant's dress code", "C": "Evidence and witness accounts", "D": "Potential media fallout" },
+        "answer": "C",
+        "topic": "Harassment",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 66,
+        "text": "After dismissal, officer discovered disciplinary committee wasn't properly constituted. Remedy?",
+        "options": { "A": "Reinstatement with back pay", "B": "New hearing with proper committee", "C": "Compensation without reinstatement", "D": "No remedy after dismissal" },
+        "answer": "B",
+        "topic": "Redress",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 67,
+        "text": "An officer on suspension traveled abroad without permission. This constitutes:",
+        "options": { "A": "Additional misconduct", "B": "Reasonable personal right", "C": "Requires investigation extension", "D": "Automatic dismissal" },
+        "answer": "A",
+        "topic": "Misconduct",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 68,
+        "text": "What's required before issuing query?",
+        "options": { "A": "Preliminary investigation report", "B": "Approval from Head of Service", "C": "Legal advice from Ministry of Justice", "D": "Incident witness statements" },
+        "answer": "A",
+        "topic": "Procedure",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 69,
+        "text": "Minor misconduct penalty options exclude:",
+        "options": { "A": "Verbal warning", "B": "Withholding promotion", "C": "Suspension without pay", "D": "Written reprimand" },
+        "answer": "C",
+        "topic": "Penalties",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 70,
+        "text": "An officer pleaded guilty in query response. Next step?",
+        "options": { "A": "Automatic dismissal", "B": "Determine appropriate penalty", "C": "No further action needed", "D": "Mandatory suspension" },
+        "answer": "B",
+        "topic": "Procedure",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 71,
+        "text": "Disciplinary committee recommended demotion. Who approves?",
+        "options": { "A": "Permanent Secretary", "B": "Federal Civil Service Commission", "C": "Head of Service", "D": "Minister" },
+        "answer": "B",
+        "topic": "Authority",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 72,
+        "text": "Investigation revealed false accusations against officer. What action against accuser?",
+        "options": { "A": "Automatic dismissal for false accusation", "B": "Disciplinary proceedings if malicious", "C": "No action - protection for complainants", "D": "Mandatory apology letter" },
+        "answer": "B",
+        "topic": "False Accusation",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 73,
+        "text": "Maximum suspension period without pay:",
+        "options": { "A": "1 month", "B": "3 months", "C": "6 months", "D": "Indefinite" },
+        "answer": "B",
+        "topic": "Suspension",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 74,
+        "text": "An officer facing criminal trial should:",
+        "options": { "A": "Be suspended automatically", "B": "Continue work until conviction", "C": "Face parallel administrative action", "D": "Resign voluntarily" },
+        "answer": "C",
+        "topic": "Criminal Trial",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 75,
+        "text": "Interdiction differs from suspension in that it:",
+        "options": { "A": "Requires half-pay", "B": "Prevents office access completely", "C": "Applies only to senior officers", "D": "Requires court order" },
+        "answer": "B",
+        "topic": "Interdiction",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 76,
+        "text": "Disciplinary committee must include:",
+        "options": { "A": "External legal practitioner", "B": "Officers senior to accused", "C": "Representative from ICPC", "D": "Union representative" },
+        "answer": "B",
+        "topic": "Committee",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 77,
+        "text": "An officer refused query receipt. Valid service is by:",
+        "options": { "A": "Email only", "B": "Registered mail and office posting", "C": "Hand delivery with witness", "D": "Publication in newspaper" },
+        "answer": "C",
+        "topic": "Service",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 78,
+        "text": "After dismissal, pension benefits are:",
+        "options": { "A": "Forfeited completely", "B": "Paid minus disciplinary deductions", "C": "Deferred for 5 years", "D": "Depends on offense type" },
+        "answer": "D",
+        "topic": "Pension",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 79,
+        "text": "Drunk officer assaulted colleague. What's immediate action?",
+        "options": { "A": "Instant dismissal", "B": "Mandatory counseling", "C": "Interdiction pending investigation", "D": "Suspension with half pay" },
+        "answer": "C",
+        "topic": "Misconduct",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 80,
+        "text": "Minor misconduct hearing must conclude within:",
+        "options": { "A": "7 days of complaint", "B": "30 days of query issuance", "C": "60 days of incident", "D": "No statutory timeframe" },
+        "answer": "D",
+        "topic": "Timeline",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 81,
+        "text": "An officer on suspension must:",
+        "options": { "A": "Report daily to office", "B": "Not take other employment", "C": "Travel abroad freely", "D": "Continue clearance duties" },
+        "answer": "B",
+        "topic": "Suspension Duties",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 82,
+        "text": "Disciplinary committee quorum is:",
+        "options": { "A": "Simple majority", "B": "Two-thirds majority", "C": "Chairman plus one member", "D": "All members must attend" },
+        "answer": "A",
+        "topic": "Quorum",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 83,
+        "text": "False certificate submission penalty starts with:",
+        "options": { "A": "Warning", "B": "Suspension", "C": "Demotion", "D": "Dismissal" },
+        "answer": "D",
+        "topic": "Serious Misconduct",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 84,
+        "text": "Officer appealed dismissal. Status during appeal?",
+        "options": { "A": "Reinstated immediately", "B": "Remains dismissed", "C": "Placed on half-pay suspension", "D": "Given temporary assignment" },
+        "answer": "B",
+        "topic": "Appeal Status",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 85,
+        "text": "Whistleblower protection excludes:",
+        "options": { "A": "Officers reporting internally", "B": "Anonymous complaints", "C": "Malicious false reports", "D": "Corruption allegations" },
+        "answer": "C",
+        "topic": "Whistleblowing",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 86,
+        "text": "Disciplinary proceeding evidence standard is:",
+        "options": { "A": "Beyond reasonable doubt", "B": "Balance of probabilities", "C": "Substantial evidence", "D": "Presumption of innocence" },
+        "answer": "B",
+        "topic": "Evidence",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 87,
+        "text": "An officer appealed penalty. Who hears appeal?",
+        "options": { "A": "Immediate supervisor", "B": "Permanent Secretary", "C": "Civil Service Commission", "D": "Industrial Arbitration Panel" },
+        "answer": "C",
+        "topic": "Appeals",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 88,
+        "text": "Conflict of interest violation requires:",
+        "options": { "A": "Mandatory dismissal", "B": "Demotion by one step", "C": "Penalty proportionate to gain", "D": "Suspension without pay" },
+        "answer": "C",
+        "topic": "Ethics",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 89,
+        "text": "Officer convicted of ₦2m fraud. Administrative action should be:",
+        "options": { "A": "Suspension till appeal concluded", "B": "Dismissal effective conviction date", "C": "Demotion after prison term", "D": "Compulsory retirement" },
+        "answer": "B",
+        "topic": "Criminal Record",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 90,
+        "text": "Disciplinary records are retained for:",
+        "options": { "A": "3 years after sanction", "B": "5 years after retirement", "C": "Duration of service", "D": "Permanently" },
+        "answer": "D",
+        "topic": "Records",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 91,
+        "text": "An officer promoted in April expects increment. When should it take effect?",
+        "options": { "A": "Immediately upon promotion", "B": "Next financial year", "C": "Following January after promotion", "D": "After 6 months probation" },
+        "answer": "C",
+        "topic": "Increment",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 92,
+        "text": "Officer transferred to hardship area should receive:",
+        "options": { "A": "Double basic salary", "B": "Special allowance percentage", "C": "Housing allowance increase", "D": "Transport grant" },
+        "answer": "B",
+        "topic": "Allowances",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 93,
+        "text": "An officer's salary was underpaid for 18 months. How should arrears be paid?",
+        "options": { "A": "Lump sum immediately", "B": "Installments over 12 months", "C": "Added to pension benefits", "D": "Tax-free compensation" },
+        "answer": "A",
+        "topic": "Arrears",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 94,
+        "text": "Which allowance is taxable?",
+        "options": { "A": "Transport allowance", "B": "Leave grant", "C": "Utility allowance", "D": "All of the above" },
+        "answer": "D",
+        "topic": "Taxation",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 95,
+        "text": "Acting allowance percentage for higher position:",
+        "options": { "A": "10% of basic salary", "B": "Difference between salaries", "C": "20% of consolidated pay", "D": "15% of current grade" },
+        "answer": "B",
+        "topic": "Acting Allowance",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 96,
+        "text": "Officer retired after 30 years service. Gratuity calculation:",
+        "options": { "A": "300% of annual basic", "B": "100% of annual consolidated", "C": "1.5 x annual basic x years", "D": "2.5 x monthly basic x years" },
+        "answer": "A",
+        "topic": "Gratuity",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 97,
+        "text": "An officer died in service. Death benefit is:",
+        "options": { "A": "Equivalent to 3 years salary", "B": "Fixed national rate", "C": "Based on years of service", "D": "Equal to gratuity entitlement" },
+        "answer": "B",
+        "topic": "Death Benefits",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 98,
+        "text": "Mandatory deductions exclude:",
+        "options": { "A": "Pension contribution", "B": "National housing fund", "C": "Staff club dues", "D": "Cooperative society" },
+        "answer": "C",
+        "topic": "Deductions",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 99,
+        "text": "An officer suspended on half-pay receives:",
+        "options": { "A": "Basic salary only", "B": "50% of consolidated pay", "C": "Basic + transport allowance", "D": "No salary during suspension" },
+        "answer": "B",
+        "topic": "Suspension Pay",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 100,
+        "text": "When is annual increment forfeited?",
+        "options": { "A": "During sick leave exceeding 30 days", "B": "If disciplinary warning issued", "C": "For performance below 65%", "D": "Only during suspension without pay" },
+        "answer": "D",
+        "topic": "Increment",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 101,
+        "text": "An officer completed professional certification. Entitled to:",
+        "options": { "A": "Immediate promotion", "B": "Special salary increment", "C": "Examination fee refund", "D": "Notional advancement" },
+        "answer": "B",
+        "topic": "Increments",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 102,
+        "text": "Pension contribution rate for employee under the Contributory Pension Scheme:",
+        "options": { "A": "5% of basic salary", "B": "8% of consolidated pay", "C": "10% of monthly emolument", "D": "7.5% of basic salary" },
+        "answer": "B",
+        "topic": "Pension",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 103,
+        "text": "An officer's acting appointment exceeds 12 months. Entitled to:",
+        "options": { "A": "Backdated promotion", "B": "Full salary of position", "C": "Additional 15% allowance", "D": "Step increment" },
+        "answer": "B",
+        "topic": "Acting Appointment",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 104,
+        "text": "Leave grant is calculated as:",
+        "options": { "A": "10% of annual salary", "B": "Equivalent to 10 days pay", "C": "Fixed percentage of basic", "D": "10% of basic salary" },
+        "answer": "D",
+        "topic": "Allowances",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 105,
+        "text": "An officer received double salary in error. Recovery method:",
+        "options": { "A": "Full immediate deduction", "B": "Installment over 3 months", "C": "No recovery required", "D": "Withheld from benefits" },
+        "answer": "A",
+        "topic": "Salary Recovery",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 106,
+        "text": "Minimum years for pension eligibility (Contributory Pension Scheme):",
+        "options": { "A": "5 years", "B": "10 years", "C": "15 years", "D": "20 years" },
+        "answer": "B",
+        "topic": "Pension",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 107,
+        "text": "Officer transferred interstate is entitled to:",
+        "options": { "A": "Relocation allowance", "B": "Housing purchase loan", "C": "Temporary accommodation", "D": "All of the above" },
+        "answer": "D",
+        "topic": "Transfer",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 108,
+        "text": "An officer's increment withheld due to suspension. When is it restored?",
+        "options": { "A": "Permanently forfeited", "B": "After reinstatement", "C": "Next increment cycle", "D": "With back pay if exonerated" },
+        "answer": "D",
+        "topic": "Increments",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 109,
+        "text": "Highest tax-exempt allowance in the service:",
+        "options": { "A": "Transport allowance", "B": "Meal subsidy", "C": "Uniform maintenance", "D": "Leave grant" },
+        "answer": "D",
+        "topic": "Allowances",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 110,
+        "text": "Retirement benefits computation excludes:",
+        "options": { "A": "Acting allowance", "B": "Personal assistant allowance", "C": "Entertainment allowance", "D": "Responsibility allowance" },
+        "answer": "C",
+        "topic": "Benefits",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 111,
+        "text": "An officer demoted should receive salary:",
+        "options": { "A": "At new grade step 1", "B": "At previous step in lower grade", "C": "10% above new grade maximum", "D": "Equal to junior officers" },
+        "answer": "B",
+        "topic": "Salary",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 112,
+        "text": "Medical officers receive which specific addition to their pay?",
+        "options": { "A": "Same salary as administrators", "B": "Specialist allowance", "C": "Double housing allowance", "D": "Tax-free income" },
+        "answer": "B",
+        "topic": "Professional Allowances",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 113,
+        "text": "An officer's annual increment is awarded:",
+        "options": { "A": "Automatic every January", "B": "Performance-based", "C": "Subject to budget approval", "D": "At anniversary of appointment" },
+        "answer": "D",
+        "topic": "Increments",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 114,
+        "text": "Salary advance maximum percentage of monthly salary:",
+        "options": { "A": "20% of monthly salary", "B": "50% of basic pay", "C": "Equivalent to 3 months salary", "D": "Not permitted" },
+        "answer": "A",
+        "topic": "Salary Advance",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 115,
+        "text": "Pension is primarily calculated based on:",
+        "options": { "A": "Final basic salary", "B": "Average of last 3 years", "C": "Highest annual salary", "D": "Consolidated pay" },
+        "answer": "A",
+        "topic": "Pension Calculation",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 116,
+        "text": "Officer posted overseas is entitled to:",
+        "options": { "A": "Double home salary", "B": "Foreign service allowance", "C": "Tax exemption on all income", "D": "Hardship premium" },
+        "answer": "B",
+        "topic": "Foreign Service",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 117,
+        "text": "An officer received promotion and increment simultaneously. How is salary calculated?",
+        "options": { "A": "Increment first then promotion", "B": "Promotion first then increment", "C": "Higher of the two benefits", "D": "Both applied concurrently" },
+        "answer": "B",
+        "topic": "Salary Adjustment",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 118,
+        "text": "Minimum pension as percentage of final salary (Defined Benefit Scheme):",
+        "options": { "A": "50%", "B": "65%", "C": "75%", "D": "80%" },
+        "answer": "C",
+        "topic": "Pension",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 119,
+        "text": "Housing allowance for Lagos-based officers is:",
+        "options": { "A": "Fixed nationwide rate", "B": "Percentage of basic salary", "C": "Higher than other cities", "D": "Determined by local government" },
+        "answer": "C",
+        "topic": "Allowances",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 120,
+        "text": "An officer retires voluntarily after 25 years. Pension reduction is usually:",
+        "options": { "A": "2.5% per year below 60", "B": "5% for each year short", "C": "No reduction after 20 years", "D": "10% overall deduction" },
+        "answer": "B",
+        "topic": "Retirement",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 121,
+        "text": "Officer died one year after retirement. Death benefit provided is:",
+        "options": { "A": "Same as active officer", "B": "50% of active officer rate", "C": "Pension arrears only", "D": "No additional benefits" },
+        "answer": "B",
+        "topic": "Benefits",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 122,
+        "text": "An officer was recalled from annual leave after 5 days. How is the remaining leave affected?",
+        "options": { "A": "Entire leave is forfeited", "B": "Unused days added to next year's entitlement", "C": "Only used days deducted from balance", "D": "Compensated with extra days later" },
+        "answer": "C",
+        "topic": "Leave Protocols",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 123,
+        "text": "Officer exhausted sick leave but needs more time. What leave applies next?",
+        "options": { "A": "Compassionate leave", "B": "Leave without pay", "C": "Study leave", "D": "Additional sick leave at half pay" },
+        "answer": "B",
+        "topic": "Leave Types",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 124,
+        "text": "Paternity leave can be taken by an officer:",
+        "options": { "A": "Only within 1 month of delivery", "B": "Split into two periods", "C": "Combined with annual leave", "D": "Only if mother is hospitalized" },
+        "answer": "A",
+        "topic": "Paternity Leave",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 125,
+        "text": "Officer on sick leave traveled abroad without approval. Consequence?",
+        "options": { "A": "Sick leave continues normally", "B": "Converted to annual leave", "C": "Treated as absence without leave", "D": "Requires medical board review" },
+        "answer": "C",
+        "topic": "Sick Leave",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 126,
+        "text": "Study leave with pay requires a minimum continuous service of:",
+        "options": { "A": "2 years", "B": "3 years", "C": "5 years", "D": "8 years" },
+        "answer": "C",
+        "topic": "Study Leave",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 127,
+        "text": "Compassionate leave for a sibling's death is generally:",
+        "options": { "A": "Not permitted as a right", "B": "3 working days", "C": "7 calendar days", "D": "10 working days" },
+        "answer": "A",
+        "topic": "Compassionate Leave",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 128,
+        "text": "Officer returned early from annual leave on official request. Unused days are:",
+        "options": { "A": "Forfeited immediately", "B": "Added to next year's leave", "C": "Converted to cash", "D": "Kept for later use same year" },
+        "answer": "D",
+        "topic": "Leave Management",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 129,
+        "text": "Sick leave exceeding 3 days requires which document?",
+        "options": { "A": "Notification to HR", "B": "Medical certificate from government hospital", "C": "Approval from permanent secretary", "D": "Completion of form HR/3" },
+        "answer": "B",
+        "topic": "Medical Leave",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 130,
+        "text": "Maternity leave can be extended with which of the following?",
+        "options": { "A": "Annual leave", "B": "Sick leave certificate", "C": "Doctor's recommendation", "D": "Not possible under any circumstances" },
+        "answer": "B",
+        "topic": "Maternity Leave",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 131,
+        "text": "Maximum annual leave accumulation allowed by law:",
+        "options": { "A": "30 days", "B": "45 days", "C": "60 days", "D": "90 days" },
+        "answer": "C",
+        "topic": "Leave Entitlement",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 132,
+        "text": "Officer applied for leave during budget preparation. Supervisor can:",
+        "options": { "A": "Approve with reduced days", "B": "Defer leave period", "C": "Deny due to exigency of service", "D": "Grant half-days only" },
+        "answer": "C",
+        "topic": "Exigency",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 133,
+        "text": "Study leave without pay maximum duration is typically:",
+        "options": { "A": "1 year", "B": "2 years", "C": "4 years", "D": "No limit" },
+        "answer": "C",
+        "topic": "Study Leave",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 134,
+        "text": "An officer on leave without pay generally:",
+        "options": { "A": "Accrues pension benefits", "B": "Loses seniority", "C": "Can take other employment", "D": "Must report monthly" },
+        "answer": "C",
+        "topic": "Status",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 135,
+        "text": "Examination leave is granted for:",
+        "options": { "A": "Any professional exam", "B": "Only approved courses", "C": "Maximum 5 days per year", "D": "Post-graduate degrees only" },
+        "answer": "B",
+        "topic": "Exams",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 136,
+        "text": "Officer hospitalized during annual leave. How is the hospitalization period treated?",
+        "options": { "A": "Remains annual leave", "B": "Converted to sick leave from hospitalization date", "C": "Requires medical board approval", "D": "Half charged to each leave type" },
+        "answer": "B",
+        "topic": "Leave Status",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 137,
+        "text": "Paternity leave duration in the Federal Public Service:",
+        "options": { "A": "5 working days", "B": "14 working days", "C": "14 working days", "D": "21 calendar days" },
+        "answer": "C",
+        "topic": "Paternity Leave",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 138,
+        "text": "Minimum notice for annual leave application under the rules:",
+        "options": { "A": "24 hours", "B": "3 working days", "C": "1 week", "D": "No specified period" },
+        "answer": "D",
+        "topic": "Leave Notice",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 139,
+        "text": "Sick leave for a chronic condition requires:",
+        "options": { "A": "Monthly medical reports", "B": "Special permanent secretary approval", "C": "Medical board certification", "D": "Reduced salary arrangement" },
+        "answer": "C",
+        "topic": "Chronic Illness",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 140,
+        "text": "Compassionate leave for a spouse's death is usually:",
+        "options": { "A": "7 days", "B": "14 days", "C": "21 days", "D": "30 days" },
+        "answer": "B",
+        "topic": "Compassionate Leave",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 141,
+        "text": "An officer granted study leave must sign which legal document?",
+        "options": { "A": "Confidentiality agreement", "B": "Bond to serve after completion", "C": "Salary deduction form", "D": "Resignation letter deposit" },
+        "answer": "B",
+        "topic": "Bonds",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 142,
+        "text": "Leave not recorded for 3 consecutive years is:",
+        "options": { "A": "Accumulates indefinitely", "B": "Forfeited after 5 years", "C": "Must be taken immediately", "D": "Forfeited unless deferred officially" },
+        "answer": "D",
+        "topic": "Forfeiture",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 143,
+        "text": "Maternity leave for a pregnant officer begins:",
+        "options": { "A": "4 weeks before due date", "B": "On delivery date", "C": "When medically certified as necessary", "D": "At officer's discretion" },
+        "answer": "C",
+        "topic": "Maternity",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 144,
+        "text": "An officer recalled from leave for official duty must:",
+        "options": { "A": "Report immediately", "B": "Return within 48 hours", "C": "Complete travel arrangements first", "D": "Only return if expenses paid" },
+        "answer": "A",
+        "topic": "Recalls",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 145,
+        "text": "Sabbatical leave is available for which category of staff?",
+        "options": { "A": "All officers above level 12", "B": "Academic staff only", "C": "Researchers with 10 years service", "D": "Not provided in general public service" },
+        "answer": "D",
+        "topic": "Special Leaves",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 146,
+        "text": "Leave preparation duty by an officer includes:",
+        "options": { "A": "Training replacement", "B": "Handing over notes", "C": "Clearing liabilities", "D": "All of the above" },
+        "answer": "D",
+        "topic": "Handover",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 147,
+        "text": "Maximum cumulative sick leave with full pay within a year:",
+        "options": { "A": "3 months per year", "B": "6 months cumulative", "C": "12 months per illness", "D": "No maximum limit" },
+        "answer": "C",
+        "topic": "Sick Leave Pay",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 148,
+        "text": "Officer took unauthorized leave extension. Sanction may include:",
+        "options": { "A": "Salary deduction for period", "B": "Disciplinary action", "C": "Loss of leave privileges", "D": "All of the above" },
+        "answer": "D",
+        "topic": "Sanctions",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 149,
+        "text": "Study leave application must be submitted at least:",
+        "options": { "A": "1 month before commencement", "B": "3 months before commencement", "C": "6 months before commencement", "D": "During annual planning" },
+        "answer": "B",
+        "topic": "Study Leave",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 150,
+        "text": "Officer on leave without pay duration exceeds 2 years. Status becomes:",
+        "options": { "A": "Automatically resigned", "B": "Requires reinstatement process", "C": "Extended with special approval", "D": "Demoted upon return" },
+        "answer": "A",
+        "topic": "Termination",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 151,
+        "text": "Maternity leave officer is entitled to:",
+        "options": { "A": "Full salary and allowances", "B": "Basic salary only", "C": "Half salary with allowances", "D": "Salary without transport allowance" },
+        "answer": "A",
+        "topic": "Maternity Benefits",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 152,
+        "text": "Compassionate leave for child's serious illness duration is:",
+        "options": { "A": "Not provided", "B": "7 days per incident", "C": "14 days annually", "D": "Duration as medically certified" },
+        "answer": "D",
+        "topic": "Compassionate Leave",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 153,
+        "text": "An officer transferred from Lagos to Abuja is entitled to:",
+        "options": { "A": "Air ticket only", "B": "Transportation of personal effects only", "C": "Both passage and effects transportation", "D": "Fuel allowance for personal vehicle" },
+        "answer": "C",
+        "topic": "Relocation",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 154,
+        "text": "For local travel, per diem (Duty Tour Allowance) covers:",
+        "options": { "A": "Accommodation only", "B": "Meals and incidentals", "C": "Transportation within duty location", "D": "All of the above" },
+        "answer": "B",
+        "topic": "Per Diem",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 155,
+        "text": "Officer upgraded flight class without approval. Reimbursement will be:",
+        "options": { "A": "Full cost of upgraded class", "B": "Approved class rate only", "C": "50% of upgraded cost", "D": "Economy rate plus 20%" },
+        "answer": "B",
+        "topic": "Travel Reimbursement",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 156,
+        "text": "Maximum weight for personal effects transportation is:",
+        "options": { "A": "5,000kg by road", "B": "10,000kg by sea", "C": "500kg by air", "D": "Varies by rank/grade level" },
+        "answer": "D",
+        "topic": "Relocation",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 157,
+        "text": "Vehicle loan eligibility requires minimum service of:",
+        "options": { "A": "2 years", "B": "5 years", "C": "8 years", "D": "10 years" },
+        "answer": "B",
+        "topic": "Loans",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 158,
+        "text": "Travel advance must be retired within:",
+        "options": { "A": "7 days of return", "B": "14 days of return", "C": "30 days of return", "D": "Before next travel" },
+        "answer": "B",
+        "topic": "Retirement of Advance",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 159,
+        "text": "Officer used personal car for official trip. Claim is based on:",
+        "options": { "A": "Actual fuel cost", "B": "Fixed mileage rate", "C": "Taxi fare equivalent", "D": "No reimbursement permitted" },
+        "answer": "B",
+        "topic": "Travel",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 160,
+        "text": "International per diem is paid in:",
+        "options": { "A": "Naira equivalent", "B": "US dollars", "C": "Destination currency", "D": "Traveler's choice" },
+        "answer": "C",
+        "topic": "Per Diem",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 161,
+        "text": "For overseas training exceeding 6 months, an officer is entitled to:",
+        "options": { "A": "Business class ticket", "B": "Economy class plus excess baggage", "C": "Shipping of personal vehicle", "D": "Accompanied spouse ticket" },
+        "answer": "D",
+        "topic": "Foreign Training",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 162,
+        "text": "Officer's travel claim missing receipts. Action should be:",
+        "options": { "A": "Reject entire claim", "B": "Deduct 30% of missing items", "C": "Accept with sworn affidavit", "D": "Pay only verifiable expenses" },
+        "answer": "C",
+        "topic": "Claims",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 163,
+        "text": "Maximum vehicle loan amount is primarily based on:",
+        "options": { "A": "Current salary", "B": "Years to retirement", "C": "Grade level", "D": "Number of dependents" },
+        "answer": "C",
+        "topic": "Loans",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 164,
+        "text": "Travel outside the approved route requires:",
+        "options": { "A": "No special approval", "B": "Verbal permission from supervisor", "C": "Written justification", "D": "Deduction from per diem" },
+        "answer": "C",
+        "topic": "Travel Protocol",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 165,
+        "text": "Officer traveled but conference was canceled. Expenses are:",
+        "options": { "A": "Fully reimbursed", "B": "Reimbursed minus cancellation fee", "C": "Not reimbursed", "D": "50% reimbursement" },
+        "answer": "A",
+        "topic": "Claims",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 166,
+        "text": "Per diem for the first 7 days of international travel is:",
+        "options": { "A": "100% of rate", "B": "150% of rate", "C": "75% of rate", "D": "Same throughout" },
+        "answer": "A",
+        "topic": "Per Diem",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 167,
+        "text": "Transporting personal effects by road takes a maximum of:",
+        "options": { "A": "14 days from approval", "B": "30 days from relocation order", "C": "60 days from departure", "D": "No time limit" },
+        "answer": "B",
+        "topic": "Relocation",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 168,
+        "text": "Vehicle loan repayment period maximum is:",
+        "options": { "A": "24 months", "B": "48 months", "C": "60 months", "D": "72 months" },
+        "answer": "D",
+        "topic": "Loans",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 169,
+        "text": "Officer attended workshop 200km away. Accommodation allowance requires:",
+        "options": { "A": "Attendance certificate", "B": "Hotel receipt", "C": "Distance exceeding 50km", "D": "Supervisor's pre-approval" },
+        "answer": "C",
+        "topic": "Allowances",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 170,
+        "text": "For group travel, officers should ideally use:",
+        "options": { "A": "Separate vehicles", "B": "Pooled transport", "C": "Public transportation", "D": "Most convenient option" },
+        "answer": "B",
+        "topic": "Efficiency",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 171,
+        "text": "Excess baggage allowance for international travel is generally:",
+        "options": { "A": "20kg above airline limit", "B": "No excess covered by the government", "C": "Actual cost reimbursed", "D": "Fixed payment per kg" },
+        "answer": "B",
+        "topic": "Travel",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 172,
+        "text": "Officer used taxi instead of approved shuttle. Reimbursement is:",
+        "options": { "A": "Full taxi fare", "B": "Shuttle equivalent only", "C": "50% of taxi fare", "D": "Not reimbursed" },
+        "answer": "B",
+        "topic": "Claims",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 173,
+        "text": "Vehicle loan requires insurance from a:",
+        "options": { "A": "Any reputable company", "B": "Government-approved insurer", "C": "Particular insurer specified", "D": "No insurance requirement" },
+        "answer": "B",
+        "topic": "Loans",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 174,
+        "text": "Travel advance exceeds actual expenditure. Officer must:",
+        "options": { "A": "Keep difference as allowance", "B": "Return excess within 7 days", "C": "Use for next travel", "D": "Donate to staff welfare" },
+        "answer": "B",
+        "topic": "Finance",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 175,
+        "text": "Hired vehicle rate is approved when:",
+        "options": { "A": "Pool vehicles are unavailable", "B": "Distance exceeds 100km", "C": "After working hours", "D": "All of the above" },
+        "answer": "D",
+        "topic": "Transport",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 176,
+        "text": "Officer extended stay at destination for personal reasons. Per diem during extension:",
+        "options": { "A": "Paid at full rate", "B": "Paid at 50% rate", "C": "Not paid", "D": "Paid if official reason provided later" },
+        "answer": "C",
+        "topic": "Per Diem",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 177,
+        "text": "Transportation of pets during transfer is:",
+        "options": { "A": "Covered up to 20kg", "B": "Covered with medical certificate", "C": "Not covered", "D": "Covered for guide dogs only" },
+        "answer": "C",
+        "topic": "Relocation",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 178,
+        "text": "Mileage claim for personal vehicle excludes:",
+        "options": { "A": "Fuel costs", "B": "Insurance premiums", "C": "Wear and tear", "D": "Toll fees" },
+        "answer": "B",
+        "topic": "Claims",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 179,
+        "text": "International travel ticket class for Director level (GL 17):",
+        "options": { "A": "Economy only", "B": "Premium economy", "C": "Business class", "D": "First class" },
+        "answer": "C",
+        "topic": "Travel",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 180,
+        "text": "Officer drove personal vehicle beyond approved distance. Reimbursement is for:",
+        "options": { "A": "Actual distance traveled", "B": "Approved route distance", "C": "Straight-line distance", "D": "No reimbursement" },
+        "answer": "B",
+        "topic": "Claims",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 181,
+        "text": "Per diem for a canceled return flight (unavoidable):",
+        "options": { "A": "Stops after scheduled return", "B": "Continues until actual return", "C": "Additional 2 days only", "D": "150% rate during delay" },
+        "answer": "B",
+        "topic": "Per Diem",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 182,
+        "text": "Vehicle loan security is provided by:",
+        "options": { "A": "Salary deduction", "B": "Life insurance policy", "C": "Title deed collateral", "D": "Two guarantors (usually level 12 and above)" },
+        "answer": "D",
+        "topic": "Loans",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 183,
+        "text": "Officer traveled without an approved warrant. Consequences include:",
+        "options": { "A": "Full reimbursement if justified", "B": "50% reimbursement", "C": "No reimbursement", "D": "Disciplinary action" },
+        "answer": "C",
+        "topic": "Unauthorized Travel",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 201,
+        "text": "An officer used a private medical facility without a formal referral. According to PSR, reimbursement is:",
+        "options": { "A": "Full cost if cheaper", "B": "Government rate only", "C": "50% of actual cost", "D": "Not permitted" },
+        "answer": "D",
+        "topic": "Medical Benefits",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 202,
+        "text": "The pre-employment medical examination primarily assesses an officer's:",
+        "options": { "A": "Physical fitness only", "B": "Mental and physical fitness", "C": "Genetic predispositions", "D": "Family medical history" },
+        "answer": "B",
+        "topic": "Recruitment",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 203,
+        "text": "How is the pension for an officer on medical retirement calculated?",
+        "options": { "A": "Same as regular retirement", "B": "Enhanced with extra years", "C": "Reduced by 20%", "D": "Based on years served only" },
+        "answer": "A",
+        "topic": "Retirement",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 204,
+        "text": "A valid Medical Board quorum for reviewing an officer's health status must include:",
+        "options": { "A": "HR representative", "B": "Three medical officers", "C": "Officer's relative", "D": "Union official" },
+        "answer": "B",
+        "topic": "Medical Board",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 205,
+        "text": "Under PSR, the procedure for mental health treatment requires:",
+        "options": { "A": "Special presidential approval", "B": "Referral from psychiatric hospital", "C": "Same process as physical illness", "D": "Disclosure to supervisor" },
+        "answer": "C",
+        "topic": "Medical Care",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 206,
+        "text": "Eyeglass replacement for eligible officers is covered every:",
+        "options": { "A": "6 months", "B": "1 year", "C": "2 years", "D": "3 years" },
+        "answer": "C",
+        "topic": "Optical Care",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 207,
+        "text": "If an officer is hospitalized overseas, travel expenses for family members are:",
+        "options": { "A": "Fully covered", "B": "Covered for spouse only", "C": "Not covered", "D": "50% reimbursement" },
+        "answer": "C",
+        "topic": "Overseas Medical",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 208,
+        "text": "Submission of a falsified medical certificate is a serious misconduct punishable by:",
+        "options": { "A": "Reprimand", "B": "Suspension", "C": "Dismissal", "D": "Demotion" },
+        "answer": "C",
+        "topic": "Discipline",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 209,
+        "text": "The legal right to access an officer's detailed medical report belongs to:",
+        "options": { "A": "Immediate supervisor", "B": "HR department", "C": "Officer and authorized doctors", "D": "Medical board only" },
+        "answer": "C",
+        "topic": "Confidentiality",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 210,
+        "text": "Dental implant coverage under the standard public service medical scheme is generally:",
+        "options": { "A": "Full coverage", "B": "50% coverage", "C": "Only for accidents", "D": "Excluded" },
+        "answer": "D",
+        "topic": "Dental Care",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 211,
+        "text": "Periodic medical examination frequency for official drivers is:",
+        "options": { "A": "Monthly", "B": "Quarterly", "C": "Biannually", "D": "Annually" },
+        "answer": "D",
+        "topic": "Occupational Health",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 212,
+        "text": "Treatment via traditional medicine is:",
+        "options": { "A": "Fully covered", "B": "Covered with approval", "C": "50% reimbursement", "D": "Not covered" },
+        "answer": "D",
+        "topic": "Medical Policy",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 213,
+        "text": "An appeal against a Medical Board's decision must be filed within:",
+        "options": { "A": "7 days", "B": "14 days", "C": "30 days", "D": "60 days" },
+        "answer": "C",
+        "topic": "Appeals",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 214,
+        "text": "Coverage for hearing aids is usually:",
+        "options": { "A": "Full coverage every 3 years", "B": "50% contribution", "C": "Only for service-related disability", "D": "Excluded from benefits" },
+        "answer": "A",
+        "topic": "Medical Benefits",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 215,
+        "text": "An officer's 22-year-old university student son requires surgery. His coverage status is:",
+        "options": { "A": "Fully covered as dependent", "B": "Covered only if enrolled full-time", "C": "Covered until age 21 maximum", "D": "50% co-payment required" },
+        "answer": "C",
+        "topic": "Dependents",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 216,
+        "text": "Cosmetic rhinoplasty for an officer's daughter is:",
+        "options": { "A": "Fully covered", "B": "Covered with medical justification", "C": "50% subsidized", "D": "Not covered" },
+        "answer": "D",
+        "topic": "Medical Policy",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 217,
+        "text": "Emergency treatment at a private hospital may be reimbursed if:",
+        "options": { "A": "Government facility was over 50km away", "B": "Bill is under ₦100,000", "C": "Approved by HR within 24 hours", "D": "All of the above" },
+        "answer": "A",
+        "topic": "Emergency Care",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 218,
+        "text": "Standard medical ID cards for public servants must be renewed:",
+        "options": { "A": "Annually", "B": "Every two years", "C": "When changing grade level", "D": "Only when lost" },
+        "answer": "A",
+        "topic": "Administration",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 219,
+        "text": "Chronic dialysis treatment under the standard scheme is covered:",
+        "options": { "A": "Unlimited sessions", "B": "Maximum twice weekly", "C": "Only for work-related conditions", "D": "First 12 sessions annually" },
+        "answer": "B",
+        "topic": "Chronic Care",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 220,
+        "text": "An officer's new spouse can access medical services after:",
+        "options": { "A": "Immediate registration", "B": "30 days marriage verification", "C": "First child birth", "D": "One year of marriage" },
+        "answer": "B",
+        "topic": "Dependents",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 221,
+        "text": "Alternative medicine coverage (e.g., Homeopathy) is:",
+        "options": { "A": "Acupuncture with referral", "B": "Herbal treatments", "C": "Homeopathy", "D": "None are covered" },
+        "answer": "D",
+        "topic": "Medical Policy",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 222,
+        "text": "Dental braces for an officer's child are:",
+        "options": { "A": "Child is under 16", "B": "Medically necessary", "C": "Approved by dental board", "D": "Not covered under any circumstances" },
+        "answer": "D",
+        "topic": "Dental Care",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 223,
+        "text": "Frequency for regular eyeglasses replacement is usually:",
+        "options": { "A": "Annually", "B": "Every 18 months", "C": "Every 24 months", "D": "When prescription changes" },
+        "answer": "C",
+        "topic": "Optical Care",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 224,
+        "text": "Infertility treatments like IVF are:",
+        "options": { "A": "Full coverage for three cycles", "B": "50% subsidy for first cycle", "C": "Covered only for unexplained infertility", "D": "Not covered" },
+        "answer": "D",
+        "topic": "Medical Policy",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 225,
+        "text": "Medical coverage for a divorced spouse:",
+        "options": { "A": "Continues indefinitely", "B": "Terminates immediately", "C": "Continues for 6 months", "D": "Depends on custody arrangement" },
+        "answer": "B",
+        "topic": "Dependents",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 226,
+        "text": "Pre-existing medical conditions are generally covered under NHIA/PSR:",
+        "options": { "A": "After 6 months service", "B": "Immediately upon registration", "C": "With 50% co-payment", "D": "Only if declared at employment" },
+        "answer": "A",
+        "topic": "Medical Policy",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 227,
+        "text": "Experimental cancer treatments are:",
+        "options": { "A": "Three specialist recommendations", "B": "Medical board approval", "C": "Ministerial waiver", "D": "Not covered under any circumstances" },
+        "answer": "D",
+        "topic": "Medical Policy",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 228,
+        "text": "Medical tourism is permitted specifically for:",
+        "options": { "A": "Any condition with specialist referral", "B": "Only conditions not treatable locally", "C": "Elective procedures with co-payment", "D": "Not permitted" },
+        "answer": "B",
+        "topic": "Overseas Medical",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 229,
+        "text": "What additional medical benefits are provided for an officer who has twins?",
+        "options": { "A": "Extra maternity leave", "B": "Double baby supplies", "C": "Nanny allowance", "D": "No additional benefits" },
+        "answer": "D",
+        "topic": "Maternity",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 230,
+        "text": "Outpatient psychotherapy sessions are typically:",
+        "options": { "A": "Unlimited with referral", "B": "Maximum 12 sessions annually", "C": "Only for inpatient care", "D": "Not covered" },
+        "answer": "B",
+        "topic": "Mental Health",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 231,
+        "text": "Weight loss (Bariatric) surgery is:",
+        "options": { "A": "BMI over 40 with comorbidities", "B": "Two failed diet programs", "C": "Psychological evaluation", "D": "Not covered" },
+        "answer": "D",
+        "topic": "Medical Policy",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 232,
+        "text": "Medical coverage for an officer's child with special needs is:",
+        "options": { "A": "Extended coverage until age 30", "B": "Special therapy allowance", "C": "Priority in treatment", "D": "Standard dependent coverage" },
+        "answer": "D",
+        "topic": "Dependents",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 233,
+        "text": "Standard prescription drug coverage excludes:",
+        "options": { "A": "Generic medications", "B": "Branded drugs without generic", "C": "Vitamins and supplements", "D": "Antibiotics" },
+        "answer": "C",
+        "topic": "Medical Care",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 234,
+        "text": "Plastic surgery reconstruction following a mastectomy is:",
+        "options": { "A": "Fully covered as part of cancer treatment", "B": "50% reconstruction cost", "C": "Only the medical procedure", "D": "Not covered" },
+        "answer": "A",
+        "topic": "Medical Policy",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 235,
+        "text": "LASIK eye surgery for vision correction is:",
+        "options": { "A": "Fully covered", "B": "50% subsidized", "C": "Covered for specific professions", "D": "Not covered" },
+        "answer": "D",
+        "topic": "Optical Care",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 236,
+        "text": "During an officer's suspension, their medical coverage:",
+        "options": { "A": "Is suspended entirely", "B": "Continues without change", "C": "Is for emergencies only", "D": "Requires a 50% co-payment" },
+        "answer": "B",
+        "topic": "Suspension",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 237,
+        "text": "Authorized dental coverage includes:",
+        "options": { "A": "Routine cleaning twice yearly", "B": "Tooth whitening", "C": "Dental implants", "D": "Orthodontics for adults" },
+        "answer": "A",
+        "topic": "Dental Care",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 238,
+        "text": "Medical coverage for an adopted child begins:",
+        "options": { "A": "Immediately", "B": "After 6 months probation", "C": "After court finalization", "D": "Not covered for adopted children" },
+        "answer": "C",
+        "topic": "Dependents",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 239,
+        "text": "HIV/AIDS treatment coverage in the public service includes:",
+        "options": { "A": "Antiretroviral therapy only", "B": "Full comprehensive care", "C": "Only for work-related exposure", "D": "First year treatment only" },
+        "answer": "B",
+        "topic": "Medical Care",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 240,
+        "text": "Prosthetic limb replacement frequency is determined:",
+        "options": { "A": "Every year", "B": "Every 3 years", "C": "Every 5 years", "D": "When medically necessary" },
+        "answer": "D",
+        "topic": "Medical Policy",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 241,
+        "text": "An officer's spouse works in a different ministry. Regarding medical coverage:",
+        "options": { "A": "Double coverage permitted", "B": "Must choose one provider/registration", "C": "Combined benefits", "D": "Not eligible as dependent" },
+        "answer": "B",
+        "topic": "Dependents",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 242,
+        "text": "Medical coverage for retired officers is handled by:",
+        "options": { "A": "Same as active officers", "B": "Outpatient only", "C": "Emergency care only", "D": "A separate pensioner scheme" },
+        "answer": "D",
+        "topic": "Retirees",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 243,
+        "text": "When a new chemical is introduced in a laboratory, the first OHS action is:",
+        "options": { "A": "Immediate staff training", "B": "Health risk assessment", "C": "Distribute protective equipment", "D": "Update inventory records" },
+        "answer": "B",
+        "topic": "Safety",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 244,
+        "text": "Work-related stress management programs must include:",
+        "options": { "A": "Mandatory counseling", "B": "Workload assessment", "C": "Anonymous reporting", "D": "All of the above" },
+        "answer": "D",
+        "topic": "Occupational Health",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 245,
+        "text": "Vaccination for healthcare workers against Hepatitis B should be:",
+        "options": { "A": "Voluntary", "B": "Mandatory with opt-out", "C": "Required only for high-risk departments", "D": "Provided at employee's cost" },
+        "answer": "B",
+        "topic": "Occupational Health",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 246,
+        "text": "Noise level monitoring is required in work areas exceeding:",
+        "options": { "A": "60 dB continuously", "B": "80 dB for 8 hours", "C": "85 dB for any duration", "D": "90 dB peak" },
+        "answer": "C",
+        "topic": "Safety",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 247,
+        "text": "After a needle-stick injury, the immediate first-aid action is:",
+        "options": { "A": "Report to supervisor", "B": "Wash with soap and water", "C": "Prophylactic treatment", "D": "Blood tests" },
+        "answer": "B",
+        "topic": "First Aid",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 248,
+        "text": "Health surveillance for radiation workers includes:",
+        "options": { "A": "Monthly blood tests", "B": "Quarterly eye exams", "C": "Personal dosimeter monitoring", "D": "Annual psychological evaluation" },
+        "answer": "C",
+        "topic": "Occupational Health",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 249,
+        "text": "Maximum weight for manual lifting without equipment for most staff is:",
+        "options": { "A": "15kg for males", "B": "20kg for all staff", "C": "25kg with training", "D": "No specified limit in PSR" },
+        "answer": "D",
+        "topic": "Safety",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 250,
+        "text": "A workplace must provide a first aid room when it has:",
+        "options": { "A": "50+ employees", "B": "High-risk operations", "C": "Remote location", "D": "All of the above" },
+        "answer": "A",
+        "topic": "Safety",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 251,
+        "text": "A workplace inspection for high-risk areas should occur:",
+        "options": { "A": "Daily", "B": "Weekly", "C": "Monthly", "D": "Quarterly" },
+        "answer": "C",
+        "topic": "Safety",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 252,
+        "text": "Asbestos exposure in a government building requires:",
+        "options": { "A": "Immediate area evacuation", "B": "Special respiratory protection", "C": "Monthly health checks", "D": "All of the above" },
+        "answer": "D",
+        "topic": "Occupational Health",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 253,
+        "text": "An officer dismissed from service has how many days to submit a formal appeal?",
+        "options": { "A": "7 calendar days", "B": "15 working days", "C": "30 calendar days", "D": "60 calendar days" },
+        "answer": "C",
+        "topic": "Appeals",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 254,
+        "text": "A formal petition challenging a promotion decision must be addressed to the:",
+        "options": { "A": "Immediate supervisor", "B": "Head of Department", "C": "Permanent Secretary", "D": "Civil Service Commission" },
+        "answer": "D",
+        "topic": "Petitions",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 255,
+        "text": "Which of the following is NOT a recognized ground for a PSR appeal?",
+        "options": { "A": "Procedural irregularity", "B": "New evidence", "C": "Disagreement with government policy", "D": "Bias in decision-making" },
+        "answer": "C",
+        "topic": "Appeals",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 256,
+        "text": "Under standard PSR guidelines, anonymous petitions should be:",
+        "options": { "A": "Treated with urgency", "B": "Investigated fully", "C": "Disregarded completely", "D": "Referred to security" },
+        "answer": "C",
+        "topic": "Petitions",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 257,
+        "text": "An appeal hearing should ideally be scheduled within:",
+        "options": { "A": "7 days of receipt", "B": "14 days of receipt", "C": "30 days of receipt", "D": "60 days of receipt" },
+        "answer": "C",
+        "topic": "Appeals",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 258,
+        "text": "During an appeal hearing, a public servant has the right to:",
+        "options": { "A": "Legal representation", "B": "Choose committee members", "C": "Public hearing", "D": "Jury trial" },
+        "answer": "A",
+        "topic": "Rights",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 259,
+        "text": "A frivolous or malicious appeal may result in:",
+        "options": { "A": "Warning letter", "B": "Suspension", "C": "Demotion", "D": "Costs or disciplinary sanctions" },
+        "answer": "D",
+        "topic": "Misconduct",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 260,
+        "text": "If an officer appeals a transfer decision, the status during the appeal is usually:",
+        "options": { "A": "Transfer suspended", "B": "Must report to new station", "C": "Placed on leave", "D": "Given temporary assignment" },
+        "answer": "A",
+        "topic": "Transfers",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 261,
+        "text": "A petition regarding workplace harassment should be addressed to the:",
+        "options": { "A": "Alleged harasser", "B": "HR department", "C": "Anti-corruption agency", "D": "Immediate supervisor" },
+        "answer": "B",
+        "topic": "Petitions",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 262,
+        "text": "Whistleblower petitions must be:",
+        "options": { "A": "Made publicly", "B": "Kept confidential", "C": "Verified within 24 hours", "D": "Forwarded to media" },
+        "answer": "B",
+        "topic": "Ethics",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 263,
+        "text": "How many times can an appeal hearing be adjourned before a decision is forced?",
+        "options": { "A": "Once only", "B": "Twice maximum", "C": "Three times with cause", "D": "No limit with consent" },
+        "answer": "B",
+        "topic": "Procedure",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 264,
+        "text": "A collective petition from a group of officers requires:",
+        "options": { "A": "Notarization", "B": "Union backing", "C": "Individual signatures of all involved", "D": "Ministerial approval" },
+        "answer": "C",
+        "topic": "Petitions",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 265,
+        "text": "Oral petitions are:",
+        "options": { "A": "Encouraged for simplicity", "B": "Permitted with written summary", "C": "Recorded as official petitions", "D": "Not accepted - must be written" },
+        "answer": "D",
+        "topic": "Procedure",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 266,
+        "text": "After a successful appeal, back pay is usually calculated from:",
+        "options": { "A": "Date of original decision", "B": "Date appeal submitted", "C": "Date of incident", "D": "Date of appeal decision" },
+        "answer": "A",
+        "topic": "Benefits",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 267,
+        "text": "The timeframe for implementing an appeal committee's final decision is:",
+        "options": { "A": "Immediately", "B": "Within 7 days", "C": "Within 30 days", "D": "Next promotion cycle" },
+        "answer": "B",
+        "topic": "Procedure",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 268,
+        "text": "The Annual Performance Evaluation Report (APER) is primarily used for:",
+        "options": { "A": "Tracking daily attendance", "B": "Determining eligibility for promotion and training", "C": "Calculating monthly tax deductions", "D": "Recording medical history" },
+        "answer": "B",
+        "topic": "Performance Management",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 269,
+        "text": "Under the new Performance Management System (PMS), evaluation is shifted from traditional APER to:",
+        "options": { "A": "Peer Review System", "B": "Service Performance Evaluation Report (SPER)", "C": "Confidential Grading", "D": "Open Market Assessment" },
+        "answer": "B",
+        "topic": "Performance Management",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 270,
+        "text": "An officer's performance must be evaluated at least:",
+        "options": { "A": "Once every quarter", "B": "Twice a year", "C": "Once a year", "D": "Once every three years" },
+        "answer": "C",
+        "topic": "Performance Management",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 271,
+        "text": "When an officer's performance is rated as 'Unsatisfactory', the immediate action is:",
+        "options": { "A": "Immediate dismissal", "B": "Issuance of a warning and a period for improvement", "C": "Automatic demotion", "D": "Withholding of the next month's salary" },
+        "answer": "B",
+        "topic": "Performance Management",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 272,
+        "text": "Which of the following is an essential component of a 'Handing Over Note'?",
+        "options": { "A": "Statement of outstanding assignments and liabilities", "B": "The officer's personal bank details", "C": "A list of office social clubs", "D": "Home address of all subordinates" },
+        "answer": "A",
+        "topic": "Records Management",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 273,
+        "text": "Confidential files of public servants are primarily maintained by the:",
+        "options": { "A": "Ministry of Justice", "B": "Department of Human Resources (Registry)", "C": "Accounts Department", "D": "State Security Services" },
+        "answer": "B",
+        "topic": "Records Management",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 274,
+        "text": "An officer is entitled to see their open file but not their:",
+        "options": { "A": "Appointment letter", "B": "Confidential file containing disciplinary recommendations", "C": "Leave application", "D": "Promotion notification" },
+        "answer": "B",
+        "topic": "Records Management",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 275,
+        "text": "The 'Certificate of Service' is issued to an officer:",
+        "options": { "A": "Upon promotion to a higher grade", "B": "Upon leaving the service (retirement, resignation, etc.)", "C": "At the end of every year", "D": "Only if they win an award" },
+        "answer": "B",
+        "topic": "Records Management",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 276,
+        "text": "Public records that are categorized as 'Restricted' or 'Secret' must be handled according to the:",
+        "options": { "A": "Freedom of Information Act only", "B": "Official Secrets Act", "C": "Labor Act", "D": "Public Procurement Act" },
+        "answer": "B",
+        "topic": "Ethics & Secrecy",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 277,
+        "text": "An officer reaching the mandatory age of retirement must notify the office at least:",
+        "options": { "A": "1 month before", "B": "3 months before", "C": "6 months before", "D": "12 months before" },
+        "answer": "C",
+        "topic": "Retirement",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 278,
+        "text": "The compulsory retirement age for most career civil servants in Nigeria is:",
+        "options": { "A": "60 years of age or 35 years of service, whichever is earlier", "B": "65 years of age only", "C": "70 years of age only", "D": "60 years of age or 30 years of service" },
+        "answer": "A",
+        "topic": "Retirement",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 279,
+        "text": "An officer who retires after 10 years of service is entitled to:",
+        "options": { "A": "Full pension and gratuity", "B": "Gratuity only", "C": "Pension only", "D": "Neither pension nor gratuity" },
+        "answer": "B",
+        "topic": "Retirement Benefits",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 280,
+        "text": "Under the Contributory Pension Scheme, the total minimum contribution rate (Employer + Employee) is:",
+        "options": { "A": "10%", "B": "15%", "C": "18%", "D": "20%" },
+        "answer": "C",
+        "topic": "Pension",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 281,
+        "text": "Promotion to the next grade level is usually based on 'Merit,' which is measured by:",
+        "options": { "A": "Seniority and age", "B": "Performance evaluation scores and promotion exams", "C": "Political recommendation", "D": "Availability of funds only" },
+        "answer": "B",
+        "topic": "Promotion",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 282,
+        "text": "An officer on GL 07 to 14 must spend a minimum of how many years on a grade before promotion?",
+        "options": { "A": "2 years", "B": "3 years", "C": "4 years", "D": "5 years" },
+        "answer": "B",
+        "topic": "Promotion",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 283,
+        "text": "Officers on GL 15 to 17 must spend a minimum of how many years on a grade before promotion?",
+        "options": { "A": "3 years", "B": "4 years", "C": "5 years", "D": "6 years" },
+        "answer": "C",
+        "topic": "Promotion",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 284,
+        "text": "Which of the following constitutes 'Serious Misconduct'?",
+        "options": { "A": "Lateness to work", "B": "Falsification of records", "C": "Poor dressing", "D": "Occasional negligence" },
+        "answer": "B",
+        "topic": "Discipline",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 285,
+        "text": "A public servant is prohibited from engaging in which of the following?",
+        "options": { "A": "Farming", "B": "Running a private business during office hours", "C": "Membership of a professional body", "D": "Advancing their education" },
+        "answer": "B",
+        "topic": "Conduct",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 286,
+        "text": "The 'Rule of Law' in the public service means:",
+        "options": { "A": "The Director's word is final", "B": "All administrative actions must be based on established rules and laws", "C": "Only lawyers can be Permanent Secretaries", "D": "Rules apply only to junior staff" },
+        "answer": "B",
+        "topic": "Legal Framework",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 287,
+        "text": "If an officer is found guilty of 'Gross Misconduct,' the ultimate penalty is:",
+        "options": { "A": "Suspension", "B": "Dismissal", "C": "Reprimand", "D": "Loss of increment" },
+        "answer": "B",
+        "topic": "Discipline",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 288,
+        "text": "What is the primary role of the Federal Civil Service Commission?",
+        "options": { "A": "To pay salaries", "B": "To recruit, promote, and discipline senior civil servants", "C": "To build office infrastructure", "D": "To manage the national budget" },
+        "answer": "B",
+        "topic": "Institutions",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 289,
+        "text": "Which document contains the code of ethics for public officers?",
+        "options": { "A": "The Constitution of the FRN (5th Schedule)", "B": "The Labor Act", "C": "The Penal Code", "D": "The Appropriation Act" },
+        "answer": "A",
+        "topic": "Ethics",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 290,
+        "text": "An officer who is absent from duty without leave for a long period is treated as having:",
+        "options": { "A": "Gone on holiday", "B": "Vacated his/her post", "C": "Resigned with notice", "D": "Applied for sick leave" },
+        "answer": "B",
+        "topic": "Absence",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 291,
+        "text": "Petitions must be submitted through the proper channel, which usually begins with the:",
+        "options": { "A": "President", "B": "Head of Department/Office", "C": "External Lawyer", "D": "Police" },
+        "answer": "B",
+        "topic": "Petitions",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 292,
+        "text": "The term 'Substantive Rank' refers to:",
+        "options": { "A": "An acting position", "B": "The permanent grade an officer has been officially promoted to", "C": "A temporary assignment", "D": "A political appointment" },
+        "answer": "B",
+        "topic": "Definitions",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 293,
+        "text": "Regarding social media usage, public servants are generally cautioned against:",
+        "options": { "A": "Having personal accounts", "B": "Posting classified government information or political partisan content", "C": "Using the internet for research", "D": "Communicating with family" },
+        "answer": "B",
+        "topic": "Conduct",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 294,
+        "text": "Who is the administrative head of a Ministry?",
+        "options": { "A": "The Minister", "B": "The Permanent Secretary", "C": "The Director", "D": "The Chief Accountant" },
+        "answer": "B",
+        "topic": "Hierarchy",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 295,
+        "text": "Who is the political head of a Ministry?",
+        "options": { "A": "The Minister", "B": "The Permanent Secretary", "C": "The Director", "D": "The Head of Service" },
+        "answer": "A",
+        "topic": "Hierarchy",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 296,
+        "text": "A 'Query' is issued to an officer primarily to:",
+        "options": { "A": "Dismiss them immediately", "B": "Afford them a fair hearing by explaining an alleged misconduct", "C": "Publicly embarrass them", "D": "Request for a loan" },
+        "answer": "B",
+        "topic": "Discipline",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 297,
+        "text": "Which of these is NOT a statutory deduction from a civil servant's salary?",
+        "options": { "A": "Personal Income Tax (PAYE)", "B": "National Housing Fund (NHF)", "C": "Staff Social Club dues", "D": "Contributory Pension" },
+        "answer": "C",
+        "topic": "Finance",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 298,
+        "text": "The 'Federal Character Principle' is designed to ensure:",
+        "options": { "A": "Uniform dressing", "B": "Fair representation of all states/ethnic groups in the public service", "C": "Everyone speaks the same language", "D": "Payment of same salary to all staff" },
+        "answer": "B",
+        "topic": "General Principles",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 299,
+        "text": "Upon retirement, a public servant must surrender all government property, including:",
+        "options": { "A": "Official ID card", "B": "Official vehicles (unless bought via policy)", "C": "Classified files/keys", "D": "All of the above" },
+        "answer": "D",
+        "topic": "Retirement Protocols",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 300,
+        "text": "The ultimate goal of the Public Service Rules is to ensure:",
+        "options": { "A": "Total secrecy", "B": "A disciplined, efficient, and professional civil service", "C": "High taxes", "D": "Political dominance" },
+        "answer": "B",
+        "topic": "General Provisions",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 301,
+        "text": "A petition regarding the immediate work environment or office safety should be addressed to:",
+        "options": { "A": "Facilities manager", "B": "Occupational health unit", "C": "Head of Department", "D": "Safety committee" },
+        "answer": "C",
+        "topic": "Petitions",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 302,
+        "text": "The formal procedure for an appeal hearing in the public service specifically allows for:",
+        "options": { "A": "Cross-examination of witnesses", "B": "Submission of new unrelated allegations", "C": "Media attendance", "D": "Videotaping by the appellant" },
+        "answer": "A",
+        "topic": "Appeals",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 303,
+        "text": "How should anonymous whistleblower petitions be handled according to modern PSR standards?",
+        "options": { "A": "Investigated fully if they contain verifiable facts", "B": "Rejected immediately", "C": "Referred to security without review", "D": "Posted publicly for transparency" },
+        "answer": "A",
+        "topic": "Whistleblowing",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 304,
+        "text": "If an officer receives no response to a formal petition within 60 days, the next proper step is to:",
+        "options": { "A": "Resubmit the petition", "B": "Appeal to a higher authority", "C": "Consider the request approved", "D": "File a lawsuit immediately" },
+        "answer": "B",
+        "topic": "Petitions",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 305,
+        "text": "What is the required quorum for a departmental Appeal Committee meeting?",
+        "options": { "A": "Chairman plus one member", "B": "Two-thirds of members", "C": "All members must be present", "D": "Simple majority" },
+        "answer": "D",
+        "topic": "Appeals",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 306,
+        "text": "A petition regarding the non-payment of retirement benefits must include which of the following?",
+        "options": { "A": "Bank statements", "B": "Official service records", "C": "Original approval letters", "D": "All of the above" },
+        "answer": "D",
+        "topic": "Retirement",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 307,
+        "text": "Submitting a false or malicious petition against a colleague is a misconduct that may result in:",
+        "options": { "A": "A formal warning", "B": "Suspension", "C": "Dismissal", "D": "All of the above (depending on severity)" },
+        "answer": "D",
+        "topic": "Discipline",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 308,
+        "text": "An officer who develops a cost-saving innovation saving the government millions annually is eligible for:",
+        "options": { "A": "Accelerated promotion", "B": "Special salary increment", "C": "National honor nomination", "D": "All of the above" },
+        "answer": "D",
+        "topic": "Rewards",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 309,
+        "text": "Merit award nominations for outstanding performance must be submitted within:",
+        "options": { "A": "3 months of the achievement", "B": "6 months of the achievement", "C": "The same financial year", "D": "No specified time limit" },
+        "answer": "B",
+        "topic": "Rewards",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 310,
+        "text": "When a team of five developed an award-winning project, how should the recognition be handled?",
+        "options": { "A": "The team leader receives the award", "B": "Equal recognition for all team members", "C": "Recognition proportional to roles", "D": "Team awards are not permitted" },
+        "answer": "B",
+        "topic": "Rewards",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 311,
+        "text": "If an officer receives a National Honor, the additional PSR-prescribed reward may include:",
+        "options": { "A": "Automatic promotion", "B": "A special salary increment", "C": "Extra annual leave", "D": "No additional administrative reward" },
+        "answer": "B",
+        "topic": "Rewards",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 312,
+        "text": "Eligibility for a special increment based on outstanding merit generally requires a minimum service of:",
+        "options": { "A": "2 years", "B": "3 years", "C": "5 years", "D": "8 years" },
+        "answer": "C",
+        "topic": "Rewards",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 313,
+        "text": "Accelerated promotion based on outstanding performance allows the government to bypass:",
+        "options": { "A": "Minimum time-in-grade requirements", "B": "Examination requirements", "C": "Departmental vacancy limits", "D": "All of the above" },
+        "answer": "A",
+        "topic": "Promotion",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 314,
+        "text": "If an officer nominated for an award faces new disciplinary proceedings, the selection committee should:",
+        "options": { "A": "Proceed with the nomination", "B": "Suspend consideration of the nomination", "C": "Cancel the nomination immediately", "D": "Reduce the level of the award" },
+        "answer": "B",
+        "topic": "Rewards",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 315,
+        "text": "The publication of an officer's outstanding achievements in official media requires:",
+        "options": { "A": "The officer's prior consent", "B": "Ministerial approval", "C": "Censorship clearance", "D": "No special requirement" },
+        "answer": "A",
+        "topic": "Documentation",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 316,
+        "text": "A special increment awarded for merit is capped at the value of:",
+        "options": { "A": "5% of basic salary", "B": "10% of basic salary", "C": "One additional step on the grade level", "D": "Two steps above the current level" },
+        "answer": "C",
+        "topic": "Salary",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 317,
+        "text": "An award selection committee in a ministry must include which of the following?",
+        "options": { "A": "External stakeholders", "B": "Representative from the awardee's department", "C": "Civil society representative", "D": "Media representative" },
+        "answer": "B",
+        "topic": "Administration",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 318,
+        "text": "Under PSR, if an officer receives a formal Presidential Commendation, the prescribed reward is:",
+        "options": { "A": "Automatic promotion", "B": "A cash reward equivalent to one month's salary", "C": "An extra increment step", "D": "There is no fixed prescribed reward in PSR" },
+        "answer": "D",
+        "topic": "Rewards",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 319,
+        "text": "The maximum frequency for an officer to receive a special increment for merit is:",
+        "options": { "A": "Once per career", "B": "Every 3 years", "C": "Every 5 years", "D": "There is no limit" },
+        "answer": "C",
+        "topic": "Rewards",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 320,
+        "text": "A nomination for a merit-based award for outstanding work requires endorsement by:",
+        "options": { "A": "The immediate supervisor", "B": "Officials two levels above the nominee", "C": "A departmental committee", "D": "The Minister" },
+        "answer": "B",
+        "topic": "Procedure",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 321,
+        "text": "If an officer declines an award nomination, the administration should:",
+        "options": { "A": "Insist on the acceptance", "B": "Respect the officer's wish", "C": "Award it posthumously", "D": "Grant the cash equivalent instead" },
+        "answer": "B",
+        "topic": "Conduct",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 322,
+        "text": "The publication of outstanding achievements in the Official Gazette requires approval from the:",
+        "options": { "A": "Head of the Civil Service of the Federation", "B": "Information Minister", "C": "National Honors Committee", "D": "Award selection committee" },
+        "answer": "A",
+        "topic": "Documentation",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 323,
+        "text": "Direct cash awards for outstanding work in the Federal Service are generally:",
+        "options": { "A": "Funded from a special presidential fund", "B": "Paid from the departmental budget", "C": "Funded via a service-wide vote", "D": "Not permitted under current PSR" },
+        "answer": "D",
+        "topic": "Finance",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 324,
+        "text": "If an award is granted but fraud is later discovered in the achievement, the administration must:",
+        "options": { "A": "Revoke the award and recover any associated benefits", "B": "Issue a public apology", "C": "Take no action if one year has passed", "D": "Demote the officer by two steps" },
+        "answer": "A",
+        "topic": "Discipline",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 325,
+        "text": "An accelerated promotion granted for outstanding merit counts toward:",
+        "options": { "A": "Next promotion eligibility", "B": "Pension calculation", "C": "Both A and B", "D": "Neither A nor B" },
+        "answer": "C",
+        "topic": "Promotion",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 326,
+        "text": "A special salary increment awarded for merit is:",
+        "options": { "A": "A one-time payment", "B": "A permanent salary increase", "C": "Applied only for 3 years", "D": "Applied until the next promotion" },
+        "answer": "B",
+        "topic": "Salary",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 327,
+        "text": "Formal nominations for National Honors from the public service must be submitted through the:",
+        "options": { "A": "State Government", "B": "Special Adviser to the President", "C": "Office of the Head of the Civil Service of the Federation", "D": "Ministry of Special Duties" },
+        "answer": "C",
+        "topic": "Institutions",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 328,
+        "text": "If an officer is commended for an award but is transferred, the responsibility for the award ceremony lies with the:",
+        "options": { "A": "Originating department", "B": "Receiving department", "C": "Central awards committee", "D": "Ceremony is cancelled" },
+        "answer": "A",
+        "topic": "Administration",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 329,
+        "text": "Posthumous service awards for deceased officers require final approval by the:",
+        "options": { "A": "Next-of-kin", "B": "Governing Board", "C": "Head of the Civil Service of the Federation", "D": "The President" },
+        "answer": "C",
+        "topic": "Rewards",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 330,
+        "text": "Official recognition for an officer's outstanding community service (outside official duties) is:",
+        "options": { "A": "Eligible for PSR rewards", "B": "Separate from official PSR rewards", "C": "Requires presidential approval", "D": "Not recognized by the service" },
+        "answer": "B",
+        "topic": "Conduct",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 331,
+        "text": "Selection criteria for excellence awards must prioritize:",
+        "options": { "A": "Direct impact on service delivery efficiency", "B": "Total years of service", "C": "Rank of the officer", "D": "Departmental budget savings only" },
+        "answer": "A",
+        "topic": "Performance",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 332,
+        "text": "If an officer received a special merit increment but is later demoted, the increment status is:",
+        "options": { "A": "Retained at the new level", "B": "Recalculated based on the new grade level", "C": "Withdrawn completely", "D": "Suspended for 2 years" },
+        "answer": "B",
+        "topic": "Salary",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 333,
+        "text": "The publication of an officer's achievements in official records must exclude:",
+        "options": { "A": "Sensitive security work", "B": "Information on ongoing investigations", "C": "Both A and B", "D": "There are no exclusions" },
+        "answer": "C",
+        "topic": "Secrecy",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 334,
+        "text": "A formal nomination for a merit award must at minimum include:",
+        "options": { "A": "A detailed achievement report", "B": "Three witness statements", "C": "A financial impact assessment", "D": "An affidavit of good conduct" },
+        "answer": "A",
+        "topic": "Procedure",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 335,
+        "text": "If an officer declines a merit-based promotion, the proper administrative action is to:",
+        "options": { "A": "Forfeit future promotion considerations", "B": "Offer a cash equivalent", "C": "Respect the officer's decision without penalty", "D": "Enforce the promotion as mandatory" },
+        "answer": "C",
+        "topic": "Conduct",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 336,
+        "text": "An accelerated promotion based on outstanding performance can be granted:",
+        "options": { "A": "Only during the standard promotion cycle", "B": "At any time with proper approval", "C": "Only for officers on levels GL 01-10", "D": "A maximum of once every 5 years" },
+        "answer": "B",
+        "topic": "Promotion",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 337,
+        "text": "An appeal against an award selection committee's decision must be filed within:",
+        "options": { "A": "7 days", "B": "14 days", "C": "30 days", "D": "There is no formal appeal mechanism for awards" },
+        "answer": "C",
+        "topic": "Appeals",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 338,
+        "text": "If an officer received an excellence award but is later disciplined for an unrelated matter, the award status is:",
+        "options": { "A": "Automatically revoked", "B": "Reviewed by a committee", "C": "Generally unaffected by subsequent discipline", "D": "Suspended during the sanction period" },
+        "answer": "C",
+        "topic": "Rewards",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 339,
+        "text": "When an officer requests training abroad, the first approval requirement is a certification that:",
+        "options": { "A": "A departmental training need assessment was done", "B": "The budget is available", "C": "There is no local alternative for the training", "D": "Security clearance has been granted" },
+        "answer": "C",
+        "topic": "Training",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 340,
+        "text": "Mandatory induction training for new recruits must be completed within:",
+        "options": { "A": "1 month of resumption", "B": "3 months of resumption", "C": "6 months of resumption", "D": "The first year of service" },
+        "answer": "B",
+        "topic": "Training",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 341,
+        "text": "A training bond agreement usually requires a service commitment that is:",
+        "options": { "A": "Equal to the training duration", "B": "Twice the training duration", "C": "Minimum of 2 years", "D": "As specifically defined in the signed bond agreement" },
+        "answer": "D",
+        "topic": "Bonds",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 342,
+        "text": "If an officer completes sponsored training but resigns before the bond period expires, the action is to:",
+        "options": { "A": "Take no action", "B": "Refund a pro-rated portion of the training cost", "C": "Full refund of all training costs to the government", "D": "Blacklist the officer from future public service" },
+        "answer": "C",
+        "topic": "Discipline",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 343,
+        "text": "Eligibility for advanced leadership training generally requires a minimum grade level of:",
+        "options": { "A": "Level 10", "B": "Level 12", "C": "Level 14", "D": "Level 16" },
+        "answer": "B",
+        "topic": "Training",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 344,
+        "text": "A comprehensive training evaluation must measure which of the following?",
+        "options": { "A": "Participant satisfaction only", "B": "Knowledge acquisition", "C": "Effectiveness of workplace application", "D": "All of the above" },
+        "answer": "D",
+        "topic": "Training",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 345,
+        "text": "Full sponsorship for international training requires selection via:",
+        "options": { "A": "Ministerial approval", "B": "Presidential waiver", "C": "A service-wide competitive selection process", "D": "Departmental head recommendation only" },
+        "answer": "C",
+        "topic": "Training",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 346,
+        "text": "An officer seeking reimbursement for a self-funded professional certification must provide:",
+        "options": { "A": "A passing grade/certificate", "B": "Evidence of prior approval", "C": "Proof of departmental need", "D": "All of the above" },
+        "answer": "D",
+        "topic": "Finance",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 347,
+        "text": "Training need identification (TNI) should be based on:",
+        "options": { "A": "Individual staff requests", "B": "Performance appraisals", "C": "Strategic departmental goals", "D": "All of the above" },
+        "answer": "D",
+        "topic": "Training",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 348,
+        "text": "The maximum duration for study leave with full pay is generally:",
+        "options": { "A": "6 months", "B": "1 year", "C": "2 years", "D": "4 years" },
+        "answer": "C",
+        "topic": "Leave",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 349,
+        "text": "Specialized training for technical roles in the civil service requires a prior:",
+        "options": { "A": "Competency gap analysis", "B": "Vendor certification", "C": "International accreditation", "D": "Ministerial approval" },
+        "answer": "A",
+        "topic": "Training",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 350,
+        "text": "An officer returning from sponsored training is required to:",
+        "options": { "A": "Submit a completion certificate", "B": "Present a detailed training report", "C": "Organize a session to train colleagues (Step-down)", "D": "All of the above" },
+        "answer": "D",
+        "topic": "Post-Training",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 351,
+        "text": "The recommended training budget allocation for MDAs should ideally be:",
+        "options": { "A": "1% of personnel cost", "B": "3% of personnel cost", "C": "5% of departmental budget", "D": "There is no specified percentage in the PSR" },
+        "answer": "D",
+        "topic": "Finance",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 352,
+        "text": "A training bond agreement must be officially signed:",
+        "options": { "A": "Before the commencement of training", "B": "Immediately after training completion", "C": "During the annual performance appraisal", "D": "Upon confirmation of appointment" },
+        "answer": "A",
+        "topic": "Bonds",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 353,
+        "text": "E-learning or online certifications are officially recognized when they are:",
+        "options": { "A": "From accredited and recognized institutions", "B": "Approved by the Head of the Civil Service of the Federation", "C": "Recommended by the immediate supervisor", "D": "All of the above" },
+        "answer": "A",
+        "topic": "Training",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 354,
+        "text": "Undertaking training during official working hours requires the prior approval of the:",
+        "options": { "A": "Immediate supervisor", "B": "Departmental Head", "C": "HR Director", "D": "No special approval is needed" },
+        "answer": "A",
+        "topic": "Conduct",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 355,
+        "text": "Succession planning and talent management programs primarily target:",
+        "options": { "A": "All officers equally", "B": "High-potential employees identified via PMS", "C": "Senior management only", "D": "Technical specialists" },
+        "answer": "B",
+        "topic": "Personnel Management",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 356,
+        "text": "If an officer fails a government-sponsored training program, the consequences may include:",
+        "options": { "A": "Repayment of training costs", "B": "Disciplinary action", "C": "Mandatory retraining at own cost", "D": "All of the above" },
+        "answer": "D",
+        "topic": "Discipline",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 357,
+        "text": "Requests for cross-departmental training must be approved by:",
+        "options": { "A": "Both affected Department Heads", "B": "The Head of Service", "C": "The training coordinator", "D": "Immediate supervisors only" },
+        "answer": "A",
+        "topic": "Training",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 358,
+        "text": "Training effectiveness evaluation should be conducted within what period after completion?",
+        "options": { "A": "1 month", "B": "3 months", "C": "6 months", "D": "The next performance cycle" },
+        "answer": "B",
+        "topic": "Evaluation",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 359,
+        "text": "An officer taking study leave without pay is affected in terms of:",
+        "options": { "A": "Pension contributions", "B": "Seniority and time-in-grade", "C": "Promotion eligibility timing", "D": "All of the above" },
+        "answer": "D",
+        "topic": "Leave Status",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 360,
+        "text": "The frequency for mandatory ethics and anti-corruption training for public servants is:",
+        "options": { "A": "Annually", "B": "Biennially", "C": "Once every promotion cycle", "D": "There is no specified frequency" },
+        "answer": "A",
+        "topic": "Ethics",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 361,
+        "text": "An officer on long-term training must submit periodic progress reports:",
+        "options": { "A": "Monthly", "B": "Quarterly", "C": "Per semester", "D": "As specified in the formal training approval letter" },
+        "answer": "D",
+        "topic": "Reporting",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 362,
+        "text": "Official records of an officer's training history must be retained for the:",
+        "options": { "A": "Next 5 years", "B": "Next 10 years", "C": "Entire duration of service", "D": "Permanently" },
+        "answer": "C",
+        "topic": "Records Management",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 363,
+        "text": "A Ministry's Annual Training Plan (ATP) must be submitted for central review:",
+        "options": { "A": "Quarterly", "B": "Annually", "C": "Biennially", "D": "On an as-needed basis" },
+        "answer": "B",
+        "topic": "Planning",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 364,
+        "text": "If an officer declines essential training required for their role, the consequences may include:",
+        "options": { "A": "Withholding of promotion", "B": "Disciplinary action", "C": "Lateral transfer to a less sensitive role", "D": "All of the above" },
+        "answer": "D",
+        "topic": "Discipline",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 365,
+        "text": "External training providers for the public service must be:",
+        "options": { "A": "Exclusively government-owned", "B": "Accredited and registered institutions", "C": "Approved personally by the Minister", "D": "The lowest bidder in a tender" },
+        "answer": "B",
+        "topic": "Procurement",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 366,
+        "text": "An assessment of training impact in the public service should focus on:",
+        "options": { "A": "Direct cost savings", "B": "Measurable improvement in service delivery", "C": "The promotion rate of participants", "D": "Qualitative participant feedback only" },
+        "answer": "B",
+        "topic": "Evaluation",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 367,
+        "text": "Study leave for a PhD degree generally requires a minimum continuous service of:",
+        "options": { "A": "3 years", "B": "5 years", "C": "8 years", "D": "10 years" },
+        "answer": "B",
+        "topic": "Study Leave",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 368,
+        "text": "If an officer returns from training and the department has no relevant role, the solution is:",
+        "options": { "A": "Immediate lateral transfer to a suitable department", "B": "Creation of a new position", "C": "Consideration of the new skills in the next promotion", "D": "No special action is taken" },
+        "answer": "C",
+        "topic": "Placement",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 369,
+        "text": "A departmental training nomination committee must at minimum include a:",
+        "options": { "A": "Human Resources (HR) representative", "B": "Staff union member", "C": "External training consultant", "D": "All of the above" },
+        "answer": "A",
+        "topic": "Administration",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 370,
+        "text": "If an officer fails a mandatory promotion exam twice, the proper procedure is:",
+        "options": { "A": "Automatic demotion", "B": "Barring from all future attempts", "C": "Mandatory retraining before a final reattempt", "D": "No restriction on retaking the exam" },
+        "answer": "C",
+        "topic": "Promotion",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 371,
+        "text": "Examination leave in the public service is specifically granted for:",
+        "options": { "A": "All professional examinations", "B": "Approved qualifying or professional exams relevant to the role", "C": "Standard university degree exams", "D": "Internal departmental skills tests" },
+        "answer": "B",
+        "topic": "Leave",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 372,
+        "text": "Financial assistance for examination fees by the government requires:",
+        "options": { "A": "Prior approval of the supervisor", "B": "Verified proof of relevance to the job", "C": "The officer passing a previous attempt", "D": "All of the above" },
+        "answer": "D",
+        "topic": "Finance",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 373,
+        "text": "If an officer discovers that examination questions were leaked, they should:",
+        "options": { "A": "Inform colleagues secretly", "B": "Report the matter to the examination body immediately", "C": "Continue with the exam as planned", "D": "Quietly withdraw from the exam" },
+        "answer": "B",
+        "topic": "Ethics",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 374,
+        "text": "Special consideration during an examination (due to illness, etc.) requires a:",
+        "options": { "A": "Medical certificate proving illness during the exam period", "B": "Formal letter of recommendation from a supervisor", "C": "Statutory declaration", "D": "Payment of an administrative fee" },
+        "answer": "A",
+        "topic": "Procedure",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 375,
+        "text": "If examination malpractice is proven against a public servant, the penalty may include:",
+        "options": { "A": "Cancellation of results only", "B": "Suspension without pay", "C": "Dismissal from service", "D": "All of the above (depending on gravity)" },
+        "answer": "D",
+        "topic": "Discipline",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 376,
+        "text": "The official recognition of a foreign professional qualification in the public service requires:",
+        "options": { "A": "Notarization", "B": "Equivalence certification from the Ministry of Education", "C": "Ministerial approval", "D": "A local examination retake" },
+        "answer": "B",
+        "topic": "Qualifications",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 377,
+        "text": "The maximum duration for examination leave per calendar year is generally:",
+        "options": { "A": "5 working days", "B": "10 working days", "C": "15 working days", "D": "There is no fixed limit" },
+        "answer": "C",
+        "topic": "Leave",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 378,
+        "text": "When an officer passes a professional exam, a salary upgrade or advancement becomes effective:",
+        "options": { "A": "Immediately upon the release of results", "B": "During the next promotion cycle", "C": "Following the formal submission of the certificate to the Registry", "D": "On the 1st of January following the result" },
+        "answer": "C",
+        "topic": "Salary",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 379,
+        "text": "If an examination body notifies an officer of a result irregularity, the officer is expected to:",
+        "options": { "A": "Ignore the notice until an official query is issued", "B": "Submit a written explanation to the departmental head", "C": "Resign immediately", "D": "Contact a union representative only" },
+        "answer": "B",
+        "topic": "Conduct",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 380,
+        "text": "Financial assistance for professional examinations typically excludes:",
+        "options": { "A": "Registration fees", "B": "Travel expenses", "C": "Standard study materials", "D": "Resit fees following a failure" },
+        "answer": "D",
+        "topic": "Finance",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 381,
+        "text": "Under PSR, mandatory departmental examinations for certain cadres must be conducted:",
+        "options": { "A": "Annually", "B": "Biennially", "C": "As needed", "D": "There are no mandatory exams for technical cadres" },
+        "answer": "D",
+        "topic": "Promotion",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 382,
+        "text": "An appeal against professional examination results conducted by a government body must be submitted within:",
+        "options": { "A": "7 days", "B": "14 days", "C": "30 days", "D": "60 days" },
+        "answer": "B",
+        "topic": "Appeals",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 383,
+        "text": "Study leave specifically for a professional certification exam requires a minimum service of:",
+        "options": { "A": "1 year", "B": "2 years", "C": "3 years", "D": "5 years" },
+        "answer": "B",
+        "topic": "Study Leave",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 384,
+        "text": "If an officer is found using unauthorized materials during a promotion exam, this constitutes:",
+        "options": { "A": "Minor misconduct", "B": "Gross misconduct (Serious Misconduct)", "C": "No offense if results are not yet released", "D": "An ethical violation only" },
+        "answer": "B",
+        "topic": "Discipline",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 385,
+        "text": "The verification of an officer's examination certificates requires:",
+        "options": { "A": "Original certificates", "B": "Direct confirmation from the issuing institution", "C": "Notarized copies", "D": "HR department assessment" },
+        "answer": "B",
+        "topic": "Documentation",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 386,
+        "text": "If an officer passes an exam but their current role has changed to an unrelated field, a salary upgrade:",
+        "options": { "A": "Is applied automatically", "B": "Requires a relevance assessment by the Civil Service Commission", "C": "Is deferred until they return to a relevant role", "D": "Is not applicable" },
+        "answer": "B",
+        "topic": "Salary",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 387,
+        "text": "If an exam invigilator discovers cheating, the immediate proper action is to:",
+        "options": { "A": "Allow completion but note the incident", "B": "Confiscate materials and remove the candidate immediately", "C": "Issue a warning after the exam ends", "D": "Reduce the candidate's allotted time" },
+        "answer": "B",
+        "topic": "Procedure",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 388,
+        "text": "A professional qualification obtained PRIOR to employment is usually:",
+        "options": { "A": "Entitled to an immediate salary upgrade", "B": "Recognized upon confirmation of appointment", "C": "Requires a local equivalent", "D": "Not recognized for an upgrade" },
+        "answer": "B",
+        "topic": "Qualifications",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 389,
+        "text": "An examination leave application should be submitted to the Registry at least:",
+        "options": { "A": "1 week before", "B": "2 weeks before", "C": "1 month before", "D": "There is no specified period" },
+        "answer": "C",
+        "topic": "Leave",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 390,
+        "text": "If an officer fails a mandatory certification exam for the second time, the consequence may be:",
+        "options": { "A": "Termination of appointment", "B": "Transfer to a non-technical role", "C": "Suspension without pay", "D": "Provision of special training and a final reattempt" },
+        "answer": "D",
+        "topic": "Training",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 391,
+        "text": "Financial assistance provided for professional exams is typically:",
+        "options": { "A": "Full reimbursement", "B": "50% advance payment", "C": "A loan recoverable from salary", "D": "Subject to a specific annual limit set by the MDA" },
+        "answer": "D",
+        "topic": "Finance",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 392,
+        "text": "An examination malpractice investigation committee must primarily consist of:",
+        "options": { "A": "External exam experts", "B": "HR representatives and subject specialists", "C": "Union representatives", "D": "Legal department staff only" },
+        "answer": "B",
+        "topic": "Administration",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 393,
+        "text": "The standard validity period for successful promotion examination results is:",
+        "options": { "A": "1 year", "B": "2 years", "C": "3 years", "D": "Indefinite" },
+        "answer": "C",
+        "topic": "Promotion",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 394,
+        "text": "If an officer is unable to attend an exam due to urgent official duty, they are entitled to:",
+        "options": { "A": "An automatic pass", "B": "Special consideration during the next cycle", "C": "A refund of any personal fees paid", "D": "An alternative assessment" },
+        "answer": "C",
+        "topic": "Exams",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 395,
+        "text": "Recognition of online/distance learning certifications requires:",
+        "options": { "A": "Accreditation body approval", "B": "A practical competency assessment", "C": "Both A and B", "D": "Automatic recognition" },
+        "answer": "C",
+        "topic": "Qualifications",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 396,
+        "text": "Decisions made by a departmental Examination Committee can be appealed to the:",
+        "options": { "A": "Permanent Secretary", "B": "Civil Service Commission", "C": "Head of Service", "D": "Governing Board" },
+        "answer": "B",
+        "topic": "Appeals",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 397,
+        "text": "If an officer shares examination questions with others after the test but before results are out, this is:",
+        "options": { "A": "Permitted for study purposes", "B": "Misconduct if released before official authorization", "C": "An ethical violation only", "D": "Not restricted" },
+        "answer": "B",
+        "topic": "Discipline",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 398,
+        "text": "Standard reimbursement for study materials (books, etc.) for exams is:",
+        "options": { "A": "₦20,000 per exam", "B": "₦50,000 annually", "C": "Actual cost with receipts", "D": "Not generally provided under PSR" },
+        "answer": "D",
+        "topic": "Finance",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 399,
+        "text": "An officer with a disability requesting examination accommodation should receive:",
+        "options": { "A": "Extra time only", "B": "Reasonable adjustments (e.g., braille, accessible hall)", "C": "An oral examination", "D": "An exemption from the exam" },
+        "answer": "B",
+        "topic": "Inclusion",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 400,
+        "text": "If a fraudulent certificate is discovered years after an officer was promoted because of it, the action is:",
+        "options": { "A": "Demotion and recovery of all financial benefits gained", "B": "Suspension without pay", "C": "Mandatory retraining", "D": "Dismissal from the service" },
+        "answer": "D",
+        "topic": "Serious Misconduct",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 401,
+        "text": "An officer discovered an error in their date of birth on their personnel file. Correction requires:",
+        "options": { "A": "Statutory declaration", "B": "Birth certificate or sworn affidavit", "C": "HR department approval", "D": "All of the above" },
+        "answer": "D",
+        "topic": "Records Management",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 402,
+        "text": "Under PSR guidelines, personnel files must be updated within:",
+        "options": { "A": "24 hours of change", "B": "5 working days of change", "C": "15 calendar days of change", "D": "Monthly during verification" },
+        "answer": "B",
+        "topic": "Records Management",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 403,
+        "text": "Access to confidential personnel records is strictly restricted to:",
+        "options": { "A": "HR staff only", "B": "Authorized officers with a need-to-know", "C": "The officer concerned", "D": "Immediate supervisor" },
+        "answer": "B",
+        "topic": "Confidentiality",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 404,
+        "text": "Annual statistical returns must be submitted to the Head of Service by:",
+        "options": { "A": "January 31", "B": "March 31", "C": "June 30", "D": "December 31" },
+        "answer": "A",
+        "topic": "Reporting",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 405,
+        "text": "An officer requested access to their personnel file. The response time should be:",
+        "options": { "A": "Immediately", "B": "Within 5 working days", "C": "Within 15 working days", "D": "Not permitted under any circumstances" },
+        "answer": "B",
+        "topic": "Access Rights",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 406,
+        "text": "The minimum retention period for recruitment records is:",
+        "options": { "A": "1 year", "B": "3 years", "C": "5 years", "D": "10 years" },
+        "answer": "C",
+        "topic": "Retention",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 407,
+        "text": "A comprehensive Manpower Return must include:",
+        "options": { "A": "Current staff strength", "B": "Vacancies and projections", "C": "Retirement projections", "D": "All of the above" },
+        "answer": "D",
+        "topic": "Planning",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 408,
+        "text": "Disposal of expired public records requires formal authorization from the:",
+        "options": { "A": "Department Head", "B": "Destruction Committee", "C": "National Archives", "D": "Office of the Head of Service" },
+        "answer": "C",
+        "topic": "Disposal",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 409,
+        "text": "If an officer adds a fake qualification to their file, this constitutes:",
+        "options": { "A": "Minor misconduct", "B": "Gross misconduct (Serious Misconduct)", "C": "Administrative error", "D": "No offense if corrected later" },
+        "answer": "B",
+        "topic": "Discipline",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 410,
+        "text": "Monthly returns on personnel changes must be submitted by the:",
+        "options": { "A": "5th of the following month", "B": "10th of the following month", "C": "15th of the following month", "D": "Last working day of the month" },
+        "answer": "A",
+        "topic": "Reporting",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 411,
+        "text": "The frequency of a formal personnel record audit is:",
+        "options": { "A": "Annually", "B": "Biennially", "C": "Every promotion cycle", "D": "No specific frequency prescribed in PSR" },
+        "answer": "D",
+        "topic": "Audits",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 412,
+        "text": "Electronic records backup frequency must be:",
+        "options": { "A": "Daily", "B": "Weekly", "C": "Monthly", "D": "As per departmental ICT policy" },
+        "answer": "D",
+        "topic": "ICT",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 413,
+        "text": "Update of an officer's next-of-kin records requires:",
+        "options": { "A": "Verbal notification", "B": "Email request", "C": "Completed Form HR/7", "D": "Witnessed declaration" },
+        "answer": "C",
+        "topic": "Records Management",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 414,
+        "text": "How long must retirement records be retained by an MDA?",
+        "options": { "A": "5 years post-retirement", "B": "10 years post-retirement", "C": "Life of the pensioner", "D": "Permanently" },
+        "answer": "D",
+        "topic": "Retention",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 415,
+        "text": "Verification of certificates against issuing institutions must be conducted:",
+        "options": { "A": "At appointment only", "B": "During promotion exercises", "C": "Randomly and periodically", "D": "Only upon suspicion of fraud" },
+        "answer": "C",
+        "topic": "Verification",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 416,
+        "text": "Storage of sensitive medical records must be:",
+        "options": { "A": "Inside the main personnel file", "B": "In a separate confidential medical records system", "C": "Shared with the HR department registry", "D": "At the medical facility only" },
+        "answer": "B",
+        "topic": "Medical Records",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 417,
+        "text": "An annual return on disciplinary cases must include:",
+        "options": { "A": "Pending cases only", "B": "Completed cases only", "C": "Both pending and completed cases", "D": "Summary statistics only" },
+        "answer": "C",
+        "topic": "Reporting",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 418,
+        "text": "The responsibility of a Data Protection Officer includes:",
+        "options": { "A": "Preventing unauthorized access", "B": "Ensuring record accuracy", "C": "Managing record retention", "D": "All of the above" },
+        "answer": "D",
+        "topic": "Administration",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 419,
+        "text": "Records transfer during inter-ministerial transfers requires:",
+        "options": { "A": "Original files handover", "B": "Certified true copies", "C": "Summary report only", "D": "Electronic transfer only" },
+        "answer": "B",
+        "topic": "Transfers",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 420,
+        "text": "Formal destruction of records must be documented in a/an:",
+        "options": { "A": "Destruction Certificate", "B": "Monthly returns", "C": "Asset register", "D": "All of the above" },
+        "answer": "A",
+        "topic": "Disposal",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 421,
+        "text": "Process for an officer requesting a correction of a performance rating score:",
+        "options": { "A": "Immediate correction by HR", "B": "Appeal to the rating officer", "C": "Formal committee review", "D": "No corrections are permitted" },
+        "answer": "C",
+        "topic": "Performance",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 422,
+        "text": "The personnel file index must be updated:",
+        "options": { "A": "Annually", "B": "Quarterly", "C": "Continuously as documents are added", "D": "Only during audits" },
+        "answer": "C",
+        "topic": "Records Management",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 423,
+        "text": "Records of whistleblower reports must be kept:",
+        "options": { "A": "For the investigation period only", "B": "5 years after case closure", "C": "10 years/Permanently", "D": "Confidential and destroyed immediately after action" },
+        "answer": "C",
+        "topic": "Ethics",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 424,
+        "text": "The format for annual statistical returns is prescribed by the:",
+        "options": { "A": "Head of Department", "B": "Permanent Secretary", "C": "Civil Service Commission", "D": "Head of Civil Service of the Federation" },
+        "answer": "D",
+        "topic": "Administration",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 425,
+        "text": "Access logs for electronic personnel records must include:",
+        "options": { "A": "User ID and timestamp", "B": "Purpose of access", "C": "Records viewed", "D": "All of the above" },
+        "answer": "D",
+        "topic": "Security",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 426,
+        "text": "Disciplinary records retention in the personal file after a penalty has been served is:",
+        "options": { "A": "3 years", "B": "5 years", "C": "Duration of service", "D": "Permanently" },
+        "answer": "C",
+        "topic": "Records",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 427,
+        "text": "Manpower planning data must be submitted by MDAs:",
+        "options": { "A": "Annually", "B": "Biennially", "C": "With budget proposals", "D": "Quarterly" },
+        "answer": "C",
+        "topic": "Planning",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 428,
+        "text": "If fire destroys physical personnel records, the first action is to:",
+        "options": { "A": "Reconstruct from backups/digital records", "B": "Notify the Civil Service Commission", "C": "Place a newspaper announcement", "D": "Suspend all HR activities" },
+        "answer": "A",
+        "topic": "Security",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 429,
+        "text": "If an officer resigns, the personnel file retention period is:",
+        "options": { "A": "5 years", "B": "10 years", "C": "15 years", "D": "Permanently" },
+        "answer": "D",
+        "topic": "Retention",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 430,
+        "text": "Verification of employment requests from banks require:",
+        "options": { "A": "Officer's written consent", "B": "Supervisor's approval", "C": "HR discretion", "D": "Standard procedure without consent" },
+        "answer": "A",
+        "topic": "Confidentiality",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 431,
+        "text": "An electronic records system must have an audit trail retention of:",
+        "options": { "A": "6 months", "B": "1 year", "C": "5 years", "D": "7 years" },
+        "answer": "D",
+        "topic": "Security",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 432,
+        "text": "An officer was offered a gift worth ₦50,000 by a government contractor. The proper action is:",
+        "options": { "A": "Accept if not related to official duties", "B": "Decline immediately", "C": "Accept but report to supervisor", "D": "Donate to charity" },
+        "answer": "B",
+        "topic": "Ethics",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 433,
+        "text": "A conflict of interest arises when an officer's relative:",
+        "options": { "A": "Works in the same ministry", "B": "Bids for a government contract within the officer's purview", "C": "Visits the office during lunch", "D": "Attends an official ceremony" },
+        "answer": "B",
+        "topic": "Ethics",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 434,
+        "text": "Officer discovered a confidential document left on a copier. They should:",
+        "options": { "A": "Ignore as not their responsibility", "B": "Return to originating department", "C": "Secure and report to security/HR", "D": "Make copies for reference" },
+        "answer": "C",
+        "topic": "Conduct",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 435,
+        "text": "Which political activities are permitted for public servants?",
+        "options": { "A": "Attending party rallies", "B": "Holding a party position", "C": "Voting in elections", "D": "Campaigning for candidates" },
+        "answer": "C",
+        "topic": "Politics",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 436,
+        "text": "Asset declaration by public officers must be submitted:",
+        "options": { "A": "At appointment and promotion", "B": "Every two years", "C": "Every four years", "D": "At appointment and annually" },
+        "answer": "D",
+        "topic": "Ethics",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 437,
+        "text": "If an officer's private business supplies similar services to their ministry, they MUST:",
+        "options": { "A": "Disclose and abstain from relevant decisions", "B": "Resign from the business", "C": "Transfer business to a relative", "D": "No action required if it is private" },
+        "answer": "A",
+        "topic": "Ethics",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 438,
+        "text": "Use of an official vehicle for personal shopping or errands constitutes:",
+        "options": { "A": "Minor misconduct", "B": "Gross misconduct (Serious Misconduct)", "C": "Permitted with fuel payment", "D": "Ethical violation only" },
+        "answer": "B",
+        "topic": "Conduct",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 439,
+        "text": "Whistleblower protection guarantees which of the following?",
+        "options": { "A": "Complete anonymity", "B": "Immunity from disciplinary action", "C": "Confidentiality and non-victimization", "D": "Financial reward" },
+        "answer": "C",
+        "topic": "Ethics",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 440,
+        "text": "An officer received confidential bid information prematurely. Proper action is:",
+        "options": { "A": "Use for personal investment", "B": "Share with colleagues", "C": "Report to supervisor immediately", "D": "Keep for future reference" },
+        "answer": "C",
+        "topic": "Conduct",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 441,
+        "text": "Engaging in outside employment generally requires:",
+        "options": { "A": "Notification to supervisor", "B": "Ministerial approval", "C": "Complete prohibition", "D": "Only if done on weekends" },
+        "answer": "B",
+        "topic": "Conduct",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 442,
+        "text": "Social media posting about a specific ministry policy by an officer:",
+        "options": { "A": "Permitted with personal opinions", "B": "Allowed if factual", "C": "Requires press/information unit approval", "D": "Prohibited entirely" },
+        "answer": "C",
+        "topic": "ICT Conduct",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 443,
+        "text": "The sexual harassment policy requires:",
+        "options": { "A": "Verbal complaint only", "B": "Written complaint with evidence", "C": "Committee investigation of all allegations", "D": "Mediation between parties" },
+        "answer": "C",
+        "topic": "Conduct",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 444,
+        "text": "Officer witnessed a colleague receiving a bribe. They should:",
+        "options": { "A": "Confront colleague privately", "B": "Report to anti-corruption agency", "C": "Inform supervisor immediately", "D": "Ignore to maintain harmony" },
+        "answer": "C",
+        "topic": "Ethics",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 445,
+        "text": "A declaration of assets must include the assets of the:",
+        "options": { "A": "Personal property only", "B": "Spouse and children", "C": "Only liquid assets", "D": "Assets above ₦5m value" },
+        "answer": "B",
+        "topic": "Ethics",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 446,
+        "text": "Post-retirement employment with a ministry contractor requires a:",
+        "options": { "A": "Notification to ministry", "B": "Two-year cooling-off period", "C": "Permanent Secretary approval", "D": "No restrictions apply" },
+        "answer": "B",
+        "topic": "Retirement",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 447,
+        "text": "Use of an official letterhead for private or personal business constitutes:",
+        "options": { "A": "Minor misconduct", "B": "Gross misconduct (Serious Misconduct)", "C": "Permitted with permission", "D": "Ethical violation only" },
+        "answer": "B",
+        "topic": "Conduct",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 448,
+        "text": "Nepotism in recruitment is defined as:",
+        "options": { "A": "Hiring from the same state", "B": "Favoring relatives or friends", "C": "Preferring alma mater graduates", "D": "All of the above" },
+        "answer": "B",
+        "topic": "Ethics",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 449,
+        "text": "The Integrity Pledge for public servants must be reaffirmed:",
+        "options": { "A": "Monthly", "B": "Quarterly", "C": "Annually", "D": "Only at promotion" },
+        "answer": "C",
+        "topic": "Ethics",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 450,
+        "text": "An officer is invited to a tender opening for their own private company. They must:",
+        "options": { "A": "Attend as ministry representative", "B": "Decline participation", "C": "Send junior staff instead", "D": "Declare interest and abstain" },
+        "answer": "D",
+        "topic": "Ethics",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 451,
+        "text": "A public servant may serve on the board of a:",
+        "options": { "A": "Private company with ministry contracts", "B": "Charitable organization (with approval)", "C": "Political action committee", "D": "Religious organization" },
+        "answer": "B",
+        "topic": "Conduct",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 452,
+        "text": "Failure to declare assets as required by law may result in:",
+        "options": { "A": "Salary deduction", "B": "Suspension without pay", "C": "Dismissal", "D": "Mandatory ethics training" },
+        "answer": "C",
+        "topic": "Ethics",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 453,
+        "text": "Officer found 'moonlighting' (private business) during official work hours. Sanction may include:",
+        "options": { "A": "Warning letter", "B": "Suspension without pay", "C": "Demotion", "D": "All of the above" },
+        "answer": "D",
+        "topic": "Discipline",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 454,
+        "text": "Which gifts are permissible for an officer to receive without formal declaration?",
+        "options": { "A": "Token souvenirs under ₦10,000", "B": "Festival hampers", "C": "Travel opportunities", "D": "No gifts are permitted" },
+        "answer": "A",
+        "topic": "Ethics",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 455,
+        "text": "An officer disappeared while on official assignment. After 30 days, the proper action is:",
+        "options": { "A": "Declare missing and suspend salary", "B": "Continue salary to family", "C": "Initiate retirement process", "D": "Presume death and process benefits" },
+        "answer": "A",
+        "topic": "Missing Officers",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 456,
+        "text": "If an officer is medically certified as permanently insane, the next administrative step is:",
+        "options": { "A": "Immediate dismissal", "B": "Suspension on half-pay", "C": "Compulsory retirement on medical grounds", "D": "Leave without pay" },
+        "answer": "C",
+        "topic": "Medical",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 457,
+        "text": "Officer convicted of a felony but is appealing. Their status in the service is:",
+        "options": { "A": "Suspended without pay", "B": "Dismissal effective from date of conviction", "C": "Continue duties until appeal is decided", "D": "Compulsory leave with pay" },
+        "answer": "B",
+        "topic": "Discipline",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 458,
+        "text": "If an officer is taken hostage during official duty, salary payment continues for:",
+        "options": { "A": "30 days only", "B": "90 days", "C": "The entire period of captivity", "D": "Until officially declared missing" },
+        "answer": "C",
+        "topic": "Emergency",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 459,
+        "text": "A deceased officer's benefits must be processed within what timeframe after full document submission?",
+        "options": { "A": "30 days", "B": "60 days", "C": "90 days", "D": "120 days" },
+        "answer": "C",
+        "topic": "Retirement Benefits",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 460,
+        "text": "The power to make supplementary regulations to the PSR rests with the:",
+        "options": { "A": "Head of Service", "B": "Civil Service Commission", "C": "National Assembly", "D": "Relevant Minister" },
+        "answer": "B",
+        "topic": "Administration",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 461,
+        "text": "Any formal delegation of authority in the service must be:",
+        "options": { "A": "Oral for efficiency", "B": "In writing", "C": "Published in the official gazette", "D": "Approved by the Minister" },
+        "answer": "B",
+        "topic": "Administration",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 462,
+        "text": "An amendment to the Public Service Rules becomes effective after:",
+        "options": { "A": "Head of Service approval", "B": "Federal Executive Council approval", "C": "Publication in the Official Gazette", "D": "A circular to all MDAs" },
+        "answer": "C",
+        "topic": "Administration",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 463,
+        "text": "In the PSR context, the term 'Approved Hospital' refers specifically to a:",
+        "options": { "A": "Any registered hospital", "B": "Government teaching hospital only", "C": "Hospital recognized by MDAs", "D": "Facility approved by the Head of the Civil Service" },
+        "answer": "D",
+        "topic": "Definitions",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 464,
+        "text": "The term 'Substantive Appointment' in PSR refers to a:",
+        "options": { "A": "Acting position", "B": "Temporary appointment", "C": "Confirmed permanent position", "D": "Contract-based role" },
+        "answer": "C",
+        "topic": "Definitions",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 465,
+        "text": "'Exigency of Service' is interpreted as:",
+        "options": { "A": "Budget constraints", "B": "Critical operational needs that override individual requests", "C": "Staff shortage", "D": "Ministerial directive" },
+        "answer": "B",
+        "topic": "Definitions",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 466,
+        "text": "The phrase 'Shall be deemed to' in the rules indicates a/an:",
+        "options": { "A": "Optional consideration", "B": "Conditional application", "C": "Treatment as if a certain fact exists", "D": "Subject to periodic review" },
+        "answer": "C",
+        "topic": "Interpretation",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 467,
+        "text": "The definition of 'Misconduct' under PSR generally excludes:",
+        "options": { "A": "Unauthorized absence", "B": "Poor performance (treated under efficiency)", "C": "Corruption", "D": "Engaging in private business during official leave" },
+        "answer": "D",
+        "topic": "Interpretation",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 468,
+        "text": "The interpretation of 'Working Days' in PSR excludes:",
+        "options": { "A": "Public holidays", "B": "Weekends", "C": "Both A and B", "D": "Neither A nor B" },
+        "answer": "C",
+        "topic": "Definitions",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 469,
+        "text": "An officer found alive after being presumed dead for 2 years. Their salary arrears are:",
+        "options": { "A": "Paid in full immediately", "B": "Paid minus any death benefits already disbursed to next-of-kin", "C": "Not paid for the period of absence", "D": "Paid at a flat 50% rate" },
+        "answer": "B",
+        "topic": "Emergency Protocols",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 470,
+        "text": "'Transitional Provisions' in the PSR are intended to ensure:",
+        "options": { "A": "Immediate application of new rules to all staff", "B": "Phased implementation for new recruits only", "C": "The protection of accrued rights during rule changes", "D": "All of the above" },
+        "answer": "D",
+        "topic": "General Principles",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 471,
+        "text": "Repealed or old rules may remain applicable specifically for:",
+        "options": { "A": "Pending disciplinary cases initiated under them", "B": "Ongoing recruitments", "C": "Actions begun before the new rules were gazetted", "D": "All of the above" },
+        "answer": "D",
+        "topic": "Legal Framework",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 472,
+        "text": "An officer declared insane but later certified medically fit is entitled to:",
+        "options": { "A": "Reinstatement to their former or equivalent position", "B": "A fresh appointment process", "C": "Pension benefits only", "D": "Financial compensation for lost time" },
+        "answer": "A",
+        "topic": "Medical Reinstatement",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 473,
+        "text": "An officer convicted of a 'Misdemeanor' (minor crime) may face:",
+        "options": { "A": "Dismissal", "B": "Demotion", "C": "Suspension", "D": "All of the above (depending on the nature of the crime)" },
+        "answer": "D",
+        "topic": "Discipline",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 474,
+        "text": "While an officer is in captivity as a hostage, their family receives:",
+        "options": { "A": "Full salary and all applicable allowances", "B": "Basic salary only", "C": "A special hardship allowance only", "D": "No payments until release" },
+        "answer": "A",
+        "topic": "Emergency",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 475,
+        "text": "In the event of a dispute over a deceased officer's benefits, the final arbiter is the:",
+        "options": { "A": "High Court of the State", "B": "Federal Civil Service Commission", "C": "Office of the Head of Service", "D": "The Estate Executor" },
+        "answer": "B",
+        "topic": "Benefits Dispute",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 476,
+        "text": "Emergency rule-making power in the civil service requires eventual:",
+        "options": { "A": "Presidential approval", "B": "Retroactive application", "C": "Immediate Gazette publication", "D": "Parliamentary ratification (if affecting statutory rights)" },
+        "answer": "D",
+        "topic": "Administration",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 477,
+        "text": "The sub-delegation of authority (e.g., a Director delegating to a Deputy) is:",
+        "options": { "A": "Permitted without restriction", "B": "Prohibited entirely", "C": "Allowed only if done in writing and permitted by the original delegator", "D": "For senior officers (GL 15+) only" },
+        "answer": "C",
+        "topic": "Delegation",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 478,
+        "text": "An officer missing for a continuous period of 2 years without trace is officially presumed:",
+        "options": { "A": "Retired", "B": "Dismissed", "C": "Dead", "D": "On indefinite suspension" },
+        "answer": "C",
+        "topic": "Missing Persons",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 479,
+        "text": "Certification of insanity for administrative purposes requires a medical board from a/an:",
+        "options": { "A": "Two general government hospitals", "B": "Teaching hospital", "C": "Recognized Psychiatric Hospital", "D": "Any registered private clinic" },
+        "answer": "C",
+        "topic": "Medical",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 480,
+        "text": "An officer convicted of financial misconduct/fraud must:",
+        "options": { "A": "Forfeit all pension rights", "B": "Repay stolen funds only", "C": "Serve the prison sentence only", "D": "Face all applicable criminal and administrative penalties" },
+        "answer": "D",
+        "topic": "Discipline",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 481,
+        "text": "A hostage officer's medical costs upon release are covered for:",
+        "options": { "A": "Injuries specifically sustained during captivity", "B": "Any condition until they resume work", "C": "Life", "D": "Not covered by the government" },
+        "answer": "A",
+        "topic": "Medical Benefits",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 482,
+        "text": "A deceased officer's outstanding salary and terminal benefits are paid to the:",
+        "options": { "A": "Estate Executor", "B": "Registered Next-of-Kin", "C": "Beneficiaries listed in the will", "D": "All of the above (Legal next-of-kin via probate)" },
+        "answer": "D",
+        "topic": "Benefits",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 483,
+        "text": "Regulations regarding uniforms and official dress codes in specific MDAs require approval by the:",
+        "options": { "A": "Head of Department", "B": "Permanent Secretary", "C": "Civil Service Commission", "D": "Minister" },
+        "answer": "C",
+        "topic": "Conduct",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 484,
+        "text": "The maximum duration for a formal delegation of duty to a junior officer is generally:",
+        "options": { "A": "30 days", "B": "90 days", "C": "6 months", "D": "1 year" },
+        "answer": "C",
+        "topic": "Administration",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 485,
+        "text": "If an officer is declared insane but has dependents, they are eligible for:",
+        "options": { "A": "Full pension and benefits as if they had retired", "B": "Gratuity only", "C": "A special needs allowance", "D": "No benefits until full recovery" },
+        "answer": "A",
+        "topic": "Benefits",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 486,
+        "text": "An officer convicted of a crime but given a suspended sentence is:",
+        "options": { "A": "Allowed to continue duties", "B": "Suspended without pay", "C": "Dismissed from the service", "D": "Demoted to a lower grade" },
+        "answer": "C",
+        "topic": "Discipline",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 487,
+        "text": "If an officer is taken hostage, their eligibility for promotion while in absentia is:",
+        "options": { "A": "Automatic", "B": "Considered in absentia based on previous records", "C": "Deferred until release", "D": "Not applicable" },
+        "answer": "B",
+        "topic": "Promotion",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 488,
+        "text": "Emergency amendments to PSR for national security reasons require:",
+        "options": { "A": "Three-quarters majority approval", "B": "Presidential assent", "C": "Immediate implementation through a Circular", "D": "All of the above" },
+        "answer": "D",
+        "topic": "Administration",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 489,
+        "text": "In the Federal Public Service, 'Seniority' is primarily determined by:",
+        "options": { "A": "Age of the officer", "B": "Date of substantive appointment/promotion to the current grade", "C": "Years spent in school", "D": "The alphabetic order of names" },
+        "answer": "B",
+        "topic": "Definitions",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 490,
+        "text": "The term 'Officer' in the PSR generally excludes:",
+        "options": { "A": "Permanent Secretaries", "B": "Casual or daily-paid laborers", "C": "Administrative staff", "D": "Technical staff" },
+        "answer": "B",
+        "topic": "Definitions",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 491,
+        "text": "A 'Personal File' folio must be arranged in:",
+        "options": { "A": "Alphabetical order", "B": "Chronological order (earliest at the bottom)", "C": "Order of importance", "D": "Random order" },
+        "answer": "B",
+        "topic": "Records Management",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 492,
+        "text": "The authority to extend an officer's service beyond 35 years or 60 years of age is:",
+        "options": { "A": "The Minister", "B": "The Head of Service", "C": "The President (in very exceptional cases)", "D": "Strictly prohibited for career officers" },
+        "answer": "D",
+        "topic": "Retirement",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 493,
+        "text": "The phrase 'Effective Date' in a promotion letter refers to:",
+        "options": { "A": "The date the letter was typed", "B": "The date the officer starts receiving the new salary", "C": "The date the officer's seniority in the new grade begins", "D": "The date of the examination" },
+        "answer": "C",
+        "topic": "Promotion",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 494,
+        "text": "An officer on 'Interdiction' receives:",
+        "options": { "A": "Full salary", "B": "No salary", "C": "Not more than half of their monthly salary", "D": "Basic salary only" },
+        "answer": "C",
+        "topic": "Discipline",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 495,
+        "text": "When a public servant is 'Suspended', their salary is:",
+        "options": { "A": "Paid in full", "B": "Stopped entirely pending investigation", "C": "Paid at 50% rate", "D": "Paid as a loan" },
+        "answer": "B",
+        "topic": "Discipline",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 496,
+        "text": "A 'Letter of Advice' is considered:",
+        "options": { "A": "A formal disciplinary action", "B": "A non-disciplinary corrective measure", "C": "A ground for dismissal", "D": "The same as a Query" },
+        "answer": "B",
+        "topic": "Discipline",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 497,
+        "text": "Can a retired officer be re-employed on a permanent and pensionable basis?",
+        "options": { "A": "Yes, if they are under 50", "B": "No, only on a contract basis", "C": "Only if recommended by a Minister", "D": "Yes, but they lose their previous pension" },
+        "answer": "B",
+        "topic": "Retirement",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 498,
+        "text": "In the calculation of leave, public holidays and weekends occurring during the leave period are:",
+        "options": { "A": "Included as part of the leave days", "B": "Excluded (not counted as leave days)", "C": "Counted only if the leave is over 10 days", "D": "Depends on the grade level" },
+        "answer": "B",
+        "topic": "Leave",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 499,
+        "text": "Which body is responsible for the 'Staff Records and Statistics' of the entire Federal Service?",
+        "options": { "A": "National Bureau of Statistics", "B": "Office of the Head of the Civil Service of the Federation (OHCSF)", "C": "Federal Character Commission", "D": "Federal Ministry of Finance" },
+        "answer": "B",
+        "topic": "Records Management",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 500,
+        "text": "The final authority for the interpretation of any rule in the PSR is the:",
+        "options": { "A": "Supreme Court", "B": "Head of the Civil Service of the Federation", "C": "Federal Civil Service Commission", "D": "National Assembly" },
+        "answer": "C",
+        "topic": "Interpretations",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 501,
+        "text": "In the context of benefits and administration, the 'Next-of-kin' priority order generally starts with:",
+        "options": { "A": "Parents", "B": "Spouse", "C": "Children", "D": "Siblings" },
+        "answer": "B",
+        "topic": "Definitions",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 502,
+        "text": "The term 'Pay' as used in specific administrative calculations within the PSR typically refers to:",
+        "options": { "A": "Basic salary only", "B": "Salary and allowances", "C": "All monetary benefits", "D": "Consolidated salary" },
+        "answer": "D",
+        "topic": "Definitions",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 503,
+        "text": "When dealing with PSR provisions, ambiguous terms should generally be interpreted:",
+        "options": { "A": "Strictly against the administration", "B": "Liberally in favor of the officer", "C": "According to common usage and intent of the rule", "D": "Exclusively by the Head of Service discretion" },
+        "answer": "C",
+        "topic": "Interpretation",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 504,
+        "text": "Under the PSR, 'Dismissal' differs significantly from 'Termination' in that:",
+        "options": { "A": "Dismissal is specifically for misconduct and usually forfeits benefits", "B": "Termination is always voluntary", "C": "Dismissal allows for pension claims", "D": "Termination does not require a notice period" },
+        "answer": "A",
+        "topic": "Discipline",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 505,
+        "text": "The maximum duration for a formal 'Acting Appointment' is:",
+        "options": { "A": "3 months", "B": "6 months", "C": "12 months", "D": "There is no specified maximum" },
+        "answer": "C",
+        "topic": "Appointments",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 506,
+        "text": "'Pensionable Service' calculation under the PSR primarily includes:",
+        "options": { "A": "Periods of suspension", "B": "Leave without pay", "C": "Acting appointments", "D": "The probation period" },
+        "answer": "D",
+        "topic": "Pension",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 507,
+        "text": "In legal and administrative PSR terminology, the word 'May' indicates a/an:",
+        "options": { "A": "Mandatory requirement", "B": "Discretionary action", "C": "Conditional obligation", "D": "Temporary permission" },
+        "answer": "B",
+        "topic": "Interpretation",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 508,
+        "text": "A 'Medical Board' as defined in the rules must consist of:",
+        "options": { "A": "Three medical practitioners", "B": "A specialist in the relevant field", "C": "Government hospital doctors only", "D": "The composition as prescribed by the relevant medical authority" },
+        "answer": "D",
+        "topic": "Medical",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 509,
+        "text": "The statutory 'Retirement Age' for Professors in the Nigerian University system is:",
+        "options": { "A": "60 years", "B": "65 years", "C": "70 years", "D": "Not specifically covered in the general PSR" },
+        "answer": "C",
+        "topic": "Retirement",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 510,
+        "text": "For medical and travel benefits, the definition of a 'Dependant' includes children until the age of:",
+        "options": { "A": "18", "B": "21", "C": "25 if still in school", "D": "There is no age limit if the child is disabled" },
+        "answer": "B",
+        "topic": "Definitions",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 511,
+        "text": "Conflicting provisions within the rules should be resolved using which principle?",
+        "options": { "A": "The later provision always prevails", "B": "Specific provisions override general ones", "C": "Only via Head of Service interpretation", "D": "Both A and B" },
+        "answer": "D",
+        "topic": "Interpretation",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 512,
+        "text": "The standard 'Working Hours' for the Federal Civil Service are:",
+        "options": { "A": "8:00 am - 4:00 pm Monday to Friday", "B": "As specifically prescribed by individual MDAs", "C": "Exactly 35 hours weekly", "D": "Not uniformly defined across all cadres" },
+        "answer": "D",
+        "topic": "Definitions",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 513,
+        "text": "In the context of leave entitlement and scheduling, the 'Leave Year' refers to the:",
+        "options": { "A": "Standard calendar year", "B": "Financial year", "C": "Anniversary of the officer's appointment", "D": "The period specified by the MDA Head" },
+        "answer": "C",
+        "topic": "Leave",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 514,
+        "text": "The term 'Gratuity' refers specifically to a:",
+        "options": { "A": "Monthly pension payment", "B": "Lump-sum retirement benefit", "C": "Severance payment for contract staff", "D": "Standard death benefit" },
+        "answer": "B",
+        "topic": "Pension",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 515,
+        "text": "'Secondment' is administratively interpreted as:",
+        "options": { "A": "A permanent inter-ministerial transfer", "B": "Temporary external service to another organization", "C": "A special project assignment", "D": "A long-term acting appointment" },
+        "answer": "B",
+        "topic": "Transfers",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 516,
+        "text": "The 'Disciplinary Authority' in the service varies according to the:",
+        "options": { "A": "Rank of the officer", "B": "Nature of the offense", "C": "Specific MDA internal policies", "D": "Both A and B" },
+        "answer": "D",
+        "topic": "Discipline",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 517,
+        "text": "The standard definition of 'Salary' for the purpose of calculating leave grant excludes:",
+        "options": { "A": "Housing allowance", "B": "Transport allowance", "C": "Leave grant itself", "D": "Acting allowance" },
+        "answer": "C",
+        "topic": "Definitions",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 518,
+        "text": "References to 'Ministry' in the Public Service Rules generally include:",
+        "options": { "A": "Departments only", "B": "Extra-ministerial offices", "C": "Statutory agencies", "D": "All Ministries, Departments, and Agencies (MDAs)" },
+        "answer": "D",
+        "topic": "Definitions",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 519,
+        "text": "In PSR text, 'Prescribed' means:",
+        "options": { "A": "Recommended by experts", "B": "Authorized specifically by the Head of Service", "C": "Specified in regulations or the rules themselves", "D": "Approved by an immediate supervisor" },
+        "answer": "C",
+        "topic": "Interpretation",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 520,
+        "text": "The term 'Vacation of Post' covers which of the following scenarios?",
+        "options": { "A": "Resignation", "B": "Abscondment (unauthorized absence)", "C": "Retirement", "D": "All of the above" },
+        "answer": "D",
+        "topic": "Absence",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 521,
+        "text": "A 'Notional Promotion' refers specifically to a:",
+        "options": { "A": "Temporary acting appointment", "B": "Promotion in rank without an immediate salary increase (backdated)", "C": "Posthumous advancement", "D": "Granting of an accelerated grade" },
+        "answer": "B",
+        "topic": "Promotion",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 522,
+        "text": "The Head of Service's interpretation is considered final on:",
+        "options": { "A": "All matters concerning the PSR", "B": "Matters not expressly provided for in the rules", "C": "Specific disciplinary cases", "D": "Internal promotion exam disputes" },
+        "answer": "B",
+        "topic": "Interpretation",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 523,
+        "text": "The 'Commencement Date' for any new set of rules or amendments is the:",
+        "options": { "A": "Date of ministerial approval", "B": "Date of the explanatory circular", "C": "Official Gazette publication date", "D": "Specified effective date within the document" },
+        "answer": "C",
+        "topic": "Administration",
+        "subject": "Public Service Rules"
+    },
+    {
+        "qId": 524,
+        "text": "The broader definition of 'Dismissal' includes which of the following?",
+        "options": { "A": "Termination of appointment for specific misconduct", "B": "Voluntary separation from service", "C": "Retirement on medical grounds", "D": "Completion of a fixed-term contract" },
+        "answer": "A",
+        "topic": "Discipline",
+        "subject": "Public Service Rules"
+    }
+]
+}

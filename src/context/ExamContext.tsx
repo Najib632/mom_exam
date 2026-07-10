@@ -1,5 +1,5 @@
-import React, { createContext, useContext, useState, ReactNode } from 'react';
-import { ExamMode, UserAnswer } from '../types';
+import { createContext, useContext, useState, type ReactNode } from 'react';
+import type { ExamMode, UserAnswer } from '../types';
 
 interface ExamContextType {
   currentMode: ExamMode | null;
@@ -29,15 +29,15 @@ export const ExamProvider = ({ children }: { children: ReactNode }) => {
   };
 
   return (
-    <ExamContext.Provider 
-      value={{ 
-        currentMode, 
-        setMode, 
-        userAnswers, 
-        setUserAnswer, 
-        timeLeft, 
-        setTimeLeft, 
-        resetExam 
+    <ExamContext.Provider
+      value={{
+        currentMode,
+        setMode,
+        userAnswers,
+        setUserAnswer,
+        timeLeft,
+        setTimeLeft,
+        resetExam
       }}
     >
       {children}
