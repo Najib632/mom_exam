@@ -1,4 +1,4 @@
-import { type Question } from "../types";
+import type { Question } from "../types";
 
 export const mockQuestions: Question[] = [
   {
@@ -11,8 +11,8 @@ export const mockQuestions: Question[] = [
       { id: "D", text: "None of the above" },
     ],
     correctOptionId: "B",
-    explanation:
-      "A router's primary job is to route data packets between different networks.",
+    topic: "Networking",
+    subject: "Mock Questions",
   },
   {
     id: "q2",
@@ -24,8 +24,8 @@ export const mockQuestions: Question[] = [
       { id: "D", text: "SMTP" },
     ],
     correctOptionId: "C",
-    explanation:
-      "HTTPS (Hypertext Transfer Protocol Secure) encrypts data sent between a browser and a website.",
+    topic: "Web Protocols",
+    subject: "Mock Questions",
   },
   {
     id: "q3",
@@ -37,7 +37,7 @@ export const mockQuestions: Question[] = [
       { id: "D", text: "Dynamic Name Server" },
     ],
     correctOptionId: "A",
-    explanation:
-      "DNS translates human-readable domain names (like google.com) into IP addresses.",
+    topic: "Networking",
+    subject: "Mock Questions",
   },
 ];
