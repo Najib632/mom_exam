@@ -47,6 +47,11 @@ const QuestionView: React.FC = () => {
   }, [currentMode, timeLeft, setTimeLeft]);
 
   const handleOptionClick = (optionId: string) => {
+    if (
+      currentMode === "practice" &&
+      userAnswers[question.id] === question.correctOptionId
+    )
+      return;
     setUserAnswer(question.id, optionId);
     setShowStatus(true);
   };
@@ -117,7 +122,11 @@ const QuestionView: React.FC = () => {
           <button
             key={option.id}
             onClick={() => handleOptionClick(option.id)}
-            className={getOptionClasses(option.id)}
+            className={`${getOptionClasses(option.id)} disabled:opacity-60 disabled:cursor-not-allowed`}
+            disabled={
+              currentMode === "practice" &&
+              userAnswers[question.id] === question.correctOptionId
+            }
           >
             <span className="font-bold mr-3">{option.id}.</span> {option.text}
           </button>
