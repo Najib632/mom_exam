@@ -33,7 +33,7 @@ const QuestionView: React.FC = () => {
 
   useEffect(() => {
     if (currentMode === "exam" && timeLeft > 0) {
-      const t = setTimeout(() => setTimeLeft((t) => Math.max(t - 1, 0)), 1000);
+      const t = setTimeout(() => setTimeLeft(Math.max(timeLeft - 1, 0)), 1000);
       return () => clearTimeout(t);
     }
     return;
