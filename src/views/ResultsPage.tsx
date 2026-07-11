@@ -21,9 +21,8 @@ const ResultsPage: React.FC = () => {
 
       <div className="flex justify-center items-baseline mb-6">
         <div
-          className={`text-6xl font-bold ${
-            passed ? "text-green-600" : "text-red-600"
-          }`}
+          className={`text-6xl font-bold ${passed ? "text-green-600" : "text-red-600"
+            }`}
         >
           {scorePercent}%
         </div>
@@ -40,7 +39,6 @@ const ResultsPage: React.FC = () => {
       <div className="space-y-6">
         {questions.map((q) => {
           const userAns = userAnswers[q.id];
-          const isCorrect = userAns === q.correctOptionId;
           return (
             <div
               key={q.id}
@@ -55,8 +53,8 @@ const ResultsPage: React.FC = () => {
                     isAnswer
                       ? "bg-green-100"
                       : isSelected && !isAnswer
-                      ? "bg-red-100"
-                      : "";
+                        ? "bg-red-100"
+                        : "";
                   return (
                     <li
                       key={opt.id}
@@ -78,10 +76,6 @@ const ResultsPage: React.FC = () => {
                   );
                 })}
               </ul>
-              <div className="mt-2 text-gray-800">
-                <p className="font-medium">Explanation:</p>
-                <p className="mt-1">{q.explanation}</p>
-              </div>
             </div>
           );
         })}

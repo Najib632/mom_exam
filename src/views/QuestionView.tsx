@@ -22,7 +22,7 @@ const QuestionView: React.FC = () => {
   } = useExam();
 
   const [currentIndex, setCurrentIndex] = useState(0);
-  const [showExplanation, setShowExplanation] = useState(false);
+  const [showStatus, setShowStatus] = useState(false);
 
   const question = questions[currentIndex];
 
@@ -35,30 +35,33 @@ const QuestionView: React.FC = () => {
 
   // Start timer when entering exam mode
   useEffect(() => {
-    if (currentMode === "exam") {
-      const interval = setInterval(() => {
-        setTimeLeft((prev) => Math.max(prev - 1, 0));
+    // Use a timeout that references the latest timeLeft value and
+    // updates via a numeric setter to satisfy the setTimeLeft signature.
+    if (currentMode === "exam" && timeLeft > 0) {
+      const t = setTimeout(() => {
+        setTimeLeft(Math.max(timeLeft - 1, 0));
       }, 1000);
-      return () => clearInterval(interval);
+      return () => clearTimeout(t);
     }
-  }, [currentMode, setTimeLeft]);
+    return;
+  }, [currentMode, timeLeft, setTimeLeft]);
 
   const handleOptionClick = (optionId: string) => {
     setUserAnswer(question.id, optionId);
-    setShowExplanation(true);
+    setShowStatus(true);
   };
 
   const goNext = () => {
     if (currentIndex < questions.length - 1) {
       setCurrentIndex((i) => i + 1);
-      setShowExplanation(false);
+      setShowStatus(false);
     }
   };
 
   const goPrev = () => {
     if (currentIndex > 0) {
       setCurrentIndex((i) => i - 1);
-      setShowExplanation(false);
+      setShowStatus(false);
     }
   };
 
@@ -69,29 +72,27 @@ const QuestionView: React.FC = () => {
   // Determine styling for each option based on mode and answer state
   const getOptionClasses = (optionId: string) => {
     const selected = userAnswers[question.id] === optionId;
-    if (currentMode === "practice" && showExplanation) {
+    if (currentMode === "practice" && showStatus) {
       const isCorrect = optionId === question.correctOptionId;
-      return `w-full text-left p-4 rounded-lg border transition-all ${
-        isCorrect
-          ? "border-green-600 bg-green-50"
-          : selected
+      return `w-full text-left p-4 rounded-lg border transition-all ${isCorrect
+        ? "border-green-600 bg-green-50"
+        : selected
           ? "border-red-600 bg-red-50"
           : "border-gray-300 hover:border-gray-400 bg-white"
-      }`;
+        }`;
     }
     // Exam mode – blind attempt
-    return `w-full text-left p-4 rounded-lg border transition-all ${
-      selected
-        ? "border-blue-600 bg-blue-50 ring-2 ring-blue-200"
-        : "border-gray-300 hover:border-gray-400 bg-white"
-    }`;
+    return `w-full text-left p-4 rounded-lg border transition-all ${selected
+      ? "border-blue-600 bg-blue-50 ring-2 ring-blue-200"
+      : "border-gray-300 hover:border-gray-400 bg-white"
+      }`;
   };
 
   if (!question) {
     return (
       <div className="p-6 text-center">
         <p>No questions loaded. Please return to the dashboard and select a
-        subject.</p>
+          subject.</p>
       </div>
     );
   }
@@ -123,11 +124,19 @@ const QuestionView: React.FC = () => {
         ))}
       </div>
 
-      {/* Explanation panel – only for practice mode after an answer is chosen */}
-      {currentMode === "practice" && showExplanation && (
-        <div className="mt-4 p-4 bg-gray-100 rounded-md border-l-4 border-green-600">
-          <p className="font-medium">Explanation:</p>
-          <p className="mt-2 text-gray-700">{question.explanation}</p>
+      {/* Correct answer panel – only for practice mode after an answer is chosen */}
+      {currentMode === "practice" && showStatus && (
+        <div className="mt-6 p-4 rounded-lg border">
+          <div className={userAnswers[question.id] === question.correctOptionId
+            ? "border-green-600 bg-green-50 border"
+            : "border-red-600 bg-red-50 border"
+          }>
+            <p className="font-medium">
+              {userAnswers[question.id] === question.correctOptionId
+                ? "✓ Correct!"
+                : `✗ Wrong! Correct answer is: ${question.correctOptionId}`}
+            </p>
+          </div>
         </div>
       )}
 

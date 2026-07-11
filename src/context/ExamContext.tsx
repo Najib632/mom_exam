@@ -8,11 +8,10 @@ import {
 } from "react";
 import type {
   ExamMode,
-  QuestionSetId,
   Question,
   UserAnswer,
 } from "../types";
-import { loadQuestionsBySet } from "../data/questionLoader";
+import { loadQuestionsBySet, type QuestionSetId } from "../data/questionLoader";
 import {
   EXAM_DURATION_SECONDS,
 } from "../constants";

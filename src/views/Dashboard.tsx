@@ -23,11 +23,10 @@ const Dashboard: React.FC = () => {
             <button
               key={set.id}
               onClick={() => setQuestionSetId(set.id)}
-              className={`p-4 border rounded-lg transition-colors ${
-                selectedSetId === set.id
+              className={`p-4 border rounded-lg transition-colors ${selectedSetId === set.id
                   ? "border-blue-600 bg-blue-50"
                   : "border-gray-300 hover:border-gray-400 bg-white"
-              }`}
+                }`}
             >
               {set.name}
             </button>
@@ -47,7 +46,7 @@ const Dashboard: React.FC = () => {
             Practice Mode
           </span>
           <p className="text-sm text-gray-500 text-center mt-2">
-            Immediate feedback and explanations
+            Immediate feedback
           </p>
         </button>
 
