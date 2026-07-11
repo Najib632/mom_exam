@@ -12,23 +12,17 @@ import type {
   UserAnswer,
 } from "../types";
 import { loadQuestionsBySet, type QuestionSetId } from "../data/questionLoader";
-import {
-  EXAM_DURATION_SECONDS,
-} from "../constants";
-
-interface ExamContextType {
-  currentMode: ExamMode | null;
-  setMode: (mode: ExamMode) => void;
-  selectedSetId: QuestionSetId | null;
-  setQuestionSetId: (setId: QuestionSetId) => void;
-  questions: Question[];
-  userAnswers: UserAnswer;
-  setUserAnswer: (questionId: string, optionId: string) => void;
-  timeLeft: number;
-  setTimeLeft: (time: number) => void;
-  examFinished: boolean;
-  finishExam: () => void;
-  resetExam: () => void;
+import { EXAM_DURATION_SECONDS, PRACTICE_QUESTION_LIMIT, EXAM_QUESTION_LIMIT } from "../constants";
+selectedSetId: QuestionSetId | null;
+setQuestionSetId: (setId: QuestionSetId) => void;
+questions: Question[];
+userAnswers: UserAnswer;
+setUserAnswer: (questionId: string, optionId: string) => void;
+timeLeft: number;
+setTimeLeft: (time: number) => void;
+examFinished: boolean;
+finishExam: () => void;
+resetExam: () => void;
 }
 
 const ExamContext = createContext<ExamContextType | undefined>(undefined);

@@ -14,6 +14,8 @@ export const questionSets = [
   { id: "PSR", name: "Public Service Rules", fileName: "PSR_questions.json" },
   { id: "FRR", name: "Financial Regulations", fileName: "FRR_questions.json" },
   { id: "EDUCATION", name: "Education", fileName: "EDUCATION_questions.json" },
+  // Mixed set: combines questions from all available files in random order
+  { id: "MIXED", name: "Mixed Topics", fileName: "" },
 ] as const;
 
 export type QuestionSetId = (typeof questionSets)[number]["id"];
@@ -23,6 +25,7 @@ const questionSetById: Record<QuestionSetId, (typeof questionSets)[number]> = {
   FRR: questionSets[2],
   GENPAPERS: questionSets[0],
   PSR: questionSets[1],
+  MIXED: questionSets[4],
 };
 
 const isValidRawQuestion = (value: unknown): value is RawQuestion => {
@@ -74,6 +77,23 @@ export const loadQuestionsFile = (questionsFile: QuestionsFile): Question[] => {
 
 export const loadQuestionsBySet = (setId: QuestionSetId): Question[] => {
   const selectedSet = questionSetById[setId];
+  // Special handling for MIXED: combine all files then shuffle
+  if (setId === "MIXED") {
+    const all: Question[] = [];
+    Object.values(questionFiles).forEach((file) => {
+      const loaded = loadQuestionsFile(file);
+      all.push(...loaded);
+    });
+    // Fisher-Yates shuffle
+    for (let i = all.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      const tmp = all[i];
+      all[i] = all[j];
+      all[j] = tmp;
+    }
+    return all;
+  }
+
   const matchedEntry = Object.entries(questionFiles).find(([filePath]) =>
     filePath.endsWith(selectedSet.fileName),
   );

@@ -1,6 +1,7 @@
 // src/views/QuestionView.tsx
 import React, { useEffect, useState } from "react";
 import { useExam } from "../context/ExamContext";
+import { PRACTICE_QUESTION_LIMIT, EXAM_QUESTION_LIMIT } from "../constants";
 
 const formatTime = (seconds: number) => {
   const m = Math.floor(seconds / 60)
@@ -21,10 +22,29 @@ const QuestionView: React.FC = () => {
     questions,
   } = useExam();
 
-  const [currentIndex, setCurrentIndex] = useState(0);
   const [showStatus, setShowStatus] = useState(false);
 
-  const question = questions[currentIndex];
+  const [sessionQuestions, setSessionQuestions] = useState([]);
+
+  const [currentIndex, setCurrentIndex] = useState(() => {
+    const raw = localStorage.getItem("exam_current_index");
+    return raw ? parseInt(raw, 10) : 0;
+  });
+
+  useEffect(() => {
+    const limit = currentMode === "exam" ? EXAM_QUESTION_LIMIT : PRACTICE_QUESTION_LIMIT;
+    const capped = Math.min(limit, questions.length);
+    const sliced = questions.slice(0, capped);
+    setSessionQuestions(sliced);
+    setCurrentIndex((i) => Math.min(i, Math.max(0, sliced.length - 1)));
+    localStorage.setItem("exam_question_limit", String(capped));
+  }, [questions, currentMode]);
+
+  useEffect(() => {
+    localStorage.setItem("exam_current_index", String(currentIndex));
+  }, [currentIndex]);
+
+  const question = sessionQuestions[currentIndex];
 
   // Auto‑submit when timer reaches zero (exam mode only)
   useEffect(() => {
@@ -57,7 +77,7 @@ const QuestionView: React.FC = () => {
   };
 
   const goNext = () => {
-    if (currentIndex < questions.length - 1) {
+    if (currentIndex < sessionQuestions.length - 1) {
       setCurrentIndex((i) => i + 1);
       setShowStatus(false);
     }
@@ -129,14 +149,13 @@ const QuestionView: React.FC = () => {
             }
           >
             <span className="font-bold mr-3">{option.id}.</span> {option.text}
+          <button
+            onClick={goNext}
+            className="px-6 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 disabled:opacity-50"
+            disabled={currentIndex >= sessionQuestions.length - 1}
+          >
+            Next
           </button>
-        ))}
-      </div>
-
-      {/* Correct answer panel – only for practice mode after an answer is chosen */}
-      {currentMode === "practice" && showStatus && (
-        <div className="mt-6 p-4 rounded-lg border">
-          <div className={userAnswers[question.id] === question.correctOptionId
             ? "border-green-600 bg-green-50 border"
             : "border-red-600 bg-red-50 border"
           }>
