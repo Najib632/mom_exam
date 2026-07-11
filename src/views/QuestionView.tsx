@@ -149,13 +149,13 @@ const QuestionView: React.FC = () => {
             }
           >
             <span className="font-bold mr-3">{option.id}.</span> {option.text}
-          <button
-            onClick={goNext}
-            className="px-6 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 disabled:opacity-50"
-            disabled={currentIndex >= sessionQuestions.length - 1}
-          >
-            Next
-          </button>
+            <button
+              onClick={goNext}
+              className="px-6 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 disabled:opacity-50"
+              disabled={currentIndex >= sessionQuestions.length - 1}
+            >
+              Next
+            </button>
             ? "border-green-600 bg-green-50 border"
             : "border-red-600 bg-red-50 border"
           }>

@@ -13,16 +13,24 @@ import type {
 } from "../types";
 import { loadQuestionsBySet, type QuestionSetId } from "../data/questionLoader";
 import { EXAM_DURATION_SECONDS, PRACTICE_QUESTION_LIMIT, EXAM_QUESTION_LIMIT } from "../constants";
-selectedSetId: QuestionSetId | null;
-setQuestionSetId: (setId: QuestionSetId) => void;
-questions: Question[];
-userAnswers: UserAnswer;
-setUserAnswer: (questionId: string, optionId: string) => void;
-timeLeft: number;
-setTimeLeft: (time: number) => void;
-examFinished: boolean;
-finishExam: () => void;
-resetExam: () => void;
+
+interface ExamContextType {
+  currentMode: ExamMode | null;
+  setMode: (mode: ExamMode) => void;
+  selectedSetId: QuestionSetId | null;
+  setQuestionSetId: (setId: QuestionSetId) => void;
+  questions: Question[];
+  userAnswers: UserAnswer;
+  setUserAnswer: (questionId: string, optionId: string) => void;
+  timeLeft: number;
+  setTimeLeft: (time: number) => void;
+  examFinished: boolean;
+  finishExam: () => void;
+  resetExam: () => void;
+  currentIndex: number;
+  setCurrentIndex: (i: number) => void;
+  questionLimit: number;
+  setQuestionLimit: (n: number) => void;
 }
 
 const ExamContext = createContext<ExamContextType | undefined>(undefined);
@@ -33,6 +41,8 @@ const LOCAL_STORAGE_KEYS = {
   answers: "exam_user_answers",
   timeLeft: "exam_time_left",
   finished: "exam_finished",
+  currentIndex: "exam_current_index",
+  questionLimit: "exam_question_limit",
 };
 
 export const ExamProvider = ({
@@ -56,6 +66,10 @@ export const ExamProvider = ({
   // ----- Exam finished flag ----------------------------------
   const [examFinished, setExamFinished] = useState(false);
 
+  // ----- Current question index & per-mode limit -------------
+  const [currentIndex, setCurrentIndex] = useState<number>(0);
+  const [questionLimit, setQuestionLimit] = useState<number>(0);
+
   // ----- Load persisted state on mount -----------------------
   useEffect(() => {
     const storedMode = localStorage.getItem(LOCAL_STORAGE_KEYS.mode);
@@ -65,6 +79,8 @@ export const ExamProvider = ({
     const storedAnswers = localStorage.getItem(LOCAL_STORAGE_KEYS.answers);
     const storedTime = localStorage.getItem(LOCAL_STORAGE_KEYS.timeLeft);
     const storedFinished = localStorage.getItem(LOCAL_STORAGE_KEYS.finished);
+    const storedIndex = localStorage.getItem(LOCAL_STORAGE_KEYS.currentIndex);
+    const storedLimit = localStorage.getItem(LOCAL_STORAGE_KEYS.questionLimit);
 
     if (storedMode === "practice" || storedMode === "exam") {
       setMode(storedMode);
@@ -78,6 +94,16 @@ export const ExamProvider = ({
       } catch (e) {
         console.error(e);
       }
+    }
+
+    if (storedIndex) {
+      const parsed = parseInt(storedIndex, 10);
+      if (!isNaN(parsed)) setCurrentIndex(parsed);
+    }
+
+    if (storedLimit) {
+      const parsed = parseInt(storedLimit, 10);
+      if (!isNaN(parsed)) setQuestionLimit(parsed);
     }
 
     if (storedAnswers) {
@@ -97,6 +123,15 @@ export const ExamProvider = ({
       setExamFinished(true);
     }
   }, []);
+
+  // persist current index & limit
+  useEffect(() => {
+    localStorage.setItem(LOCAL_STORAGE_KEYS.currentIndex, String(currentIndex));
+  }, [currentIndex]);
+
+  useEffect(() => {
+    localStorage.setItem(LOCAL_STORAGE_KEYS.questionLimit, String(questionLimit));
+  }, [questionLimit]);
 
   // ----- Persist changes --------------------------------------
   useEffect(() => {
@@ -152,6 +187,10 @@ export const ExamProvider = ({
     setUserAnswers({});
     setTimeLeft(EXAM_DURATION_SECONDS);
     setExamFinished(false);
+    // reset current question index and set default per-mode limit
+    setCurrentIndex(0);
+    const defaultLimit = currentMode === "exam" ? EXAM_QUESTION_LIMIT : PRACTICE_QUESTION_LIMIT;
+    setQuestionLimit(Math.min(defaultLimit, loaded.length));
   };
 
   const finishExam = () => {
@@ -164,6 +203,8 @@ export const ExamProvider = ({
     setMode(null);
     setSelectedSetId(null);
     setQuestions([]);
+    setCurrentIndex(0);
+    setQuestionLimit(0);
     setExamFinished(false);
     // Clear persisted data
     Object.values(LOCAL_STORAGE_KEYS).forEach((key) =>
@@ -186,6 +227,10 @@ export const ExamProvider = ({
         examFinished,
         finishExam,
         resetExam,
+        currentIndex,
+        setCurrentIndex,
+        questionLimit,
+        setQuestionLimit,
       }}
     >
       {children}
