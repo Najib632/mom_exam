@@ -1,13 +1,21 @@
 // src/views/ResultsPage.tsx
 import React from "react";
 import { useExam } from "../context/ExamContext";
-import { PASS_THRESHOLD } from "../constants";
+import { PASS_THRESHOLD, PRACTICE_QUESTION_LIMIT, EXAM_QUESTION_LIMIT } from "../constants";
+import type { Question } from "../types";
+import { ArrowLeft } from "lucide-react";
 
 const ResultsPage: React.FC = () => {
-  const { resetExam, userAnswers, questions } = useExam();
+  const { resetExam, userAnswers, questions, questionLimit, currentMode } = useExam();
 
-  const total = questions.length;
-  const correctCount = questions.reduce((acc, q) => {
+  // Grade against the same subset the person was actually tested on, not
+  // the full question bank for the subject — otherwise every question
+  // beyond the exam/practice limit gets silently counted as wrong.
+  const limit = questionLimit > 0 ? questionLimit : (currentMode === "exam" ? EXAM_QUESTION_LIMIT : PRACTICE_QUESTION_LIMIT);
+  const sessionQuestions: Question[] = questions.slice(0, Math.min(limit, questions.length));
+
+  const total = sessionQuestions.length;
+  const correctCount = sessionQuestions.reduce((acc, q) => {
     const userAns = userAnswers[q.id];
     return acc + (userAns === q.correctOptionId ? 1 : 0);
   }, 0);
@@ -37,7 +45,7 @@ const ResultsPage: React.FC = () => {
 
       {/* Detailed per‑question breakdown */}
       <div className="space-y-6">
-        {questions.map((q) => {
+        {sessionQuestions.map((q) => {
           const userAns = userAnswers[q.id];
           return (
             <div
@@ -84,8 +92,9 @@ const ResultsPage: React.FC = () => {
       <div className="mt-8 flex justify-center">
         <button
           onClick={resetExam}
-          className="px-8 py-3 bg-gray-800 text-white rounded-lg hover:bg-gray-900 transition-colors"
+          className="inline-flex items-center gap-2 px-8 py-3 bg-gray-800 text-white rounded-lg hover:bg-gray-900 transition-colors"
         >
+          <ArrowLeft className="w-4 h-4" />
           Return to Dashboard
         </button>
       </div>

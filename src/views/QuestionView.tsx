@@ -1,7 +1,9 @@
-import React, { useEffect } from "react";
+import React from "react";
 import { useExam } from "../context/ExamContext";
 import { PRACTICE_QUESTION_LIMIT, EXAM_QUESTION_LIMIT } from "../constants";
 import type { Question } from "../types";
+import { ArrowLeft, LogOut } from "lucide-react";
+import QuestionGrid from "./QuestionGrid";
 
 const formatTime = (seconds: number) => {
   const m = Math.floor(seconds / 60)
@@ -17,27 +19,16 @@ const QuestionView: React.FC = () => {
     setUserAnswer,
     userAnswers,
     timeLeft,
-    setTimeLeft,
     finishExam,
     questions,
     currentIndex,
     setCurrentIndex,
     questionLimit,
+    setQuestionLimit,
+    selectedSetId,
+    resetExam,
+    returnToDashboard,
   } = useExam();
-
-  useEffect(() => {
-    if (currentMode === "exam" && timeLeft <= 0) {
-      finishExam();
-    }
-  }, [timeLeft, currentMode, finishExam]);
-
-  useEffect(() => {
-    if (currentMode === "exam" && timeLeft > 0) {
-      const t = setTimeout(() => setTimeLeft(Math.max(timeLeft - 1, 0)), 1000);
-      return () => clearTimeout(t);
-    }
-    return;
-  }, [currentMode, timeLeft, setTimeLeft]);
 
   const limit = questionLimit > 0 ? questionLimit : (currentMode === "exam" ? EXAM_QUESTION_LIMIT : PRACTICE_QUESTION_LIMIT);
   const sessionQuestions: Question[] = questions.slice(0, Math.min(limit, questions.length));
@@ -61,6 +52,13 @@ const QuestionView: React.FC = () => {
 
   const handleSubmit = () => finishExam();
 
+  const handleQuit = () => {
+    const confirmed = window.confirm(
+      "Quit this exam? Your answers, timer, and progress will be cleared and cannot be recovered."
+    );
+    if (confirmed) resetExam();
+  };
+
   const getOptionClasses = (optionId: string) => {
     if (!question) return "";
     const selected = userAnswers[question.id] === optionId;
@@ -82,6 +80,24 @@ const QuestionView: React.FC = () => {
   return (
     <div className="max-w-3xl mx-auto p-6">
       <div className="flex justify-between items-center mb-6">
+        <div className="flex items-center gap-2">
+          <button
+            onClick={returnToDashboard}
+            className="inline-flex items-center gap-2 px-3 py-2 rounded-lg border border-gray-300 text-sm font-medium text-gray-700 hover:bg-gray-100 transition-colors"
+            title="Go back to the dashboard, keeping your progress so you can resume later"
+          >
+            <ArrowLeft className="w-4 h-4" />
+            Dashboard
+          </button>
+          <button
+            onClick={handleQuit}
+            className="inline-flex items-center gap-2 px-3 py-2 rounded-lg border border-red-300 text-sm font-medium text-red-600 hover:bg-red-50 transition-colors"
+            title="Quit and clear all progress for this exam"
+          >
+            <LogOut className="w-4 h-4" />
+            Quit Exam
+          </button>
+        </div>
         <span className="px-3 py-1 bg-gray-200 rounded-full text-sm font-medium uppercase">{currentMode} Mode</span>
         {currentMode === "exam" && <div className="text-red-600 font-mono text-xl font-bold">{formatTime(timeLeft)}</div>}
       </div>
@@ -118,6 +134,16 @@ const QuestionView: React.FC = () => {
 
         <button onClick={goNext} className="px-6 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 disabled:opacity-50" disabled={currentIndex >= sessionQuestions.length - 1}>Next</button>
       </div>
+
+      <QuestionGrid
+        selectedSetId={selectedSetId}
+        allowedCount={sessionQuestions.length}
+        currentIndex={currentIndex}
+        setCurrentIndex={setCurrentIndex}
+        questionLimit={questionLimit}
+        setQuestionLimit={setQuestionLimit}
+        currentMode={currentMode}
+      />
     </div>
   );
 };

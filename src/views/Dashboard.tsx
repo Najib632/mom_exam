@@ -2,23 +2,10 @@
 import React from "react";
 import { useExam } from "../context/ExamContext";
 import { BookOpen, Timer } from "lucide-react";
-import { questionSets, loadQuestionsBySet } from "../data/questionLoader";
-import { PRACTICE_QUESTION_LIMIT, EXAM_QUESTION_LIMIT } from "../constants";
+import { questionSets } from "../data/questionLoader";
 
 const Dashboard: React.FC = () => {
-  const { setMode, setQuestionSetId, selectedSetId, currentIndex, setCurrentIndex, questionLimit, setQuestionLimit, currentMode } = useExam();
-
-  // derive allowedCount from context when available, otherwise fallback to file length
-  let allowedCount = questionLimit || 0;
-  if (!allowedCount && selectedSetId) {
-    try {
-      const all = loadQuestionsBySet(selectedSetId);
-      const fallbackLimit = currentMode === "exam" ? EXAM_QUESTION_LIMIT : PRACTICE_QUESTION_LIMIT;
-      allowedCount = Math.min(fallbackLimit, all.length);
-    } catch {
-      allowedCount = 0;
-    }
-  }
+  const { startMode, setQuestionSetId, selectedSetId } = useExam();
 
   return (
     <div className="flex flex-col items-center justify-center min-h-screen p-4 bg-gray-50">
@@ -50,7 +37,7 @@ const Dashboard: React.FC = () => {
       {/* Mode selector – enabled only after a set is chosen */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 w-full max-w-2xl">
         <button
-          onClick={() => setMode("practice")}
+          onClick={() => startMode("practice")}
           disabled={!selectedSetId}
           className="flex flex-col items-center p-8 bg-white border-2 border-blue-500 rounded-xl hover:bg-blue-50 transition-colors group disabled:opacity-50 disabled:cursor-not-allowed"
         >
@@ -64,7 +51,7 @@ const Dashboard: React.FC = () => {
         </button>
 
         <button
-          onClick={() => setMode("exam")}
+          onClick={() => startMode("exam")}
           disabled={!selectedSetId}
           className="flex flex-col items-center p-8 bg-white border-2 border-red-500 rounded-xl hover:bg-red-50 transition-colors group disabled:opacity-50 disabled:cursor-not-allowed"
         >
@@ -77,40 +64,6 @@ const Dashboard: React.FC = () => {
           </p>
         </button>
       </div>
-
-      {/* Question-number buttons when a set is chosen */}
-      {selectedSetId && allowedCount > 0 && (
-        <div className="mt-8 w-full max-w-2xl">
-          <h3 className="text-lg font-medium mb-3">Questions</h3>
-          <div className="grid grid-cols-10 gap-2">
-            {Array.from({ length: allowedCount }).map((_, i) => {
-              const idx = i;
-              const isActive = idx === currentIndex;
-              return (
-                <button
-                  key={i}
-                  onClick={() => {
-                    setCurrentIndex(idx);
-                    if (!questionLimit) {
-                      // initialize question limit in context if not set
-                      try {
-                        const all = loadQuestionsBySet(selectedSetId!);
-                        const fallbackLimit = currentMode === "exam" ? EXAM_QUESTION_LIMIT : PRACTICE_QUESTION_LIMIT;
-                        setQuestionLimit(Math.min(fallbackLimit, all.length));
-                      } catch {
-                        // ignore
-                      }
-                    }
-                  }}
-                  className={`p-2 rounded border text-sm ${isActive ? "bg-blue-600 text-white" : "bg-white hover:bg-gray-100"}`}
-                >
-                  {i + 1}
-                </button>
-              );
-            })}
-          </div>
-        </div>
-      )}
     </div>
   );
 };

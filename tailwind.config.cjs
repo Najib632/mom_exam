@@ -17,7 +17,7 @@ module.exports = {
           red: '#dc322f',
           magenta: '#d33682',
           violet: '#689d6a',
-          blue: '#268bd2',
+          blue: '#269bd2',
           cyan: '#2aa198',
           green: '#859900',
         },

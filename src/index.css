@@ -3,6 +3,9 @@
 @tailwind utilities;
 
 @layer base {
+  html, body, #root {
+    @apply h-full;
+  }
   body {
     @apply bg-solarized-base03 text-solarized-base1;
   }

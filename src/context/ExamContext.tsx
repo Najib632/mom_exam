@@ -17,6 +17,7 @@ import { EXAM_DURATION_SECONDS, PRACTICE_QUESTION_LIMIT, EXAM_QUESTION_LIMIT } f
 interface ExamContextType {
   currentMode: ExamMode | null;
   setMode: (mode: ExamMode) => void;
+  startMode: (mode: ExamMode) => void;
   selectedSetId: QuestionSetId | null;
   setQuestionSetId: (setId: QuestionSetId) => void;
   questions: Question[];
@@ -27,6 +28,7 @@ interface ExamContextType {
   examFinished: boolean;
   finishExam: () => void;
   resetExam: () => void;
+  returnToDashboard: () => void;
   currentIndex: number;
   setCurrentIndex: (i: number) => void;
   questionLimit: number;
@@ -36,14 +38,16 @@ interface ExamContextType {
 const ExamContext = createContext<ExamContextType | undefined>(undefined);
 
 const LOCAL_STORAGE_KEYS = {
-  mode: "exam_mode",
   setId: "exam_set_id",
   answers: "exam_user_answers",
-  timeLeft: "exam_time_left",
-  finished: "exam_finished",
+  examEndTimestamp: "exam_end_timestamp",
   currentIndex: "exam_current_index",
   questionLimit: "exam_question_limit",
 };
+
+// Legacy key from the old tick-based timer, kept only so we can migrate
+// anyone who has it persisted from before the timestamp-based rewrite.
+const LEGACY_TIME_LEFT_KEY = "exam_time_left";
 
 export const ExamProvider = ({
   children,
@@ -60,8 +64,15 @@ export const ExamProvider = ({
   // ----- Answers ---------------------------------------------
   const [userAnswers, setUserAnswers] = useState<UserAnswer>({});
 
-  // ----- Timer ------------------------------------------------
-  const [timeLeft, setTimeLeft] = useState(EXAM_DURATION_SECONDS);
+  // ----- Timer --------------------------------------------------
+  // The countdown is driven off a fixed end timestamp rather than a raw
+  // seconds counter that gets decremented in a component's setTimeout.
+  // That means the remaining time is always `examEndTimestamp - Date.now()`
+  // no matter how long the tab was closed, backgrounded, or the phone was
+  // locked — a plain counter would otherwise silently "pause" whenever
+  // nothing was around to decrement it.
+  const [examEndTimestamp, setExamEndTimestamp] = useState<number | null>(null);
+  const [timeLeft, setTimeLeftDisplay] = useState<number>(EXAM_DURATION_SECONDS);
 
   // ----- Exam finished flag ----------------------------------
   const [examFinished, setExamFinished] = useState(false);
@@ -72,19 +83,14 @@ export const ExamProvider = ({
 
   // ----- Load persisted state on mount -----------------------
   useEffect(() => {
-    const storedMode = localStorage.getItem(LOCAL_STORAGE_KEYS.mode);
     const storedSetId = localStorage.getItem(LOCAL_STORAGE_KEYS.setId) as
       | QuestionSetId
       | null;
     const storedAnswers = localStorage.getItem(LOCAL_STORAGE_KEYS.answers);
-    const storedTime = localStorage.getItem(LOCAL_STORAGE_KEYS.timeLeft);
-    const storedFinished = localStorage.getItem(LOCAL_STORAGE_KEYS.finished);
+    const storedEndTimestamp = localStorage.getItem(LOCAL_STORAGE_KEYS.examEndTimestamp);
+    const legacyTimeLeft = localStorage.getItem(LEGACY_TIME_LEFT_KEY);
     const storedIndex = localStorage.getItem(LOCAL_STORAGE_KEYS.currentIndex);
     const storedLimit = localStorage.getItem(LOCAL_STORAGE_KEYS.questionLimit);
-
-    if (storedMode === "practice" || storedMode === "exam") {
-      setMode(storedMode);
-    }
 
     if (storedSetId) {
       setSelectedSetId(storedSetId);
@@ -114,14 +120,19 @@ export const ExamProvider = ({
       }
     }
 
-    if (storedTime) {
-      const parsed = parseInt(storedTime, 10);
-      if (!isNaN(parsed)) setTimeLeft(parsed);
+    if (storedEndTimestamp) {
+      const parsed = parseInt(storedEndTimestamp, 10);
+      if (!isNaN(parsed)) setExamEndTimestamp(parsed);
+    } else if (legacyTimeLeft) {
+      const parsedSeconds = parseInt(legacyTimeLeft, 10);
+      if (!isNaN(parsedSeconds)) {
+        setExamEndTimestamp(Date.now() + parsedSeconds * 1000);
+      }
     }
+    localStorage.removeItem(LEGACY_TIME_LEFT_KEY);
 
-    if (storedFinished === "true") {
-      setExamFinished(true);
-    }
+    localStorage.removeItem("exam_mode");
+    localStorage.removeItem("exam_finished");
   }, []);
 
   // persist current index & limit
@@ -134,14 +145,6 @@ export const ExamProvider = ({
   }, [questionLimit]);
 
   // ----- Persist changes --------------------------------------
-  useEffect(() => {
-    if (currentMode) {
-      localStorage.setItem(LOCAL_STORAGE_KEYS.mode, currentMode);
-    } else {
-      localStorage.removeItem(LOCAL_STORAGE_KEYS.mode);
-    }
-  }, [currentMode]);
-
   useEffect(() => {
     if (selectedSetId) {
       localStorage.setItem(LOCAL_STORAGE_KEYS.setId, selectedSetId);
@@ -158,25 +161,68 @@ export const ExamProvider = ({
   }, [userAnswers]);
 
   useEffect(() => {
-    localStorage.setItem(
-      LOCAL_STORAGE_KEYS.timeLeft,
-      timeLeft.toString()
-    );
-  }, [timeLeft]);
+    if (examEndTimestamp !== null) {
+      localStorage.setItem(LOCAL_STORAGE_KEYS.examEndTimestamp, String(examEndTimestamp));
+    } else {
+      localStorage.removeItem(LOCAL_STORAGE_KEYS.examEndTimestamp);
+    }
+  }, [examEndTimestamp]);
 
+  // Recompute the displayed timeLeft once a second from the fixed end
+  // timestamp, and auto-finish the exam the moment it elapses — this runs
+  // regardless of which view is mounted, so time keeps moving (and the exam
+  // still ends on schedule) even if the person navigates to the Dashboard
+  // mid-exam rather than staying on the question view.
   useEffect(() => {
-    localStorage.setItem(
-      LOCAL_STORAGE_KEYS.finished,
-      examFinished.toString()
-    );
-  }, [examFinished]);
+    if (examEndTimestamp === null || examFinished || currentMode !== "exam") return;
+
+    const tick = () => {
+      const remaining = Math.max(0, Math.round((examEndTimestamp - Date.now()) / 1000));
+      setTimeLeftDisplay(remaining);
+      if (remaining <= 0) {
+        setExamFinished(true);
+      }
+    };
+
+    tick();
+    const interval = setInterval(tick, 1000);
+    return () => clearInterval(interval);
+  }, [examEndTimestamp, examFinished, currentMode]);
 
   // ----- Helper functions --------------------------------------
+  // Public setter kept for API compatibility: callers still just say how
+  // many seconds should be left, and this pins that to a real end
+  // timestamp under the hood so it survives refreshes/backgrounding.
+  const setTimeLeft = (seconds: number) => {
+    setExamEndTimestamp(Date.now() + seconds * 1000);
+  };
+
   const setUserAnswer = (questionId: string, optionId: string) => {
     setUserAnswers((prev) => ({
       ...prev,
       [questionId]: optionId,
     }));
+  };
+
+  const startMode = (mode: ExamMode) => {
+    setMode(mode);
+
+    const questionCount = questions.length;
+    if (questionCount > 0) {
+      const defaultLimit = mode === "exam" ? EXAM_QUESTION_LIMIT : PRACTICE_QUESTION_LIMIT;
+      setQuestionLimit(Math.min(defaultLimit, questionCount));
+    }
+
+    // Start the clock only the first time exam mode is entered for this
+    // set — if it's already running (e.g. the person went to the Dashboard
+    // and came back), leave the existing end timestamp alone so they don't
+    // get a free extra 40 minutes.
+    if (mode === "exam" && examEndTimestamp === null) {
+      setTimeLeft(EXAM_DURATION_SECONDS);
+    }
+
+    setCurrentIndex(0);
+    setExamFinished(false);
   };
 
   const setQuestionSetId = (setId: QuestionSetId) => {
@@ -185,21 +231,31 @@ export const ExamProvider = ({
     setQuestions(loaded);
     // Reset any previous answers when changing set
     setUserAnswers({});
-    setTimeLeft(EXAM_DURATION_SECONDS);
+    // No exam clock should be running yet — it starts when Exam Mode is
+    // actually entered via startMode().
+    setExamEndTimestamp(null);
+    setTimeLeftDisplay(EXAM_DURATION_SECONDS);
     setExamFinished(false);
     // reset current question index and set default per-mode limit
     setCurrentIndex(0);
-    const defaultLimit = currentMode === "exam" ? EXAM_QUESTION_LIMIT : PRACTICE_QUESTION_LIMIT;
-    setQuestionLimit(Math.min(defaultLimit, loaded.length));
+    setQuestionLimit(0);
   };
 
   const finishExam = () => {
     setExamFinished(true);
   };
 
+  // Leaves the exam view and shows the Dashboard, but keeps the current
+  // question set, answers, timer, and position intact so the exam can be
+  // resumed later (e.g. by picking the same set + mode again).
+  const returnToDashboard = () => {
+    setMode(null);
+  };
+
   const resetExam = () => {
     setUserAnswers({});
-    setTimeLeft(EXAM_DURATION_SECONDS);
+    setExamEndTimestamp(null);
+    setTimeLeftDisplay(EXAM_DURATION_SECONDS);
     setMode(null);
     setSelectedSetId(null);
     setQuestions([]);
@@ -217,6 +273,7 @@ export const ExamProvider = ({
       value={{
         currentMode,
         setMode,
+        startMode,
         selectedSetId,
         setQuestionSetId,
         questions,
@@ -227,6 +284,7 @@ export const ExamProvider = ({
         examFinished,
         finishExam,
         resetExam,
+        returnToDashboard,
         currentIndex,
         setCurrentIndex,
         questionLimit,
