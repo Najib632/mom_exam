@@ -78,7 +78,7 @@ const QuestionView: React.FC = () => {
   }
 
   return (
-    <div className="max-w-3xl mx-auto p-6">
+    <div className="max-w-3xl mx-auto p-6 bg-solarized-base01">
       <div className="flex justify-between items-center mb-6">
         <div className="flex items-center gap-2">
           <button

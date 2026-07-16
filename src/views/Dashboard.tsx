@@ -8,7 +8,7 @@ const Dashboard: React.FC = () => {
   const { startMode, setQuestionSetId, selectedSetId } = useExam();
 
   return (
-    <div className="flex flex-col items-center justify-center min-h-screen p-4 bg-gray-50">
+    <div className="flex flex-col items-center justify-center min-h-screen p-4 bg-solarized-base2">
       <h1 className="text-4xl font-bold mb-8 text-gray-800">
         ProExam CBT Platform
       </h1>

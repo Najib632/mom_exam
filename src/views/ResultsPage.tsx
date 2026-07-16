@@ -24,7 +24,7 @@ const ResultsPage: React.FC = () => {
   const passed = scorePercent / 100 >= PASS_THRESHOLD;
 
   return (
-    <div className="max-w-4xl mx-auto p-6">
+    <div className="max-w-4xl mx-auto p-6 bg-solarized-base01">
       <h1 className="text-3xl font-bold mb-4 text-center">Exam Results</h1>
 
       <div className="flex justify-center items-baseline mb-6">
