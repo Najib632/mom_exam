@@ -1,8 +1,8 @@
 import React from "react";
 import { useExam } from "../context/ExamContext";
-import { PRACTICE_QUESTION_LIMIT, EXAM_QUESTION_LIMIT } from "../constants";
+import { getDefaultQuestionLimit } from "../utils/examLimits";
 import type { Question } from "../types";
-import { ArrowLeft, LogOut } from "lucide-react";
+import { ArrowLeft, LogOut, CheckCircle2, XCircle } from "lucide-react";
 import QuestionGrid from "./QuestionGrid";
 
 const formatTime = (seconds: number) => {
@@ -24,13 +24,12 @@ const QuestionView: React.FC = () => {
     currentIndex,
     setCurrentIndex,
     questionLimit,
-    setQuestionLimit,
     selectedSetId,
     resetExam,
     returnToDashboard,
   } = useExam();
 
-  const limit = questionLimit > 0 ? questionLimit : (currentMode === "exam" ? EXAM_QUESTION_LIMIT : PRACTICE_QUESTION_LIMIT);
+  const limit = questionLimit > 0 ? questionLimit : getDefaultQuestionLimit(currentMode, questions.length);
   const sessionQuestions: Question[] = questions.slice(0, Math.min(limit, questions.length));
   const question = sessionQuestions[currentIndex];
 
@@ -71,14 +70,15 @@ const QuestionView: React.FC = () => {
 
   if (!question) {
     return (
-      <div className="p-6 text-center">
+      <div className="min-h-screen w-full bg-solarized-base01 p-6 text-center">
         <p>No questions loaded. Please return to the dashboard and select a subject.</p>
       </div>
     );
   }
 
   return (
-    <div className="max-w-3xl mx-auto p-6 bg-solarized-base01">
+    <div className="min-h-screen w-full bg-solarized-base01">
+      <div className="max-w-3xl mx-auto p-6">
       <div className="flex justify-between items-center mb-6">
         <div className="flex items-center gap-2">
           <button
@@ -102,19 +102,35 @@ const QuestionView: React.FC = () => {
         {currentMode === "exam" && <div className="text-red-600 font-mono text-xl font-bold">{formatTime(timeLeft)}</div>}
       </div>
 
+        <p className="text-sm font-medium mb-3">
+          Question {currentIndex + 1} of {sessionQuestions.length}
+        </p>
       <h2 className="text-2xl font-semibold mb-6">{question.questionText}</h2>
 
       <div className="space-y-3">
-        {question.options.map((option) => (
-          <button
-            key={option.id}
-            onClick={() => handleOptionClick(option.id)}
-            className={`${getOptionClasses(option.id)} disabled:opacity-60 disabled:cursor-not-allowed`}
-            disabled={currentMode === "practice" && userAnswers[question.id] === question.correctOptionId}
-          >
-            <span className="font-bold mr-3">{option.id}.</span> {option.text}
-          </button>
-        ))}
+        {question.options.map((option) => {
+          const answered = currentMode === "practice" && !!userAnswers[question.id];
+          const isCorrectOption = option.id === question.correctOptionId;
+          const isSelected = userAnswers[question.id] === option.id;
+          return (
+            <button
+              key={option.id}
+              onClick={() => handleOptionClick(option.id)}
+              className={`${getOptionClasses(option.id)} disabled:opacity-60 disabled:cursor-not-allowed flex items-center justify-between`}
+              disabled={currentMode === "practice" && userAnswers[question.id] === question.correctOptionId}
+            >
+              <span>
+                <span className="font-bold mr-3">{option.id}.</span> {option.text}
+              </span>
+              {answered && isCorrectOption && (
+                <CheckCircle2 className="w-5 h-5 text-green-600 shrink-0 ml-2" aria-label="Correct answer" />
+              )}
+              {answered && isSelected && !isCorrectOption && (
+                <XCircle className="w-5 h-5 text-red-600 shrink-0 ml-2" aria-label="Your incorrect choice" />
+              )}
+            </button>
+          );
+        })}
       </div>
 
       {currentMode === "practice" && userAnswers[question.id] && (
@@ -126,7 +142,7 @@ const QuestionView: React.FC = () => {
       )}
 
       <div className="mt-8 flex justify-between items-center">
-        <button onClick={goPrev} className="px-6 py-2 text-gray-600 hover:underline disabled:opacity-50" disabled={currentIndex === 0}>Previous</button>
+        <button onClick={goPrev} className="px-6 py-2 bg-green-600 rounded-lg hover:bg-greed-700 disabled:opacity-50" disabled={currentIndex === 0}>Previous</button>
 
         {currentMode === "exam" && (
           <button onClick={handleSubmit} className="px-6 py-2 bg-red-600 text-white rounded-lg hover:bg-red-700">Final Submit</button>
@@ -135,15 +151,14 @@ const QuestionView: React.FC = () => {
         <button onClick={goNext} className="px-6 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 disabled:opacity-50" disabled={currentIndex >= sessionQuestions.length - 1}>Next</button>
       </div>
 
-      <QuestionGrid
-        selectedSetId={selectedSetId}
-        allowedCount={sessionQuestions.length}
-        currentIndex={currentIndex}
-        setCurrentIndex={setCurrentIndex}
-        questionLimit={questionLimit}
-        setQuestionLimit={setQuestionLimit}
-        currentMode={currentMode}
-      />
+        <QuestionGrid
+          selectedSetId={selectedSetId}
+          sessionQuestions={sessionQuestions}
+          userAnswers={userAnswers}
+          currentIndex={currentIndex}
+          setCurrentIndex={setCurrentIndex}
+        />
+      </div>
     </div>
   );
 };

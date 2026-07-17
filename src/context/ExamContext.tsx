@@ -12,7 +12,8 @@ import type {
   UserAnswer,
 } from "../types";
 import { loadQuestionsBySet, type QuestionSetId } from "../data/questionLoader";
-import { EXAM_DURATION_SECONDS, PRACTICE_QUESTION_LIMIT, EXAM_QUESTION_LIMIT } from "../constants";
+import { EXAM_DURATION_SECONDS } from "../constants";
+import { getDefaultQuestionLimit } from "../utils/examLimits";
 
 interface ExamContextType {
   currentMode: ExamMode | null;
@@ -209,8 +210,7 @@ export const ExamProvider = ({
 
     const questionCount = questions.length;
     if (questionCount > 0) {
-      const defaultLimit = mode === "exam" ? EXAM_QUESTION_LIMIT : PRACTICE_QUESTION_LIMIT;
-      setQuestionLimit(Math.min(defaultLimit, questionCount));
+      setQuestionLimit(getDefaultQuestionLimit(mode, questionCount));
     }
 
     // Start the clock only the first time exam mode is entered for this

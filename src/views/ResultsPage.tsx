@@ -1,7 +1,8 @@
 // src/views/ResultsPage.tsx
 import React from "react";
 import { useExam } from "../context/ExamContext";
-import { PASS_THRESHOLD, PRACTICE_QUESTION_LIMIT, EXAM_QUESTION_LIMIT } from "../constants";
+import { PASS_THRESHOLD } from "../constants";
+import { getDefaultQuestionLimit } from "../utils/examLimits";
 import type { Question } from "../types";
 import { ArrowLeft } from "lucide-react";
 
@@ -11,7 +12,7 @@ const ResultsPage: React.FC = () => {
   // Grade against the same subset the person was actually tested on, not
   // the full question bank for the subject — otherwise every question
   // beyond the exam/practice limit gets silently counted as wrong.
-  const limit = questionLimit > 0 ? questionLimit : (currentMode === "exam" ? EXAM_QUESTION_LIMIT : PRACTICE_QUESTION_LIMIT);
+  const limit = questionLimit > 0 ? questionLimit : getDefaultQuestionLimit(currentMode, questions.length);
   const sessionQuestions: Question[] = questions.slice(0, Math.min(limit, questions.length));
 
   const total = sessionQuestions.length;
@@ -24,7 +25,8 @@ const ResultsPage: React.FC = () => {
   const passed = scorePercent / 100 >= PASS_THRESHOLD;
 
   return (
-    <div className="max-w-4xl mx-auto p-6 bg-solarized-base01">
+    <div className="min-h-screen w-full bg-solarized-base01">
+      <div className="max-w-4xl mx-auto p-6">
       <h1 className="text-3xl font-bold mb-4 text-center">Exam Results</h1>
 
       <div className="flex justify-center items-baseline mb-6">
@@ -45,14 +47,17 @@ const ResultsPage: React.FC = () => {
 
       {/* Detailed per‑question breakdown */}
       <div className="space-y-6">
-        {sessionQuestions.map((q) => {
+        {sessionQuestions.map((q, i) => {
           const userAns = userAnswers[q.id];
           return (
             <div
               key={q.id}
               className="p-4 border rounded-lg bg-gray-50 border-gray-300"
             >
-              <h2 className="font-semibold mb-2">{q.questionText}</h2>
+              <h2 className="font-semibold mb-2">
+                <span className="text-gray-500 mr-2">Q{i + 1}</span>
+                {q.questionText}
+              </h2>
               <ul className="list-disc pl-5 mb-2">
                 {q.options.map((opt) => {
                   const isSelected = opt.id === userAns;
@@ -97,6 +102,7 @@ const ResultsPage: React.FC = () => {
           <ArrowLeft className="w-4 h-4" />
           Return to Dashboard
         </button>
+      </div>
       </div>
     </div>
   );

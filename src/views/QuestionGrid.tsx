@@ -1,58 +1,54 @@
 import type { QuestionSetId } from "../data/questionLoader";
-import { loadQuestionsBySet } from "../data/questionLoader";
-import { PRACTICE_QUESTION_LIMIT, EXAM_QUESTION_LIMIT } from "../constants";
+import type { Question, UserAnswer } from "../types";
 
 type QuestionGridProps = {
   selectedSetId: QuestionSetId | null;
-  allowedCount: number;
+  sessionQuestions: Question[];
+  userAnswers: UserAnswer;
   currentIndex: number;
   setCurrentIndex: (i: number) => void;
-  questionLimit: number;
-  setQuestionLimit: (n: number) => void;
-  currentMode: "exam" | "practice" | null;
 };
 
 const QuestionGrid: React.FC<QuestionGridProps> = ({
   selectedSetId,
-  allowedCount,
+  sessionQuestions,
+  userAnswers,
   currentIndex,
   setCurrentIndex,
-  questionLimit,
-  setQuestionLimit,
-  currentMode,
 }) => {
-  if (!selectedSetId || allowedCount <= 0) return null;
+  if (!selectedSetId || sessionQuestions.length <= 0) return null;
 
   return (
     <div className="mt-8 w-full max-w-2xl">
-      <h3 className="text-lg font-medium mb-3">Questions</h3>
+      <h3 className="text-lg font-medium mb-3 text-solarized-base2">Questions</h3>
       <div className="grid grid-cols-10 gap-2">
-        {Array.from({ length: allowedCount }).map((_, i) => {
-          const idx = i;
-          const isActive = idx === currentIndex;
+        {sessionQuestions.map((q, i) => {
+          const isActive = i === currentIndex;
+          const isAnswered = userAnswers[q.id] !== undefined;
+          let stateClasses = "bg-solarized-base02 border-solarized-base01 text-solarized-base1 hover:bg-solarized-base01/40";
+          if (isActive) {
+            stateClasses = "bg-solarized-blue border-solarized-blue text-solarized-base3";
+          } else if (isAnswered) {
+            stateClasses = "bg-solarized-green/15 border-solarized-green text-solarized-green hover:bg-solarized-green/25";
+          }
           return (
             <button
-              key={i}
-              onClick={() => {
-                setCurrentIndex(idx);
-                if (!questionLimit) {
-                  // initialize question limit in context if not set
-                  try {
-                    const all = loadQuestionsBySet(selectedSetId!);
-                    const fallbackLimit = currentMode === "exam" ? EXAM_QUESTION_LIMIT : PRACTICE_QUESTION_LIMIT;
-                    setQuestionLimit(Math.min(fallbackLimit, all.length));
-                  } catch {
-                    // ignore
-                  }
-                }
-              }}
-              className={`p-2 rounded border text-sm ${isActive ? "bg-blue-600 text-white" : "bg-white hover:bg-gray-100"}`}
+              key={q.id}
+              onClick={() => setCurrentIndex(i)}
+              title={isAnswered ? "Answered" : "Not answered yet"}
+              className={`p-2 rounded border text-sm transition-colors ${stateClasses}`}
             >
               {i + 1}
             </button>
           );
         })}
       </div>
+      <p className="mt-2 text-xs text-solarized-base0">
+        <span className="inline-block w-2 h-2 rounded-full bg-solarized-green/60 mr-1 align-middle" />
+        Answered
+        <span className="inline-block w-2 h-2 rounded-full bg-solarized-base01 ml-4 mr-1 align-middle" />
+        Not answered
+      </p>
     </div>
   );
 };

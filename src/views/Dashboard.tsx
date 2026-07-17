@@ -5,7 +5,19 @@ import { BookOpen, Timer } from "lucide-react";
 import { questionSets } from "../data/questionLoader";
 
 const Dashboard: React.FC = () => {
-  const { startMode, setQuestionSetId, selectedSetId } = useExam();
+  const {
+    startMode,
+    setQuestionSetId,
+    selectedSetId,
+    userAnswers,
+    currentIndex,
+    questionLimit,
+    questions,
+  } = useExam();
+
+  const answeredCount = Object.keys(userAnswers).length;
+  const hasResumableProgress = !!selectedSetId && answeredCount > 0;
+  const sessionSize = questionLimit > 0 ? questionLimit : questions.length;
 
   return (
     <div className="flex flex-col items-center justify-center min-h-screen p-4 bg-solarized-base2">
@@ -33,6 +45,13 @@ const Dashboard: React.FC = () => {
           ))}
         </div>
       </div>
+
+      {hasResumableProgress && (
+        <div className="mb-6 w-full max-w-2xl px-4 py-3 rounded-lg border border-blue-300 bg-blue-50 text-blue-800 text-sm">
+          You have progress saved for this set — question {Math.min(currentIndex + 1, sessionSize || currentIndex + 1)}
+          {sessionSize ? ` of ${sessionSize}` : ""}, {answeredCount} answered. Pick a mode below to resume.
+        </div>
+      )}
 
       {/* Mode selector – enabled only after a set is chosen */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 w-full max-w-2xl">
